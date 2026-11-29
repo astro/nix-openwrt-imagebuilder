@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/";
   sha256sums = {
-    hash = "sha256-ueop70OhJSE4vCHAguWsENxpoo+Tw5A74P8fhGInttg=";
+    hash = "sha256-RFiko3SloOS2rf7F0CDIcGHSxU7ZoKooYuDrul31HBI=";
     name = "apm821xx_nand-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/sha256sums";
   };
   imagebuilder = {
-    sha256 = "edbcca778e901055cd4dd26e9126d6350e5a5c03d4ab555a46b24cbac490054f";
+    sha256 = "e5670649c2aff516781768dac8190b447aed577e978326fe98da71d3fff77113";
     filename = "openwrt-imagebuilder-apm821xx-nand.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-4lmTsi6VJJbSRGIP7KL07FKLT+kLXXRo0TQDSzuaiM8=";
+    hash = "sha256-+mA1MqnWf1iI8ntGtuhDeqYKQQjmshKVI5goZFNCEho=";
     name = "apm821xx_nand-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/profiles.json";
   };
@@ -116,7 +116,7 @@
   kmods."6.18.64-1-580eb3b53bafbc0ef5d563e5df934803" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/kmods/6.18.64-1-580eb3b53bafbc0ef5d563e5df934803/";
     sourceInfo = {
-      hash = "sha256-1O1GQBokheRJ6lqB2W5ReUiNm8AO6tF4PnLuibuA94E=";
+      hash = "sha256-c1ZfLyWasBD4UKhV71pJHNtvVP7+DzWwSJnL6Pebg3g=";
       name = "kmods-apm821xx_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/kmods/6.18.64-1-580eb3b53bafbc0ef5d563e5df934803/packages.adb";
     };
@@ -129,7 +129,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/packages/";
     sourceInfo = {
-      hash = "sha256-IQ8a2CYZopLl9UbkZMWz+gMCW7uzJV+uIuJ3mx29oJQ=";
+      hash = "sha256-RCox92ripOOiU7pIUXxGiXWqxr+gcr9Q6mtCqa5LZY0=";
       name = "apm821xx_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/packages/packages.adb";
     };

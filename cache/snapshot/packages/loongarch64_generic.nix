@@ -1,14 +1,14 @@
 # snapshot package feeds for loongarch64_generic
 {
   sha256sums = {
-    hash = "sha256-NfzAXZpy5+mxzuMgZ7tEs4gtIKxJs2R8+8FLe/ugiX4=";
+    hash = "sha256-iaaKtDK6pNQtERKIZI7nZl1klER7Dc88bibOFPNn3ZY=";
     name = "loongarch64_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/base/";
     sourceInfo = {
-      hash = "sha256-o5X0hsQlEL+8M76VXrdP0eIh3Xhd2VXkjWBIsXkeqWg=";
+      hash = "sha256-meUaMzB3sW4eqFTuT1GDYRzi79C7e0pW2QSXEdYauY8=";
       name = "loongarch64_generic-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/luci/";
     sourceInfo = {
-      hash = "sha256-ncMwoH/Uu9QugbIEdKC3YV4KJiPT4nDHTS9qzflnEYw=";
+      hash = "sha256-3ZRDiOm5sJdEFto7t/ux4a3Yn4q2Le4nklsdV34kj6I=";
       name = "loongarch64_generic-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/packages/";
     sourceInfo = {
-      hash = "sha256-FyVQtBGDmsHbOtQBhb3fLB+WdMpa2ifRaka2A0avRYM=";
+      hash = "sha256-wQlFPoCBru/zKodjk9J5z9JUtbk1fy9rqHjeDg4cUb0=";
       name = "loongarch64_generic-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/routing/";
     sourceInfo = {
-      hash = "sha256-R5xabIr1t7IC9rbbkJZOLsAYqR15gooVcETSzcJRd28=";
+      hash = "sha256-uURbPmpjiZleJiyyNirzJGxmVufvSrrwUyx2K1DaHVA=";
       name = "loongarch64_generic-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/telephony/";
     sourceInfo = {
-      hash = "sha256-edgkDZfHv/ObdX89CpVaOj/XV6yRFq7Q+MjfX1PaRTU=";
+      hash = "sha256-gENjWE27cFEET6iJVKdOyr8YlBkCbnmP5Ywpzk+VSSY=";
       name = "loongarch64_generic-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/loongarch64_generic/telephony/packages.adb";
     };

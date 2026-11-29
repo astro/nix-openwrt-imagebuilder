@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/";
   sha256sums = {
-    hash = "sha256-fvAS/pb812E3Pg3TvEbnZc6FeegsVPjUfFAFYF78/FE=";
+    hash = "sha256-+yOHD5eXHaFYcgPxcnTbq/Vv5BAE2zqhs/P01+m15r4=";
     name = "realtek_rtl930x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "c823b59cafd9bf3cb06ae26137dec4f6fc9dafb22890e1037bb70b02c9046265";
+    sha256 = "311a2ff542e4322e911ccc9d9aa0377603ce3f021ef005f688fab8aa609e4726";
     filename = "openwrt-imagebuilder-realtek-rtl930x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-HXIwAyxBGPa6CqEwNMC2IjGL3d8LBmLaPE9YDbK1lvU=";
+    hash = "sha256-Pl+q7fTqg5XtZMX+BTBwJHQuVUQ2QLCrJVtNBhBsNTY=";
     name = "realtek_rtl930x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/profiles.json";
   };
@@ -184,6 +184,12 @@
       ubnt_usw-aggregation = {
         device_packages = [ ];
       };
+      ubnt_usw-pro-max-16-poe = {
+        device_packages = [
+          "kmod-hwmon-adt7475"
+          "kmod-pse-realtek-mcu-i2c"
+        ];
+      };
       ubnt_usw-pro-max-24-poe = {
         device_packages = [
           "kmod-hwmon-adt7475"
@@ -253,7 +259,7 @@
   kmods."6.18.64-1-1ce271a6016e955ab65061df37373b14" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/kmods/6.18.64-1-1ce271a6016e955ab65061df37373b14/";
     sourceInfo = {
-      hash = "sha256-9ea7L4agC7zFWNYm4jzNPdehAuKRJilQpXxrS9a2ur0=";
+      hash = "sha256-75FqoGKscvlfCJC6LGUDZkzMXoN52eNs/vn9GGdWaHk=";
       name = "kmods-realtek_rtl930x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/kmods/6.18.64-1-1ce271a6016e955ab65061df37373b14/packages.adb";
     };
@@ -266,7 +272,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/packages/";
     sourceInfo = {
-      hash = "sha256-7kShNzu4SDwd6qhmXK3eYLTjaLqlt8j38oMgZolKmKc=";
+      hash = "sha256-++zRM5TXb/emzlM+dnaahne4u1Hd2BbB1pNO3FlUHPk=";
       name = "realtek_rtl930x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/packages/packages.adb";
     };

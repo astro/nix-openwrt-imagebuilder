@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/";
   sha256sums = {
-    hash = "sha256-w/X4Xy1N2hiosk7BNKqRsx/NybT4Vp1SD9uJ6kJ600I=";
+    hash = "sha256-RHtGbN4j7atFeORMhbjLwSgcEXonJeNvtfzq84aysaw=";
     name = "armsr_armv7-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/sha256sums";
   };
   imagebuilder = {
-    sha256 = "1c28fe07404fb62b6e256f5df8f037efb9f9f3122ae713e2f53eb1ed2dc488ff";
+    sha256 = "ad5284851e42fd95e8187f6435279860da9233de8cc19fba2c99f35d372e601f";
     filename = "openwrt-imagebuilder-armsr-armv7.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-8LKMzFXc8QufbDkbF/c7FQKbuLa0pBuYTgy32p6fls0=";
+    hash = "sha256-BdrBJ/CbEffF18pJJvy+NIzFrtoS5itaVni8Js9uYSg=";
     name = "armsr_armv7-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/profiles.json";
   };
@@ -92,7 +92,7 @@
   kmods."6.18.64-1-e652dd2ef52699a56a72e52239210e8b" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/kmods/6.18.64-1-e652dd2ef52699a56a72e52239210e8b/";
     sourceInfo = {
-      hash = "sha256-4NgBbagzPHQcPMz4x8BrSWMeKqCFn7fa/I+lhE3dA50=";
+      hash = "sha256-fEwNZVFnsQkWEaVdEPJLgX+WuevtPSS6Ob90yQMR3P4=";
       name = "kmods-armsr_armv7-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/kmods/6.18.64-1-e652dd2ef52699a56a72e52239210e8b/packages.adb";
     };
@@ -105,7 +105,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/packages/";
     sourceInfo = {
-      hash = "sha256-BlRABl5dkzEpBfRtgncEh/n6+TjBM2Bhj19HZpQ5Nck=";
+      hash = "sha256-pLA6lDTJRThn0db9QH+HhSU9UlN4HTR2LOnVj8Oqq8s=";
       name = "armsr_armv7-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/packages/packages.adb";
     };

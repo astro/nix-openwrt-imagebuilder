@@ -1,14 +1,14 @@
 # snapshot package feeds for armeb_xscale
 {
   sha256sums = {
-    hash = "sha256-rZZ7cUdHjV3bvjVNEaUNnoFPnZbOXJWe5+08f7YZTKw=";
+    hash = "sha256-0ImkQb31fa0T+aOPT+U6U52KX6orkqmHSwr8HoIJ3Yk=";
     name = "armeb_xscale-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/base/";
     sourceInfo = {
-      hash = "sha256-ZOXYKQ+gHqXFcxzh87krj+It7ZRgtXKLYDNAf4btm3o=";
+      hash = "sha256-XXl6x7tGqNS6q3rzBlAWwpjCrchVRHEq0xUIPWtyt0w=";
       name = "armeb_xscale-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/luci/";
     sourceInfo = {
-      hash = "sha256-sqJOzpzRJgfmkDxG9taaVwPzgJIOVn77SfSZ6J00a4g=";
+      hash = "sha256-m+HIWJfhYBL8uwdcCf4bbNmu7mt5Yz+FerwceD8lN/A=";
       name = "armeb_xscale-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/packages/";
     sourceInfo = {
-      hash = "sha256-mNzkSPzam10GUkE4f9SQQ/+8KvOiTVb36MkGgzsOt78=";
+      hash = "sha256-QtnBSctucCAT7MbRRfbnKuo5u+AHrQE/MfX9xMQvi4U=";
       name = "armeb_xscale-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/routing/";
     sourceInfo = {
-      hash = "sha256-b29Jn/lU44i4gogwhY2F2OgE+p23SovF2dbVj0Wxf70=";
+      hash = "sha256-9CPh0LrnOjJHtAv9S1B7desGTIco7kbJ1uK9IYrgGyY=";
       name = "armeb_xscale-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/telephony/";
     sourceInfo = {
-      hash = "sha256-9Kno+ymE7REOSpP0gA0SeOIQlLABKcSUyyrElWCWEF8=";
+      hash = "sha256-GfXB+wFJiRcfKrfue69js5ze49ArHXBhWt6q/b3D3oY=";
       name = "armeb_xscale-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/armeb_xscale/telephony/packages.adb";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/";
   sha256sums = {
-    hash = "sha256-SHGOXHKYrHmV88HAfbpBpj99z19Ak6/zs2d9MwfSR/w=";
+    hash = "sha256-nq7zipTLHi8qnUiO8KmOGQCxG6D1Osm6p+GAfOXL0/g=";
     name = "qualcommax_ipq50xx-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/sha256sums";
   };
   imagebuilder = {
-    sha256 = "355cb4943bea89eb20b10bc5ae4a28c6e48ce00316d2542e55f6d4d3c27c383b";
+    sha256 = "290a1beb886e33b0c8dc42013a6bf9da5d5e41e43b900bf55675eb99a148ac39";
     filename = "openwrt-imagebuilder-qualcommax-ipq50xx.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-wdYXDa5X05YsFds5J/qwwnLgQYhlCRh92cSMbFOdxaI=";
+    hash = "sha256-LE7eT7e+E4X5u74FrHrhPvc5RTxrfhqy/1Mngyl8tBo=";
     name = "qualcommax_ipq50xx-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/profiles.json";
   };
@@ -276,7 +276,7 @@
   kmods."6.18.64-1-64e63f3da135d1fbf27d01a5c03208f1" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/kmods/6.18.64-1-64e63f3da135d1fbf27d01a5c03208f1/";
     sourceInfo = {
-      hash = "sha256-7ZUzKWl1r2lPcZsCbPkBHcxdxCXRFTsIclbOgSnsWZU=";
+      hash = "sha256-VwnJb/EGoAxN9Zj+FhB2lRrymGMbDbSmqRDzpIyGzcg=";
       name = "kmods-qualcommax_ipq50xx-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/kmods/6.18.64-1-64e63f3da135d1fbf27d01a5c03208f1/packages.adb";
     };
@@ -289,7 +289,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/packages/";
     sourceInfo = {
-      hash = "sha256-62bVbBZ5N3WYzIL5KxCpZM9W1+rbtDXGVUaz/cvqK5I=";
+      hash = "sha256-6XKnCvgiSTso9cetstcR0nHCGZZwr+fsCmly8rfqo8w=";
       name = "qualcommax_ipq50xx-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/packages/packages.adb";
     };
