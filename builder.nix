@@ -82,7 +82,7 @@ stdenv.mkDerivation ({
   src = fetchurl cache.imagebuilder;
 
   postPatch = with pkgs; ''
-    patchShebangs scripts staging_dir/host/bin target/linux
+    patchShebangs scripts staging_dir/host/bin target/linux build_dir/target-*/linux-*/linux-*/scripts
 
     substituteInPlace rules.mk \
       --replace-quiet "/usr/bin/env bash" "${runtimeShell}" \
@@ -161,7 +161,7 @@ stdenv.mkDerivation ({
   nativeBuildInputs = with pkgs; [
     zlib unzip bzip2 zstd
     ncurses which rsync git file getopt wget
-    bash perl python311 dtc
+    bash perl python311
   ] ++ lib.optional (openwrtLib.releaseOlder release "21") python2;
 
   buildFlags = [
