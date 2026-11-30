@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/loongarch64/generic/";
   sha256sums = {
-    hash = "sha256-5K64Bdok5RHQM3jGs7JMJ67QTp9gNj4O1H11LrJGpmo=";
+    hash = "sha256-6KI+5T0JIvNem58BGzFTRz92rSQHHkF3hVW2JWA02Gc=";
     name = "loongarch64_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/loongarch64/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "49efbd27fdd2c57ce38467a9a127e0aab6794974e05b30aeae97ec83de615db4";
+    sha256 = "64b72ab45ff0dd40fbc11af1d8de067ee035082a5263c481f4889cb38ec0fb9a";
     filename = "openwrt-imagebuilder-loongarch64-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-SW4j/AxIBUlkCUO7uc39yocuFCIllNOuBpVmaAfUq14=";
+    hash = "sha256-raubIp1bWgAHhMkd1DwJzAsmUHoOCV0upnP+LIJs0PY=";
     name = "loongarch64_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/loongarch64/generic/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "loongarch64_generic";
     linux_kernel = {
       release = "1";
-      vermagic = "69aa03da290509c4188f1b432b0678ad";
+      vermagic = "573f1b5b9b00acbd72db8a965ca1d16f";
       version = "6.18.64";
     };
     default_packages = [
@@ -53,7 +53,7 @@
       "urngd"
       "video-support"
     ];
-    kmods_target = "6.18.64-1-69aa03da290509c4188f1b432b0678ad";
+    kmods_target = "6.18.64-1-573f1b5b9b00acbd72db8a965ca1d16f";
     profiles = {
       generic = {
         device_packages = [
@@ -63,12 +63,12 @@
       };
     };
   };
-  kmods."6.18.64-1-69aa03da290509c4188f1b432b0678ad" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/loongarch64/generic/kmods/6.18.64-1-69aa03da290509c4188f1b432b0678ad/";
+  kmods."6.18.64-1-573f1b5b9b00acbd72db8a965ca1d16f" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/loongarch64/generic/kmods/6.18.64-1-573f1b5b9b00acbd72db8a965ca1d16f/";
     sourceInfo = {
-      hash = "sha256-2mugm/wOijKXqQawx19zIeIPonE6E2PnE9UxBLpI60I=";
+      hash = "sha256-MxTplVQC/p685HbdPMAcZAqZKfvi9jrrZXXuQTPCIj8=";
       name = "kmods-loongarch64_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/loongarch64/generic/kmods/6.18.64-1-69aa03da290509c4188f1b432b0678ad/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/loongarch64/generic/kmods/6.18.64-1-573f1b5b9b00acbd72db8a965ca1d16f/packages.adb";
     };
     packages =
       let
@@ -79,7 +79,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/loongarch64/generic/packages/";
     sourceInfo = {
-      hash = "sha256-94WivSe/2LZp1DtBi0coMhpkk00L+oVWXf2PDjxh6mE=";
+      hash = "sha256-pyxIrKeVMcIhYCvsWGOlZs9dwmSZtudZ6PJ+uVlznog=";
       name = "loongarch64_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/loongarch64/generic/packages/packages.adb";
     };

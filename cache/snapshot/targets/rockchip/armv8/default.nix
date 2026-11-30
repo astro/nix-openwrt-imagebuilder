@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/";
   sha256sums = {
-    hash = "sha256-Owz3bFKqTheMHv7pnnP/gp8Lw42mxIBXvstL+OXXiKc=";
+    hash = "sha256-OjbvMi54RkarzC3O7cRhqjKT/xyDf5D+BldrUWNLZek=";
     name = "rockchip_armv8-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/sha256sums";
   };
   imagebuilder = {
-    sha256 = "d05c7834b7304a97b6e05ef38058e26a5fa190db29f4a5ab601cc67731184d8c";
+    sha256 = "1fae8e05c07b360d5ecbdb49adab443acf6610a36c84698801b6be024362c21d";
     filename = "openwrt-imagebuilder-rockchip-armv8.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-owd06pCgXUIX6CRwBVM/42IigbuLVzcFdx97NZKbpWw=";
+    hash = "sha256-XFYOTKnKrFIZHf+wBd6+HqnhRodxCxf0k3FG35B/n0g=";
     name = "rockchip_armv8-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "aarch64_generic";
     linux_kernel = {
       release = "1";
-      vermagic = "228c2f4476fc912e92b3b95400e3e294";
+      vermagic = "301a332d695ae021568274fedcc043b3";
       version = "6.18.64";
     };
     default_packages = [
@@ -52,8 +52,9 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
-    kmods_target = "6.18.64-1-228c2f4476fc912e92b3b95400e3e294";
+    kmods_target = "6.18.64-1-301a332d695ae021568274fedcc043b3";
     profiles = {
       armsom_sige7 = {
         device_packages = [ "kmod-r8169" ];
@@ -377,12 +378,12 @@
       };
     };
   };
-  kmods."6.18.64-1-228c2f4476fc912e92b3b95400e3e294" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/kmods/6.18.64-1-228c2f4476fc912e92b3b95400e3e294/";
+  kmods."6.18.64-1-301a332d695ae021568274fedcc043b3" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/kmods/6.18.64-1-301a332d695ae021568274fedcc043b3/";
     sourceInfo = {
-      hash = "sha256-KQ4ToRndzp3kiXfrGZffGivGofkSxp8V6BMEA+WmGxw=";
+      hash = "sha256-vrtjU6X+dFixYZUzTPRUVd6QLv5wo4ZAACAwhxGeUxA=";
       name = "kmods-rockchip_armv8-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/kmods/6.18.64-1-228c2f4476fc912e92b3b95400e3e294/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/kmods/6.18.64-1-301a332d695ae021568274fedcc043b3/packages.adb";
     };
     packages =
       let
@@ -393,7 +394,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/packages/";
     sourceInfo = {
-      hash = "sha256-IJ9LBe3nT2jMyr095va11EsIaLB6kg5h9HAfDqOlcp8=";
+      hash = "sha256-j6L++sokJmQKYNUgAnHorooQlgXF7JRWLQDbI+tgKQE=";
       name = "rockchip_armv8-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/packages/packages.adb";
     };

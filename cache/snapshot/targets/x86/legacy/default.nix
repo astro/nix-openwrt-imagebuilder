@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/";
   sha256sums = {
-    hash = "sha256-FPVO9YxFN8oDV1a/1sjPoLuT6kNub5SV+AQxzDIRo6c=";
+    hash = "sha256-WgIc/qr3Aao33hzHB3A6YtKyP1yw1/m709otAKYZVaw=";
     name = "x86_legacy-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/sha256sums";
   };
   imagebuilder = {
-    sha256 = "bdafc399809909631f06b1a26ec166455274f3a52e3d6fb5d9cf5667afa01b3b";
+    sha256 = "6568e63b30b707dec94b071c87f06e36632349c078ba069987129a4decc434b3";
     filename = "openwrt-imagebuilder-x86-legacy.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-Q3NRu0jCEqqAdOeFimrI+h1N1OOT6bC+WXoCk/33IGA=";
+    hash = "sha256-XKd9zxFSoYescb1KvW5IZG/IkSeoh9FkdDj46ujKBOI=";
     name = "x86_legacy-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "i386_pentium-mmx";
     linux_kernel = {
       release = "1";
-      vermagic = "ff22883e88002c14322566c8f9090ea9";
+      vermagic = "5e5e94fff0959fb01536c04d14aca07f";
       version = "6.18.64";
     };
     default_packages = [
@@ -54,7 +54,7 @@
       "urngd"
       "video-support"
     ];
-    kmods_target = "6.18.64-1-ff22883e88002c14322566c8f9090ea9";
+    kmods_target = "6.18.64-1-5e5e94fff0959fb01536c04d14aca07f";
     profiles = {
       generic = {
         device_packages = [
@@ -76,12 +76,12 @@
       };
     };
   };
-  kmods."6.18.64-1-ff22883e88002c14322566c8f9090ea9" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/kmods/6.18.64-1-ff22883e88002c14322566c8f9090ea9/";
+  kmods."6.18.64-1-5e5e94fff0959fb01536c04d14aca07f" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/kmods/6.18.64-1-5e5e94fff0959fb01536c04d14aca07f/";
     sourceInfo = {
-      hash = "sha256-mOwfuxhgyKGQwUyggqt2w9rQjrTNNcmukWGu2z/IESs=";
+      hash = "sha256-XB8YDt/p7/0ofZSIZqMpkLsw31jC9UJUidrYtMexRAw=";
       name = "kmods-x86_legacy-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/kmods/6.18.64-1-ff22883e88002c14322566c8f9090ea9/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/kmods/6.18.64-1-5e5e94fff0959fb01536c04d14aca07f/packages.adb";
     };
     packages =
       let
@@ -92,7 +92,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/packages/";
     sourceInfo = {
-      hash = "sha256-uAabiRDEXb8fMiIenAOEF2cQOs9PNdibYQflcQFs+w0=";
+      hash = "sha256-bA3YVd0NZKiKDFK1XsNwJPN07KFKiQ2f/GmX/dj3Fjs=";
       name = "x86_legacy-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/packages/packages.adb";
     };

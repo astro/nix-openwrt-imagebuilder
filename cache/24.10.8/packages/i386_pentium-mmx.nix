@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for i386_pentium-mmx
 {
   sha256sums = {
-    hash = "sha256-DnYRPw4QqiX2hQiou9gk70n7RZ5wNszIoa/TXK93/TM=";
+    hash = "sha256-ui8WEOmWnedsHCLMU3uNoRZoUWYiCU/mx92O1eadCZg=";
     name = "i386_pentium-mmx-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium-mmx/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium-mmx/packages/";
     sourceInfo = {
-      hash = "sha256-DCx87sO7QyXRPLKQU4tglIUQn2pOgieGS4oLk+Qzdxg=";
+      hash = "sha256-9syKUkxfSekZGc4+0o2glGmhW1MNm7KqHWi0chLrUsA=";
       name = "i386_pentium-mmx-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium-mmx/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium-mmx/routing/";
     sourceInfo = {
-      hash = "sha256-HQ4SpR4jl+0IJ2WE/VpYsoJTfdOwp5HoJzDSoZdv0wE=";
+      hash = "sha256-yFT6hrM9ygjY3UIZ5Cs8QMoKibPi2L2peJgMWF/o+Is=";
       name = "i386_pentium-mmx-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium-mmx/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium-mmx/telephony/";
     sourceInfo = {
-      hash = "sha256-eUVtlnLsT7NchSEs3AlpdBXEAztcFL28eWTSZ9NC8Ko=";
+      hash = "sha256-wcnX0wSmc1+R2GmCKzJAcm6TBgD2+gWiY9ksVz1CO/U=";
       name = "i386_pentium-mmx-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium-mmx/telephony/Packages";
     };

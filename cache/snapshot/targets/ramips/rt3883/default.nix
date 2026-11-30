@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/";
   sha256sums = {
-    hash = "sha256-sS5xIk4d8NpES6QBYsnDEmJw24rYWAJkcCp5G2hukso=";
+    hash = "sha256-fb/4sFw9CszQpMl7V3lxhu393eN9uKo+UurLl1ebObY=";
     name = "ramips_rt3883-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/sha256sums";
   };
   imagebuilder = {
-    sha256 = "77b8809d5de08ea00438a4830f76f873d57ff99d5b4dbb50111b0a43f418b559";
+    sha256 = "ebf22262384d6c0636e2410c460b32decf682c5376c97876ca589d61d49f2dea";
     filename = "openwrt-imagebuilder-ramips-rt3883.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-T+RkcRBmuV5VUVW4N1jZ3Ol9/mcJOPTYmZVumdfhf88=";
+    hash = "sha256-rZKBWZ1eCjQLkgEds6bbEZLpXNz70L6yy2EIbzERtVk=";
     name = "ramips_rt3883-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "mipsel_74kc";
     linux_kernel = {
       release = "1";
-      vermagic = "a9dc748c6a188492647ac7763c669216";
+      vermagic = "defda25991606f1323e26385280807f3";
       version = "6.18.64";
     };
     default_packages = [
@@ -51,9 +51,10 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
-    kmods_target = "6.18.64-1-a9dc748c6a188492647ac7763c669216";
+    kmods_target = "6.18.64-1-defda25991606f1323e26385280807f3";
     profiles = {
       asus_rt-n56u = {
         device_packages = [
@@ -118,12 +119,12 @@
       };
     };
   };
-  kmods."6.18.64-1-a9dc748c6a188492647ac7763c669216" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/kmods/6.18.64-1-a9dc748c6a188492647ac7763c669216/";
+  kmods."6.18.64-1-defda25991606f1323e26385280807f3" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/kmods/6.18.64-1-defda25991606f1323e26385280807f3/";
     sourceInfo = {
-      hash = "sha256-oHijos76feDlkgGyswYQvFhC1kF3tDEQ+tPKWYl6rww=";
+      hash = "sha256-Eh5RtoHpdR8W3gI4MTlHFHc7ClcBhDrveBm9kkgEp+8=";
       name = "kmods-ramips_rt3883-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/kmods/6.18.64-1-a9dc748c6a188492647ac7763c669216/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/kmods/6.18.64-1-defda25991606f1323e26385280807f3/packages.adb";
     };
     packages =
       let
@@ -134,7 +135,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/packages/";
     sourceInfo = {
-      hash = "sha256-zcdAWHu2gUkKedwqq27H16zEcopnKmdz12vQLVjrjZs=";
+      hash = "sha256-MGRkKjilaZn1u014hI60ellxn6zAD5Y4xandwPdC7es=";
       name = "ramips_rt3883-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/packages/packages.adb";
     };

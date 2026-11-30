@@ -55,6 +55,7 @@
   targets.mxs.generic = import ./targets/mxs/generic/default.nix;
   targets.octeon.generic = import ./targets/octeon/generic/default.nix;
   targets.oxnas.ox820 = import ./targets/oxnas/ox820/default.nix;
+  targets.pistachio.generic = import removed 'cache/23.05.6/targets/pistachio/generic/default.nix.tmp';
   targets.pistachio.generic = import ./targets/pistachio/generic/default.nix;
   targets.ramips.mt7620 = import ./targets/ramips/mt7620/default.nix;
   targets.ramips.mt7621 = import ./targets/ramips/mt7621/default.nix;

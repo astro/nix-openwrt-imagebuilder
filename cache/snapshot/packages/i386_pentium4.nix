@@ -1,14 +1,14 @@
 # snapshot package feeds for i386_pentium4
 {
   sha256sums = {
-    hash = "sha256-kI9V/oveWpDeOzh/sMQ4pJVC5f+WXkyN2TXerad3in0=";
+    hash = "sha256-oUWgE29FEeZnO5Ps/t9E/r2UUVeG3Xu0AYe/SG2kv2Y=";
     name = "i386_pentium4-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/base/";
     sourceInfo = {
-      hash = "sha256-iaEkYHEF/f5VjwGufJC44/v/Ab2IIzz7hQtpkQuJrnM=";
+      hash = "sha256-KRN8IwUx7PLB7tYnXu4EruZbvTeOoSgbMjML7qs7Bic=";
       name = "i386_pentium4-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/luci/";
     sourceInfo = {
-      hash = "sha256-cXZgHF3sNj97RbQ0EvtAJHrZYhcj+Hq87BmKNqYTl6A=";
+      hash = "sha256-MQjfMqDlX10JhdGlNYsv7BU26KjQAP6WRPXobiU5AhU=";
       name = "i386_pentium4-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/packages/";
     sourceInfo = {
-      hash = "sha256-FuaaVzdfi7HtBameW++7aDcGDosgtKuFddfNZ6xaaZw=";
+      hash = "sha256-Lh/dLyDgfue1PmXjbECsNsmxe/cXd/4+Qpb0QpXkNVU=";
       name = "i386_pentium4-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/routing/";
     sourceInfo = {
-      hash = "sha256-xfHOgiT4DYu1obUbfL8k5NJN6Ar2aJTYsTIiLeuSfhk=";
+      hash = "sha256-7iyoAvTJNp5+IbVEctsauQNATcv/6fy5Z+t0W70iEcc=";
       name = "i386_pentium4-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/telephony/";
     sourceInfo = {
-      hash = "sha256-Bvznr8REcha7mF4nzh9RR9j424aIaA/i2g4Aw/LmxI8=";
+      hash = "sha256-6kNRAofpTtEQPQUqxEPQMUUB5p1rrhXwqwdIyGIeuds=";
       name = "i386_pentium4-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/i386_pentium4/telephony/packages.adb";
     };

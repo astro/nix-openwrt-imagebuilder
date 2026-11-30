@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for arm_arm1176jzf-s_vfp
 {
   sha256sums = {
-    hash = "sha256-7cO8CzH3/OFCZCMTzovNeLG1gIJWcZ3UvaAt8REdlbA=";
+    hash = "sha256-7eyT8MQjTza0tHpS7LlDVbD1AsElEOjj7UoRfWkCSWE=";
     name = "arm_arm1176jzf-s_vfp-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/packages/";
     sourceInfo = {
-      hash = "sha256-iUXvCHcfeF3PoPH7h6ny1babe2bUbvdCGJ0w9FGFz0A=";
+      hash = "sha256-ikl4EvJk2yQUTFFElSC7oEobU8gJ2UoyvHFNif56heE=";
       name = "arm_arm1176jzf-s_vfp-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/routing/";
     sourceInfo = {
-      hash = "sha256-prDJGuWhHW9oyblf0o+5EphbeYdLodc6R6cmNCq3A8g=";
+      hash = "sha256-/YcCvUNnUbmB8aafBdWr+gZTi/WT+J3zFS8qzDoy6mo=";
       name = "arm_arm1176jzf-s_vfp-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/telephony/";
     sourceInfo = {
-      hash = "sha256-Rv5FZIJtYXA1FIdeL3J2HSbDXQ+hM/B5Te+EtmYwbw0=";
+      hash = "sha256-tOA2QASCxQ3ImJv7gfb+wBz6+XQj1vxrkVIfXNZZNnk=";
       name = "arm_arm1176jzf-s_vfp-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/telephony/Packages";
     };
