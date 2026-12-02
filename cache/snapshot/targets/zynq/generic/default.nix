@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/";
   sha256sums = {
-    hash = "sha256-e3OXG+7hpPn1ZuRO4BGgmkfu3DkJjJvANTP2iU1g6RE=";
+    hash = "sha256-LcgOT7cVHdIh5dDaum2v8IKpAtpAgdscRII+hP6JKVA=";
     name = "zynq_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "9e7e6291febc54a683858b832d609403fe000078a1145de47d7cfc418c985416";
+    sha256 = "b2736be7019e4590745789b865ffc4625f4d3bd1eab5e9a323681699a0335a4b";
     filename = "openwrt-imagebuilder-zynq-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-SQIS0i0LE50B8apRxA9nlSvi3Nys6U5+qRIofCr4+TU=";
+    hash = "sha256-5p/dsWW0mlc94vaELDRTUBvz4ePgP6pJkTrF0rLeHKQ=";
     name = "zynq_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/profiles.json";
   };
@@ -52,6 +52,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-2f41f6c00ca68f32aebcc4af694c06d2";
     profiles = {
@@ -78,7 +79,7 @@
   kmods."6.18.64-1-2f41f6c00ca68f32aebcc4af694c06d2" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/kmods/6.18.64-1-2f41f6c00ca68f32aebcc4af694c06d2/";
     sourceInfo = {
-      hash = "sha256-9Bwh7mUdZ4YzoTAsfNpJXfYO3qQbl7ij0D9Dbq35qsY=";
+      hash = "sha256-CXSGLW8CyRgA8HEYO/9yQiPtreotcU909ZN4vfzrEyA=";
       name = "kmods-zynq_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/kmods/6.18.64-1-2f41f6c00ca68f32aebcc4af694c06d2/packages.adb";
     };
@@ -91,7 +92,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/packages/";
     sourceInfo = {
-      hash = "sha256-PuDTJkrHryO8AseHZcSya5dEjqy1zP9CwSDbJ1K47uU=";
+      hash = "sha256-XZUrlqybBE9yGRuXW5Pmfz1fSG/MWWwZmJwhlzLEtuc=";
       name = "zynq_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/packages/packages.adb";
     };

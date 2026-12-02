@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/64/";
   sha256sums = {
-    hash = "sha256-6o/BEGBJRoyj9RNa/2PEcQE3RVG3/YLoqOrxmrAWWoE=";
+    hash = "sha256-YBociqyB7Y4aIo9M/HxN7kW7SwxeR1FEDaNxCzgFKEM=";
     name = "x86_64-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/64/sha256sums";
   };
   imagebuilder = {
-    sha256 = "2c0dee2cc1ad6961aea180bb8339e749c92f005e82761eee4671cab361420ba1";
+    sha256 = "e4b744b0a9a9a9f35eb812cdacc69980741dfc5e05d12eff41591f25780d3cf1";
     filename = "openwrt-imagebuilder-x86-64.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-H6XVrdiKqJNrdC8bht3q0G45C+/bshIcsqb8fm2pI1k=";
+    hash = "sha256-Zd9g00UqwDX4QaspXJmHdhqKUy/JMfEA0ALu9X+OG40=";
     name = "x86_64-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/64/profiles.json";
   };
@@ -52,6 +52,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "video-support"
     ];
     kmods_target = "6.18.64-1-45f916264148d8311a541aff1fce6766";
@@ -79,7 +80,7 @@
   kmods."6.18.64-1-45f916264148d8311a541aff1fce6766" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/64/kmods/6.18.64-1-45f916264148d8311a541aff1fce6766/";
     sourceInfo = {
-      hash = "sha256-/JJ27/Zn9Aa4LvHrvBymmyqrJ1XOt15UxKZ6RhJK8Ro=";
+      hash = "sha256-C6UT9QWa6pAA3elrN/CxGMBGdZBQyHkB/zd+nP33Uys=";
       name = "kmods-x86_64-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/x86/64/kmods/6.18.64-1-45f916264148d8311a541aff1fce6766/packages.adb";
     };
@@ -92,7 +93,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/64/packages/";
     sourceInfo = {
-      hash = "sha256-eYEtNTu3N09j7+UEj09VsQYijD+7M8fWhecgmUA88SQ=";
+      hash = "sha256-mjMKzlPRaYTjLckhFXYJ90Pk+5zrgVYmer3Y5evsjNw=";
       name = "x86_64-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/x86/64/packages/packages.adb";
     };

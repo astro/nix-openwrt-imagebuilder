@@ -1,14 +1,14 @@
 # 25.12.6 package feeds for arm_arm1176jzf-s_vfp
 {
   sha256sums = {
-    hash = "sha256-ppGHlas9cy0b0PyIZngG1GgGlLNSWf0xWzlSMPLppKE=";
+    hash = "sha256-QQQqJcTY4h/C4ca+m5SGkcyJJGBmkv7YwzUgCraGssE=";
     name = "arm_arm1176jzf-s_vfp-sha256sums";
     url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/base/";
     sourceInfo = {
-      hash = "sha256-iD3xwjiqSE2MQC1q7JG6UFgUfPZKwWgau58svVlluB4=";
+      hash = "sha256-7tInXhXTlUX84fkYqrEy6W/5QfVsyWgxXbRubjD/eYM=";
       name = "arm_arm1176jzf-s_vfp-base-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/luci/";
     sourceInfo = {
-      hash = "sha256-hcq18qpJlEZkQ63xsYfalh8rdTYG3TqbiFf3/TtW4uE=";
+      hash = "sha256-zLljqJD8NFkl6WephT+rMvVqc7KsmHhasuLJk3aAdKU=";
       name = "arm_arm1176jzf-s_vfp-luci-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/packages/";
     sourceInfo = {
-      hash = "sha256-tjyNbiPfOXD5MmtQUPXNVndMsLIf7DxoV845ocpGbYU=";
+      hash = "sha256-1FOWVHFca2kimmOUFTDtE5cj4KrrwdRtntFPw+7yFow=";
       name = "arm_arm1176jzf-s_vfp-packages-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/routing/";
     sourceInfo = {
-      hash = "sha256-gWUhVCMgzdTsFDDkmedyia3AGapNv5kr0tG8HbzGCuE=";
+      hash = "sha256-ZWPic4j+KZwMoUaI7qOsQ0Fr+Lp8NVhiWHb7n1hr7Wg=";
       name = "arm_arm1176jzf-s_vfp-routing-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/telephony/";
     sourceInfo = {
-      hash = "sha256-vwFH44j5S7wUMnwf/9HQR5Yh5v9J3mJHpUvmcbL9c2k=";
+      hash = "sha256-xfmmNOoYCg9ePTD4uCFUrr8aBnxlKbsPpo+h+ZH8Nlk=";
       name = "arm_arm1176jzf-s_vfp-telephony-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_arm1176jzf-s_vfp/telephony/packages.adb";
     };

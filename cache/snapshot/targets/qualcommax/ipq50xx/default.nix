@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/";
   sha256sums = {
-    hash = "sha256-DmaiCDJrtKFcoVJoVFnHLHo/ZOJa3zqxcWTpw7xdN/o=";
+    hash = "sha256-J2RlC1GYK8ke8tnkqobwqQXmjE1DBYrQIvSsgCxtd5I=";
     name = "qualcommax_ipq50xx-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/sha256sums";
   };
   imagebuilder = {
-    sha256 = "8d41fb79f43c8c12fd33c4b5019c33121b64927363c34e3df2fdbdcb3642f200";
+    sha256 = "6b2289f8c1d54347559b7c4c96ac5521749880a83d383e8c8212d73d92daf1a1";
     filename = "openwrt-imagebuilder-qualcommax-ipq50xx.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-Qmc4W4ndAQ8Is0/1DxhOf39B/UVaEKdMlya/BqdjlbY=";
+    hash = "sha256-oBv+MsUzNt6I7jrDU3aNMGVtB38KiNJhDhOBVFqVwLA=";
     name = "qualcommax_ipq50xx-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/profiles.json";
   };
@@ -57,6 +57,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
     kmods_target = "6.18.64-1-89d0db7c61e2f32bb4b144f4fbb18121";
@@ -276,7 +277,7 @@
   kmods."6.18.64-1-89d0db7c61e2f32bb4b144f4fbb18121" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/kmods/6.18.64-1-89d0db7c61e2f32bb4b144f4fbb18121/";
     sourceInfo = {
-      hash = "sha256-AQ9fVTYL66v5kzEiM02ElKlR9At1xkNEtPFgQF6WIr0=";
+      hash = "sha256-J+o8o71T2rNLbcxjiTbW2FLtJTTIrUCcbALvH5upoqg=";
       name = "kmods-qualcommax_ipq50xx-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/kmods/6.18.64-1-89d0db7c61e2f32bb4b144f4fbb18121/packages.adb";
     };
@@ -289,7 +290,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/packages/";
     sourceInfo = {
-      hash = "sha256-aUfPbLF67HyWiKRRoQC7vFjSMrtBaDgPHM/DNzwHNic=";
+      hash = "sha256-/W/IL3nHJnUncpQDyhmJZfKRAcIIxYohHxsQW1nv+8g=";
       name = "qualcommax_ipq50xx-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq50xx/packages/packages.adb";
     };

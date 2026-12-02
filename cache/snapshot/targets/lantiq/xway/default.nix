@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/";
   sha256sums = {
-    hash = "sha256-BvNSPklbRpp2C6DkPSsQ1KYsZeVDqBpkk9P2jmM2Jvs=";
+    hash = "sha256-aOe8u+xC0fg3lI54TQIxqmVPLxvEUyifDZbQiPyCoF0=";
     name = "lantiq_xway-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/sha256sums";
   };
   imagebuilder = {
-    sha256 = "4437eb33ee36e4118675233a839e7224d3cc8a2612f2665d65821d1bfd8950ee";
+    sha256 = "b1429a94a1269298233fb0db21879a278170067c67964e5daa0f1778b2737876";
     filename = "openwrt-imagebuilder-lantiq-xway.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-dcvf3beLi6gv0ptfyG5nzzsNdXmHuvZZ/RKPPq6M+9A=";
+    hash = "sha256-IK9UIVARy/RUnfq5QC/8P4tIBNEJXBVHkliGW900GDw=";
     name = "lantiq_xway-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/profiles.json";
   };
@@ -50,6 +50,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-a06293e33bcd1b36a37630c653fcb644";
     profiles = {
@@ -290,7 +291,7 @@
   kmods."6.18.64-1-a06293e33bcd1b36a37630c653fcb644" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/kmods/6.18.64-1-a06293e33bcd1b36a37630c653fcb644/";
     sourceInfo = {
-      hash = "sha256-KTmRiKvlBQf2riltm66Sl8oxRWFD5zNlt+5Q+VbPZaQ=";
+      hash = "sha256-s9IommdQzqCtqyDEynPWfAvGXqkkmKLCQ4ntaDDFufs=";
       name = "kmods-lantiq_xway-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/kmods/6.18.64-1-a06293e33bcd1b36a37630c653fcb644/packages.adb";
     };
@@ -303,7 +304,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/packages/";
     sourceInfo = {
-      hash = "sha256-xzr0eU6V9eLOt3DafC0Plo9UzCmnZMT5u83jbuc2Q3U=";
+      hash = "sha256-QDEUAK8yNxnpelq114w1CvQuV8GM8mfWVBLx3Q1Yxog=";
       name = "lantiq_xway-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/packages/packages.adb";
     };

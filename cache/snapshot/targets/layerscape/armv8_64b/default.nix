@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/";
   sha256sums = {
-    hash = "sha256-MdbhX+KYZvdiMfx4Lq3WM7brtM8m0a+A7zcfiN+RdJ4=";
+    hash = "sha256-HQJJp2Ayhc0XduRLGtf3sXASICXla+xsw4ff6Q9lXjk=";
     name = "layerscape_armv8_64b-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/sha256sums";
   };
   imagebuilder = {
-    sha256 = "887e177dadd7766a682d3dc75c8208cb1afbfe9088994d25a31217b82e5a7af7";
+    sha256 = "2143c4792e482c97ac901ddd1cdbe9523d82abb30fa2f8177b2ab4d577553ef1";
     filename = "openwrt-imagebuilder-layerscape-armv8_64b.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-WX59exagWjJDNEZ9h/iaLyd5p+kDgxx9p5vhDnZG+rs=";
+    hash = "sha256-S6PwYSwbsvRqYcZzDgt/WFxQiuFiSf3dsVCpztARKsE=";
     name = "layerscape_armv8_64b-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/profiles.json";
   };
@@ -53,6 +53,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-43db5c062034bb93804fe488d2bf028b";
     profiles = {
@@ -175,7 +176,7 @@
   kmods."6.18.64-1-43db5c062034bb93804fe488d2bf028b" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/kmods/6.18.64-1-43db5c062034bb93804fe488d2bf028b/";
     sourceInfo = {
-      hash = "sha256-IPCde+CldS0LKF+eqG2ospUPSnT7t9j7CoAghIEfmrM=";
+      hash = "sha256-8TcEb+IIVtVN2T2a/RBPNX2KnnimX9m681wpkWRZMtw=";
       name = "kmods-layerscape_armv8_64b-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/kmods/6.18.64-1-43db5c062034bb93804fe488d2bf028b/packages.adb";
     };
@@ -188,7 +189,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/packages/";
     sourceInfo = {
-      hash = "sha256-l0Vc5/i3DfGyo+h2KFiPK4Hf0ShqO1TE6M2kqZtel/A=";
+      hash = "sha256-FGX4kVh9LPt8EOSYGiKEKAgYrkK47x+G3ueGCiyNfS0=";
       name = "layerscape_armv8_64b-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/packages/packages.adb";
     };

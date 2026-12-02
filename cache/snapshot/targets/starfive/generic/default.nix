@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/";
   sha256sums = {
-    hash = "sha256-aMRK9NXLzLsNZP0t6D0Lq/SNbCvSzwdW0F2rarr1OYs=";
+    hash = "sha256-lkWtg1epsxpNq1DPZTx3AZg7L5Tt9DA8IVtMjs+IbDk=";
     name = "starfive_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "c0ec853ed187dd3d95e68eb521daea17aa78b196e5501ef314d2fc9959b52bb7";
+    sha256 = "e8de316ea2fde73f424a266c6245a6e5136bdb3d2fa4a4a78e883cbbefacaf1c";
     filename = "openwrt-imagebuilder-starfive-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-VWPOrO+1JVKqNrkefoc20MRdGFsMASbKXhDQ/LHkjIA=";
+    hash = "sha256-SjWHE6v9vrAq+Tijdk8s9/cvMqd+cTyw1aSSqKtXneY=";
     name = "starfive_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/profiles.json";
   };
@@ -47,6 +47,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-b5fa6385dcde2bfa6601c9345470e34e";
     profiles = {
@@ -80,7 +81,7 @@
   kmods."6.18.64-1-b5fa6385dcde2bfa6601c9345470e34e" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/kmods/6.18.64-1-b5fa6385dcde2bfa6601c9345470e34e/";
     sourceInfo = {
-      hash = "sha256-P5I6Icr6937x8IxfRyqKTeeeVjQhwMycF0AxBYyMlic=";
+      hash = "sha256-X23BXW1P2Btp2UUCJo8Od0V6FUnQpI/XjmTpLpYd3X0=";
       name = "kmods-starfive_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/kmods/6.18.64-1-b5fa6385dcde2bfa6601c9345470e34e/packages.adb";
     };
@@ -93,7 +94,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/packages/";
     sourceInfo = {
-      hash = "sha256-NFJcmLJQVPqYys/275jNHL+ZKpOF8sGSu2ze2MF/+L4=";
+      hash = "sha256-wTx5zhqMfBQbonBOhwu/xr4EnEkjLcTay9gNdpMAYU4=";
       name = "starfive_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/packages/packages.adb";
     };

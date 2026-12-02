@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/";
   sha256sums = {
-    hash = "sha256-WgIc/qr3Aao33hzHB3A6YtKyP1yw1/m709otAKYZVaw=";
+    hash = "sha256-TUOTFhrPIyAnJ0gP7bcDJFWXo64hfY3ggaMGrJi3qB8=";
     name = "x86_legacy-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/sha256sums";
   };
   imagebuilder = {
-    sha256 = "6568e63b30b707dec94b071c87f06e36632349c078ba069987129a4decc434b3";
+    sha256 = "b8aa2fe903b99280246d16110223192bc75e982fe49148fa6bbe4240b6f93895";
     filename = "openwrt-imagebuilder-x86-legacy.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-XKd9zxFSoYescb1KvW5IZG/IkSeoh9FkdDj46ujKBOI=";
+    hash = "sha256-iN6NUaiHBA0hDRPy9FmxJKW9XzYkMGW/PediHdpx2rM=";
     name = "x86_legacy-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/profiles.json";
   };
@@ -52,6 +52,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "video-support"
     ];
     kmods_target = "6.18.64-1-5e5e94fff0959fb01536c04d14aca07f";
@@ -79,7 +80,7 @@
   kmods."6.18.64-1-5e5e94fff0959fb01536c04d14aca07f" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/kmods/6.18.64-1-5e5e94fff0959fb01536c04d14aca07f/";
     sourceInfo = {
-      hash = "sha256-XB8YDt/p7/0ofZSIZqMpkLsw31jC9UJUidrYtMexRAw=";
+      hash = "sha256-5/5Eg9ZpiqyxBm8f7CgxVL2T7riQmji8DAA12wi8g4M=";
       name = "kmods-x86_legacy-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/kmods/6.18.64-1-5e5e94fff0959fb01536c04d14aca07f/packages.adb";
     };
@@ -92,7 +93,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/packages/";
     sourceInfo = {
-      hash = "sha256-bA3YVd0NZKiKDFK1XsNwJPN07KFKiQ2f/GmX/dj3Fjs=";
+      hash = "sha256-TbjXJMpdpcDksrxiYDJcKsm6KkbR4OhRvirq+ZGcjsE=";
       name = "x86_legacy-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/x86/legacy/packages/packages.adb";
     };

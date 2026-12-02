@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/";
   sha256sums = {
-    hash = "sha256-gJyhjNFdp0WoYmXT27hh7sBntsAXl41ji4D2pf18+0M=";
+    hash = "sha256-9lq4BlALyR03gOAud3Lww5+UFMHMYIQwiw5kFb1PDyA=";
     name = "apm821xx_nand-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/sha256sums";
   };
   imagebuilder = {
-    sha256 = "c7539d69aa52666e0d577a307574d8fe263cbc38bed27cd486c5d5431bbf2ac0";
+    sha256 = "2fca398131263905e0612aaf5cb1cc4f51bc4420aae45543661c607553e90940";
     filename = "openwrt-imagebuilder-apm821xx-nand.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-4bjy0oOJiTN8ebV7data8OuWcHnKtXRZjMPF7kPYmzE=";
+    hash = "sha256-2auPXqK1mPK36ZN4HWAo6QeV+LHumBFqigduz3zi8TI=";
     name = "apm821xx_nand-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/profiles.json";
   };
@@ -53,6 +53,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
     kmods_target = "6.18.64-1-f4aacbc51d675fe2c63b86c924a661a1";
@@ -116,7 +117,7 @@
   kmods."6.18.64-1-f4aacbc51d675fe2c63b86c924a661a1" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/kmods/6.18.64-1-f4aacbc51d675fe2c63b86c924a661a1/";
     sourceInfo = {
-      hash = "sha256-aaq+e21MfEQ3JKL6r1EfeHOnsjufNC5Gm36gcJJSEHY=";
+      hash = "sha256-9Se0sqIGBhOm2R8ofYyi0XZZUUBZqJffHmKknykNtNY=";
       name = "kmods-apm821xx_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/kmods/6.18.64-1-f4aacbc51d675fe2c63b86c924a661a1/packages.adb";
     };
@@ -129,7 +130,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/packages/";
     sourceInfo = {
-      hash = "sha256-6d7uwpN/IzqXk6N1QXNRf5jFtsxgZ99RzoWwrDh3hT0=";
+      hash = "sha256-+AceLf5lMbqpSL77nSXPfKI0NXo5h5GMLknwTkS4XpM=";
       name = "apm821xx_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/nand/packages/packages.adb";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/omap/generic/";
   sha256sums = {
-    hash = "sha256-9GaAmccOhZR3c+v7fPodUQXgTvk0xJJz+/CLDOB/31c=";
+    hash = "sha256-SrJuHt+VurZ9pZCYQyuE0RbPQJGjU3Yok4+1mfAVbIs=";
     name = "omap_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/omap/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "af8265ea4d6f1ba0e3eb7ad836257c20537b9bc4b241a2003b5e0fbe1351b83c";
+    sha256 = "ecc111dd2c6d28b8fb93917a9cf47166c24cb127dcb410face3a9ea72e84dd80";
     filename = "openwrt-imagebuilder-omap-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-8a8Oag1Fkvdxt0hCOBv5TVf4yUzKCw3EBj42kMWoS6k=";
+    hash = "sha256-o0iK1vxPghbayWfa/ghoYkd4x+f6aiBeXse04LX1nOs=";
     name = "omap_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/omap/generic/profiles.json";
   };
@@ -50,6 +50,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-f71c0d8ddb5d9e59a3ea1370b413cf8f";
     profiles = {
@@ -79,7 +80,7 @@
   kmods."6.18.64-1-f71c0d8ddb5d9e59a3ea1370b413cf8f" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/omap/generic/kmods/6.18.64-1-f71c0d8ddb5d9e59a3ea1370b413cf8f/";
     sourceInfo = {
-      hash = "sha256-eVjr5Nhn5in9d/151MfleU1gmHjPpHO+dWe9yQOCq4M=";
+      hash = "sha256-j7wT3ZSVhTsyziQ/Pp8C/xlmVGoOdkCIb6upfhfTVzI=";
       name = "kmods-omap_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/omap/generic/kmods/6.18.64-1-f71c0d8ddb5d9e59a3ea1370b413cf8f/packages.adb";
     };
@@ -92,7 +93,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/omap/generic/packages/";
     sourceInfo = {
-      hash = "sha256-Yk2CACj0HmXKmG/BVqjO+65rpDLEKlh7IJcdmZjcXfE=";
+      hash = "sha256-7H79iAnilfUnGefOYOuDH972hvIOobtGLaRvekVYIrs=";
       name = "omap_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/omap/generic/packages/packages.adb";
     };

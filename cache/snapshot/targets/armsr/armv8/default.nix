@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/";
   sha256sums = {
-    hash = "sha256-URinZLb+j7xUFbkQ4XJENS1/fyLPQzbuhcQCxMzhKwg=";
+    hash = "sha256-Qk79s9jT94VQCaylpl2Rw5kTqhyaCG8FuNWVrTMFy9Q=";
     name = "armsr_armv8-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/sha256sums";
   };
   imagebuilder = {
-    sha256 = "af4ebc9a35242a820c845bf5e440d2929ca239db8236badce8b674d26cb564eb";
+    sha256 = "d2493c6906951520d209e73f383ef6711d6cbf77a76bad3e92eabd8c0d9b8149";
     filename = "openwrt-imagebuilder-armsr-armv8.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-5vDF2ZsmmyVe4pta4Wbk0zMfjFKH24exYRF68h+0FPA=";
+    hash = "sha256-6inqkHu03qf584NTbmcUnB/5AGZMb0rfnx+Vitlv2F0=";
     name = "armsr_armv8-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/profiles.json";
   };
@@ -51,6 +51,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "video-support"
     ];
     kmods_target = "6.18.64-1-f00d103f3432213a11903c9e868af107";
@@ -93,7 +94,7 @@
   kmods."6.18.64-1-f00d103f3432213a11903c9e868af107" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/kmods/6.18.64-1-f00d103f3432213a11903c9e868af107/";
     sourceInfo = {
-      hash = "sha256-PulvBfRd1HRoynlXfTxQksz6SJ/g1aBAqhG4BzSIp2M=";
+      hash = "sha256-HMfosEkGtY+O1/e2lAJLAUY/SQWVZekratsQe1fJPLw=";
       name = "kmods-armsr_armv8-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/kmods/6.18.64-1-f00d103f3432213a11903c9e868af107/packages.adb";
     };
@@ -106,7 +107,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/packages/";
     sourceInfo = {
-      hash = "sha256-UvbMEy36z793BqsVKmvykb8jN8reUF+L+NPpgyVPaAY=";
+      hash = "sha256-ezkWugLwj7tX7xuLQpBM0F7GRSKAJ+bVCQTAVv5REFM=";
       name = "armsr_armv8-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/packages/packages.adb";
     };

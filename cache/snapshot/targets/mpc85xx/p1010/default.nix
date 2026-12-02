@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/";
   sha256sums = {
-    hash = "sha256-BAnqEmpupiUK++wTgUmFZnMb5hIVauEuktnOcszYwKs=";
+    hash = "sha256-K0YzhHI0bgcgcWwbNh/5RKdkvdQxPW0IRaA24YPNFuM=";
     name = "mpc85xx_p1010-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/sha256sums";
   };
   imagebuilder = {
-    sha256 = "f140fe2c81ceab73ef241ee915df9cfd52fb0dac323a49be6f70362d7e004fe0";
+    sha256 = "2219159eb4e78cf63d60640a0adde6e95dba219faa495580ab0936fb09190141";
     filename = "openwrt-imagebuilder-mpc85xx-p1010.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-nWqAyKKCuHLCsRcwV40IubdMw8Hki78/F6FwNaa+zLQ=";
+    hash = "sha256-E9WeOLdf2ldc0tZjvibpDBdq9qti9Go/5UoFgBA+qJA=";
     name = "mpc85xx_p1010-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/profiles.json";
   };
@@ -53,6 +53,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
     kmods_target = "6.18.64-1-dad31a9ca0293a4e326c9e9c70a8f43c";
@@ -91,7 +92,7 @@
   kmods."6.18.64-1-dad31a9ca0293a4e326c9e9c70a8f43c" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/kmods/6.18.64-1-dad31a9ca0293a4e326c9e9c70a8f43c/";
     sourceInfo = {
-      hash = "sha256-ADN0yYhz0J6SxY/zlEwCLyNsaXDlThL/IaTc9vFi2Jk=";
+      hash = "sha256-pak2YF0mZHHnr9r+z5D5nkV1V/3Gcutjc7MTRa2K6gw=";
       name = "kmods-mpc85xx_p1010-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/kmods/6.18.64-1-dad31a9ca0293a4e326c9e9c70a8f43c/packages.adb";
     };
@@ -104,7 +105,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/packages/";
     sourceInfo = {
-      hash = "sha256-pGNOzXVclSMz37s2IM2jDAMHJAJjnaBDc2NxDvEnYo4=";
+      hash = "sha256-KIclOniFY//38Pa2lSUvBfTGtUVVagq6eIklobCBnAE=";
       name = "mpc85xx_p1010-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/packages/packages.adb";
     };

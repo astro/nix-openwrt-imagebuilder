@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/";
   sha256sums = {
-    hash = "sha256-nMVkHynaei2ftLiPfTXWuQ46xrvr5PROaH/bJ/GKWZo=";
+    hash = "sha256-C60YOFSeew7p3vK8C82GNxsFKLaeWgJ7hflKLbRJpwU=";
     name = "tegra_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "530fbf3fed53ff573bf250a67a3290eef2a79b3371f3985854ed4ec3c5c3f96b";
+    sha256 = "c4d95f08d08281fc6e9205f2177a5bcdd9d6820bfb720324e2887b1ab02a0744";
     filename = "openwrt-imagebuilder-tegra-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-Zq0VjOWD7239o4t0gWKyDobKlyKUSVGjZ3t13sCE4P4=";
+    hash = "sha256-dHKJAB1/yIYspYs6PrrY9HLE8s3TQt0LDlSBVAlMMV0=";
     name = "tegra_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/profiles.json";
   };
@@ -50,6 +50,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "video-support"
     ];
     kmods_target = "6.18.64-1-dcbff0bc2555cb96c7fd2449073c593b";
@@ -70,7 +71,7 @@
   kmods."6.18.64-1-dcbff0bc2555cb96c7fd2449073c593b" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/kmods/6.18.64-1-dcbff0bc2555cb96c7fd2449073c593b/";
     sourceInfo = {
-      hash = "sha256-LJL+pchB6TWIL/diMAiiZQ+A2LoC4B4jb8qlHcmeSxc=";
+      hash = "sha256-ubitCgtI8Pulec5HJ5/oSrdbh1/WkqbcoV0qV+clhGI=";
       name = "kmods-tegra_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/kmods/6.18.64-1-dcbff0bc2555cb96c7fd2449073c593b/packages.adb";
     };
@@ -83,7 +84,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/packages/";
     sourceInfo = {
-      hash = "sha256-J69gkKgokA4TryVObU0RMA+bVUc+1s7S3wK7WPCQ/k8=";
+      hash = "sha256-jyMDHezSQCy3D2jI7P5NjX3sM5b4vgjuK7mwAiXIeg4=";
       name = "tegra_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/packages/packages.adb";
     };

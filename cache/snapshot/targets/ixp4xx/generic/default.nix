@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/";
   sha256sums = {
-    hash = "sha256-2XF7msJBAYgcGQVNDVIB5hI6RJ5eiDkxB9kGshQPvx8=";
+    hash = "sha256-x7LnfyIOr3yMOf95GUexl5G7lVwG9TjdTShDyu3zjIg=";
     name = "ixp4xx_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "cb089619adf5024a1ec5fd2a97f6bb7e1136213961c7ffa6e2aeb5096580b268";
+    sha256 = "6ea30e6851c921153d659ded4db34e2e9627256111a4798f95b4ffe9bfad9476";
     filename = "openwrt-imagebuilder-ixp4xx-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-DVTEpFFNxbIQxgg0pLnviw+JFSP+8YCIKOOfqbxUjLQ=";
+    hash = "sha256-uswLpN6G+FqRZCiS0jiAVvrlL6cduwOzCh713KPfZ6c=";
     name = "ixp4xx_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/profiles.json";
   };
@@ -52,6 +52,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-71c0d82d408c1caf36414213610fc4d2";
     profiles = {
@@ -101,7 +102,7 @@
   kmods."6.18.64-1-71c0d82d408c1caf36414213610fc4d2" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/kmods/6.18.64-1-71c0d82d408c1caf36414213610fc4d2/";
     sourceInfo = {
-      hash = "sha256-rB8gv2uM6Jw6/F6jpKuB6tn04UqTONfcul0+D7QPZdA=";
+      hash = "sha256-q2RVy6p08h+svkAZekfdYMefe1ziBxqPhOgwEneuaUU=";
       name = "kmods-ixp4xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/kmods/6.18.64-1-71c0d82d408c1caf36414213610fc4d2/packages.adb";
     };
@@ -114,7 +115,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/packages/";
     sourceInfo = {
-      hash = "sha256-ykT4erMePQbiuXJEoz8e6+zolcJwnCZwip5zw8N+nlY=";
+      hash = "sha256-Wr6UnHtLVkQoiDTlhYrXvbrxVP7R4Mg4IJPNczgh+T8=";
       name = "ixp4xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/packages/packages.adb";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/";
   sha256sums = {
-    hash = "sha256-jIcHFN/bcpo0HiOMuICHk0Ec7TlgKD5Xq2btVxEm2M0=";
+    hash = "sha256-K1PGyLNj9jgjxg4s1qJAMlkMY8cETzLLvUWm6M1Lxq8=";
     name = "at91_sam9x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "e437d9bf0486ff2b1dd5924bbf869b12724b437d1199a81ba90d1b1861de2c87";
+    sha256 = "a5a77bc84dadf4c25e1fb5b3def4078d242ad884a3fcc31c8c46a701bfcb4aca";
     filename = "openwrt-imagebuilder-at91-sam9x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-PrJ0fhZZ6fxbjoKKrNwFrlbN/KLuFwrSL7A/6PRqAmo=";
+    hash = "sha256-ju/4fqmy61dNIBzXZLRCfjf+yilpIbPtvwkfpAkkrms=";
     name = "at91_sam9x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/profiles.json";
   };
@@ -50,6 +50,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-8c22fa6af6c18ae58719f9598ac1549f";
     profiles = {
@@ -128,7 +129,7 @@
   kmods."6.18.64-1-8c22fa6af6c18ae58719f9598ac1549f" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/kmods/6.18.64-1-8c22fa6af6c18ae58719f9598ac1549f/";
     sourceInfo = {
-      hash = "sha256-jhjag48tBY6p+UEoWHqXV5UjbuhF2Ke9Q9Due3B1f9k=";
+      hash = "sha256-WAGutGkR3JKeGcWaPdXlBH8vrOUTrlhxgt/xzrYZGnQ=";
       name = "kmods-at91_sam9x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/kmods/6.18.64-1-8c22fa6af6c18ae58719f9598ac1549f/packages.adb";
     };
@@ -141,7 +142,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/packages/";
     sourceInfo = {
-      hash = "sha256-rr5BUxG+qW2oFYeFbhkLF4DLwV4t2G3tcfc7EmbPoeE=";
+      hash = "sha256-m6yT0TwdqqvV7//pEyVacTAY5SMOGImQSD7LEV8+KpA=";
       name = "at91_sam9x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/packages/packages.adb";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/";
   sha256sums = {
-    hash = "sha256-LZhki7aMJ3uGC8lFHT2JlGG+gZT59MlreWbtHIV2UmI=";
+    hash = "sha256-i6icqNQnkxicm5SR9cYMk6LYkW3tavt6Cqjj6RoXsTI=";
     name = "ramips_rt305x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "729b93321183a767285d1e9de291a6557b05fba27bda6d7cd96339724497d132";
+    sha256 = "d2a722da05883ed5d8eb905412a65cd03c83a4301fb9111185742a18232c55d3";
     filename = "openwrt-imagebuilder-ramips-rt305x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-F8anZQszLt8q4TIFCc2FzVVVkM2sI/8GYH4xDNEhyPw=";
+    hash = "sha256-/40ygwpXq6GfS/atAv9QxbeqBeEPA0v/fTYTe4wY9qA=";
     name = "ramips_rt305x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/profiles.json";
   };
@@ -50,6 +50,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
     kmods_target = "6.18.64-1-cda82ca9f652dc5154ded02ab604d17b";
@@ -113,7 +114,7 @@
   kmods."6.18.64-1-cda82ca9f652dc5154ded02ab604d17b" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/kmods/6.18.64-1-cda82ca9f652dc5154ded02ab604d17b/";
     sourceInfo = {
-      hash = "sha256-sBC/kFGEczKBS304EHQ3q+TpNXTFkzKJuW/92oK0Gck=";
+      hash = "sha256-2jtPGScE2B9uo2Pmp7keAQfj1XxYCd0uMvPmOWkmYO4=";
       name = "kmods-ramips_rt305x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/kmods/6.18.64-1-cda82ca9f652dc5154ded02ab604d17b/packages.adb";
     };
@@ -126,7 +127,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/packages/";
     sourceInfo = {
-      hash = "sha256-cXRbLqi74QBFhi7RC9FhaXV46qpQ4q+KwVH4WqtOGeM=";
+      hash = "sha256-kURz5XxgS2IBcjw1lS11cByMwoBZj0P9mm0YXtLyGQg=";
       name = "ramips_rt305x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/packages/packages.adb";
     };

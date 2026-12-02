@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2710/";
   sha256sums = {
-    hash = "sha256-+zUTcgl+WRGT+ahNI1stA/v0QE6fG/+zMd9iyFIECDs=";
+    hash = "sha256-fgdYy2SMkAsKUXoctgPC6RI3LcEMVaz6mPlOFzjIG6s=";
     name = "bcm27xx_bcm2710-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2710/sha256sums";
   };
   imagebuilder = {
-    sha256 = "bc172497b9ec3ccd1434c9b7eba095c2c46a04d8e5d3734ac3fe121394be668f";
+    sha256 = "181d3417a60c7ca7ee42fff7cdc3a26a045450645a0e45a5c068f38cad97f38d";
     filename = "openwrt-imagebuilder-bcm27xx-bcm2710.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-G8NNK4E5L5P0KXEKh5Z7NB707TcVqjFhaBtS0r74Sg4=";
+    hash = "sha256-wLb8x3RFtBvzurSs45bMsziHzV9CeY99rxpX/7u6E4E=";
     name = "bcm27xx_bcm2710-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2710/profiles.json";
   };
@@ -54,6 +54,7 @@
       "uci"
       "uclient-fetch"
       "urandom-seed"
+      "ustp"
       "video-support"
     ];
     kmods_target = "6.18.64-1-643083969de3a8619c0ff22c279d225b";
@@ -73,7 +74,7 @@
   kmods."6.18.64-1-643083969de3a8619c0ff22c279d225b" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2710/kmods/6.18.64-1-643083969de3a8619c0ff22c279d225b/";
     sourceInfo = {
-      hash = "sha256-hlWiH6xWp/rl4/6PMsSj4qbZV8nAGJ284W+qIsyL8yo=";
+      hash = "sha256-EsfMlqbJPVSlM4nV0VwbB6aRKcly/60004xfilKcIXM=";
       name = "kmods-bcm27xx_bcm2710-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2710/kmods/6.18.64-1-643083969de3a8619c0ff22c279d225b/packages.adb";
     };
@@ -86,7 +87,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2710/packages/";
     sourceInfo = {
-      hash = "sha256-P/8lBDRSjX9T0GZIzkRnNdPBR8icEjtffbGFJA8p5js=";
+      hash = "sha256-PjgTqTTFBIqbAulRVPFRlyknHppY6lxFCrRTksV8Zfk=";
       name = "bcm27xx_bcm2710-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2710/packages/packages.adb";
     };

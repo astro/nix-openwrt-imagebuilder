@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/";
   sha256sums = {
-    hash = "sha256-XUjTMmUyYSZtUaZyemVeXJZxGhufn/Bh9i/uFXa+8n0=";
+    hash = "sha256-TlI6Opxx+vJ4583+lcf1GxBgpOrGPCmZVY3JTtcpuZk=";
     name = "bcm47xx_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "ee6161f77cc2a8dc201ecf1078fa4d8b9a52430780cdcac4d3ace3a7e5e2289a";
+    sha256 = "9a293f47fc512f6dfc0f9409ca02a8244748d6399064cdd87503796bf94d1067";
     filename = "openwrt-imagebuilder-bcm47xx-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-o6LffOGlXuCQp68BnJ6+FwBMZsmIU2bYPz7JQ3Dgjao=";
+    hash = "sha256-AWzgmolIovPa8vVNZXdQVpY8iaKIRTEQvOlqQcOMoeM=";
     name = "bcm47xx_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/profiles.json";
   };
@@ -52,6 +52,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
     kmods_target = "6.18.64-1-090bad3f7ec2769033728c758af08148";
@@ -92,7 +93,7 @@
   kmods."6.18.64-1-090bad3f7ec2769033728c758af08148" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/kmods/6.18.64-1-090bad3f7ec2769033728c758af08148/";
     sourceInfo = {
-      hash = "sha256-qceSYfssT8cQxw65Jnx4AjV0B1UOZjsyklpHPeAwmj8=";
+      hash = "sha256-POvt9O/S+/IR+bI6SYXhP26TDEREdvcU76HXS79yYwM=";
       name = "kmods-bcm47xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/kmods/6.18.64-1-090bad3f7ec2769033728c758af08148/packages.adb";
     };
@@ -105,7 +106,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/packages/";
     sourceInfo = {
-      hash = "sha256-e/G4+6mEVw/OsYBkO5iJnV8HXT4P4YHbNDhJZ0Y+zd8=";
+      hash = "sha256-n3WJ8QznKIFJLIJtlpICJkM3CZHhmpT8dBy1nXE3Pho=";
       name = "bcm47xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/packages/packages.adb";
     };

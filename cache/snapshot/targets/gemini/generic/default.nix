@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/";
   sha256sums = {
-    hash = "sha256-2scelsY1f27Fas6bqpaErXnwa7uNqnlLo1JifhYnuUQ=";
+    hash = "sha256-qB9o5lrgOfuyxfkQYpOKNKc6Ujiyisqp4XqLhMxK/uw=";
     name = "gemini_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "a80e6e767ff0f9742c917ea386919f27168d140f500ec18b378243659b65e9c3";
+    sha256 = "9da7f30fbcb3337fa37b496847a63dc50c26a7b44060c213e3ac4cb6c858d32c";
     filename = "openwrt-imagebuilder-gemini-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-aAJjQW/0w8Mh3dTqUavHkDBYneozPS6YyDdKvAre4PA=";
+    hash = "sha256-l/zrToQelOi6TXe+8W0LXEJx2o01nzEyBBgsUVapTig=";
     name = "gemini_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/profiles.json";
   };
@@ -51,6 +51,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "video-support"
     ];
     kmods_target = "6.18.64-1-51a1712536c7c6c401b42fc0c7bd593f";
@@ -255,7 +256,7 @@
   kmods."6.18.64-1-51a1712536c7c6c401b42fc0c7bd593f" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/kmods/6.18.64-1-51a1712536c7c6c401b42fc0c7bd593f/";
     sourceInfo = {
-      hash = "sha256-EU/lVztQc6yKxyZ+KA4cxnXQ9Et7+7FAEbtEPgdCFBM=";
+      hash = "sha256-fon78SkFx9CHLDHnJeMxEfz0U+x7UMB9DPAGFXPxgXs=";
       name = "kmods-gemini_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/kmods/6.18.64-1-51a1712536c7c6c401b42fc0c7bd593f/packages.adb";
     };
@@ -268,7 +269,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/packages/";
     sourceInfo = {
-      hash = "sha256-7oPRFMUpjBH07v1nLleFZpMTVgeGn4Uhenj2BV7Jwn0=";
+      hash = "sha256-1yLPzu3MJgdt9yXO7k/5lV/W+hdcxXgSfCJM2ZFg8zg=";
       name = "gemini_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/packages/packages.adb";
     };

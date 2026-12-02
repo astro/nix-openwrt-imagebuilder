@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/";
   sha256sums = {
-    hash = "sha256-DcWi0wX9Q37h2dMK8OzYMuse+DJem+/aUuh9nSup6jw=";
+    hash = "sha256-7CFkh6CEy9BXho3Ww/8DMpLs691UPw1Cq5gjXGaDxZE=";
     name = "realtek_rtl838x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "b5d13e01f9616d0a77478a3b91ee0c5f47988dce1c58278d1426af067c20b1c1";
+    sha256 = "558d39e9948a476edafb9c80bceba7231b71fc055746605540d5c26b339ff998";
     filename = "openwrt-imagebuilder-realtek-rtl838x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-LEp9ZA6hwiaCQsunU52jvYC8xq2G0JV4Ty6AVahdYjk=";
+    hash = "sha256-nBSYXESLX4euXPpztpa4H4UeoqK/VVl1/tvHuPmYfKA=";
     name = "realtek_rtl838x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/profiles.json";
   };
@@ -57,7 +57,7 @@
         device_packages = [ "realtek-poe" ];
       };
       d-link_dgs-1210-10p = {
-        device_packages = [ "realtek-poe" ];
+        device_packages = [ "kmod-pse-realtek-mcu-uart" ];
       };
       d-link_dgs-1210-16 = {
         device_packages = [ ];
@@ -229,7 +229,7 @@
   kmods."6.18.64-1-3c4fc0742cf2e4f6feb72ba334bf445f" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/kmods/6.18.64-1-3c4fc0742cf2e4f6feb72ba334bf445f/";
     sourceInfo = {
-      hash = "sha256-Zwx9qWkbWfs8wPQpztzVZxdu4FQ5LTxc18CA//iet2Y=";
+      hash = "sha256-eJhk+NkKSmvTUyEm4SseZrwzFlI6i/9TNuXoCDuQKpI=";
       name = "kmods-realtek_rtl838x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/kmods/6.18.64-1-3c4fc0742cf2e4f6feb72ba334bf445f/packages.adb";
     };
@@ -242,7 +242,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/packages/";
     sourceInfo = {
-      hash = "sha256-nFjVSunu1nNyMxjF0ZNxE+EMYzi6BQMfoGvWHAgpT7E=";
+      hash = "sha256-7vG2lt2Uq1K85GHftgVd/rOb5zq6KHFU3eGERlSVXYI=";
       name = "realtek_rtl838x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/packages/packages.adb";
     };

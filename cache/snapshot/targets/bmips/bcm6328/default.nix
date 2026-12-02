@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/";
   sha256sums = {
-    hash = "sha256-OmFwdiSr+Er+fY0lfOOBd8KgR0As31rBSw9wiLcNFws=";
+    hash = "sha256-DeP1YYiP6WV3nBPjMLxcfxLK24vdEKw0iTPrLNWafy8=";
     name = "bmips_bcm6328-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/sha256sums";
   };
   imagebuilder = {
-    sha256 = "ed830ed6896fb0d5e9827328e13545acc7a1c07eeff030b77bdb253c2415d53e";
+    sha256 = "afc43a4a78a2b211eb0bf0e1fb443607422a1f85558dc51eba8486110a639212";
     filename = "openwrt-imagebuilder-bmips-bcm6328.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-G05QcTfHKmvgdXwJJiZWpK0Qqozj5veSS+DZD5DnOeg=";
+    hash = "sha256-8g6cmBDNjGN86KcjtaRAc6HUW2zH1hU+TSTvWARvEmM=";
     name = "bmips_bcm6328-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/profiles.json";
   };
@@ -49,6 +49,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-f1756a6a5fcc3d62ffac870be9c8f272";
     profiles = {
@@ -145,7 +146,7 @@
   kmods."6.18.64-1-f1756a6a5fcc3d62ffac870be9c8f272" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/kmods/6.18.64-1-f1756a6a5fcc3d62ffac870be9c8f272/";
     sourceInfo = {
-      hash = "sha256-X9DFv70IT9/StGWvfjVuUSmRuEZkoxUb0d9VzS3188c=";
+      hash = "sha256-x9kZZaXRaz5azo6u66HjY62/ojR+gj+1QENqYlkBhSI=";
       name = "kmods-bmips_bcm6328-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/kmods/6.18.64-1-f1756a6a5fcc3d62ffac870be9c8f272/packages.adb";
     };
@@ -158,7 +159,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/packages/";
     sourceInfo = {
-      hash = "sha256-IBVpfG0mAGHslz+dOwu5DA/vE0f3sTpzDckE5pQDRNs=";
+      hash = "sha256-ISYAQWEHtXO4p/5y1vr/xZHmOYj7wXEHUEUc2XYQxKM=";
       name = "bmips_bcm6328-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/packages/packages.adb";
     };

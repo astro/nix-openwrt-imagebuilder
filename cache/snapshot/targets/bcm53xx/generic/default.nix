@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/";
   sha256sums = {
-    hash = "sha256-L+g093hieyc16e07evPILKACZSLIgexFF0shGcEBB2I=";
+    hash = "sha256-sz0lDmV4lReLwwYlbC82b5hUZo15Nmpv9p/PEjNkHTQ=";
     name = "bcm53xx_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "ee344b54b8b9f834abbadf40cd8297a60b785f5f6171a59014b7dbeef901c2a4";
+    sha256 = "47b3dc454528e85ae77d777c6da8f2843324a0044886d0d05167aca430d7bb44";
     filename = "openwrt-imagebuilder-bcm53xx-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-mY6CM9l0T3dL9RsdcDmpFDK422f+/BWQ+4i8GcNqJkY=";
+    hash = "sha256-+8fDZgtRD4GKd8Svcf/j6Su8iWOViERMBPETfVa2/AY=";
     name = "bcm53xx_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/profiles.json";
   };
@@ -53,6 +53,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-b5f58409e66810778459233877ed26d2";
     profiles = {
@@ -510,7 +511,7 @@
   kmods."6.18.64-1-b5f58409e66810778459233877ed26d2" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/kmods/6.18.64-1-b5f58409e66810778459233877ed26d2/";
     sourceInfo = {
-      hash = "sha256-6LlsLhXH1z9+Q2XF4K2Gtj1YHEObhqbONYnPhoyGVB8=";
+      hash = "sha256-X6DMoqGjRllgWRjp4Z+v158ufyyDEthoqr1RUiyJIA0=";
       name = "kmods-bcm53xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/kmods/6.18.64-1-b5f58409e66810778459233877ed26d2/packages.adb";
     };
@@ -523,7 +524,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/packages/";
     sourceInfo = {
-      hash = "sha256-e5VULurj55DNWkaJctQCwHhNWtpRKELZzFbHdZE61+w=";
+      hash = "sha256-5HrC7g+Llyt+j3elWoTzOtJdnxhQ8Wc8BxGvyGqxRXE=";
       name = "bcm53xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/packages/packages.adb";
     };

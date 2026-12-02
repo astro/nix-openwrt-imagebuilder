@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/arc_archs/luci/";
     sourceInfo = {
-      hash = "sha256-nYev2rJ+paqjed+GsGK/fZ9pDWVndIhWjcbW8wo8LpU=";
+      errcode = 1;
       name = "arc_archs-luci-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/arc_archs/luci/Packages";
     };

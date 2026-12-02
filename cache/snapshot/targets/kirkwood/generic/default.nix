@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/";
   sha256sums = {
-    hash = "sha256-W8eRNr7JVQJFp/CQFb4ey3UypOh5Y7Jj5XPG9DR6Ct8=";
+    hash = "sha256-H7AmiDS9gnwdA+EwvL9LgzB2H/SIhaXV2cQ5XMwaeSM=";
     name = "kirkwood_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "1ea42cf4230a98c5ece920ea0ed2f8048680c13edb8bb9ee4e790995747e58f4";
+    sha256 = "5b540515bc0cf9de7882b4628e529f67c350b13d9dc8a32f3aa09d53757a51eb";
     filename = "openwrt-imagebuilder-kirkwood-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-6GDJr7yG1oenqo7LLsg4yIKwxM8QXDnFTjB7ADGhC/Q=";
+    hash = "sha256-o0EF2mF/uhEqHAiIn5TMjkG7D3BWWy6z43BCVohzcNU=";
     name = "kirkwood_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/profiles.json";
   };
@@ -49,6 +49,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-51c203e4e1592f3a5c850978cf64114e";
     profiles = {
@@ -288,7 +289,7 @@
   kmods."6.18.64-1-51c203e4e1592f3a5c850978cf64114e" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/kmods/6.18.64-1-51c203e4e1592f3a5c850978cf64114e/";
     sourceInfo = {
-      hash = "sha256-SYuMttZfLl4XZoq0EJo0trvoNGFkYdQhbbR6Eh5bM2A=";
+      hash = "sha256-nZsm8fZTmdHb2dWqO+C6TRDkjqGwiAXDSd3+jRnuWq8=";
       name = "kmods-kirkwood_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/kmods/6.18.64-1-51c203e4e1592f3a5c850978cf64114e/packages.adb";
     };
@@ -301,7 +302,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/packages/";
     sourceInfo = {
-      hash = "sha256-vfbDv5mjGsrP/I93fubQ1G2AHTuy7MrrFydAC3yEKXU=";
+      hash = "sha256-qgu1oB163EIXvrKPedK6mV60jBWb60mJB/w5akR57wc=";
       name = "kirkwood_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/packages/packages.adb";
     };

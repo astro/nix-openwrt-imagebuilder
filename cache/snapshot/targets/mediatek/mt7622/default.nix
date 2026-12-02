@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7622/";
   sha256sums = {
-    hash = "sha256-P3cJv9BoAkWMjhdhiF/h2pvJ4VAkju3vN1rUW98Xjrs=";
+    hash = "sha256-w47RZShBE5u9iNkaVjC0i56SExo9BIrJGxF8rQ+SlMk=";
     name = "mediatek_mt7622-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7622/sha256sums";
   };
   imagebuilder = {
-    sha256 = "17442911eed2575e16f807ca7048ebad2e5b75fbee592df4b4c36fce2f01a43c";
+    sha256 = "4f689266f661bcd97f6ef39f4f36feb7c34a4d1017f493a67752ebd50a58fc60";
     filename = "openwrt-imagebuilder-mediatek-mt7622.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-6nu1+OfNBTrvM3YF18t7iS2DlR3goKeYy1VVZUJFv0Y=";
+    hash = "sha256-C85Spb9hnFqspE1gc6VHY0WXkwclu+XmPRU66AK1V5E=";
     name = "mediatek_mt7622-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7622/profiles.json";
   };
@@ -52,6 +52,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
     kmods_target = "6.18.64-1-d73898bbc394472430af7ac58d7b52e7";
@@ -188,7 +189,7 @@
   kmods."6.18.64-1-d73898bbc394472430af7ac58d7b52e7" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7622/kmods/6.18.64-1-d73898bbc394472430af7ac58d7b52e7/";
     sourceInfo = {
-      hash = "sha256-Tasc1HBB//jxwpmozaEGqVXk9E6prVld05UoQiPV1Cw=";
+      hash = "sha256-nby1tlw45xE5funJ4Sm/2Q+ZLddEtilM1sPmfAQwnaU=";
       name = "kmods-mediatek_mt7622-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7622/kmods/6.18.64-1-d73898bbc394472430af7ac58d7b52e7/packages.adb";
     };
@@ -201,7 +202,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7622/packages/";
     sourceInfo = {
-      hash = "sha256-4kUsPOLxQQXi+VEwlw3TbAwlh+7hLE9aJR4Wgr2rol0=";
+      hash = "sha256-2TrHbqNug/j/1SzykN524f9QR90mViShe7iXdP2+h7o=";
       name = "mediatek_mt7622-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7622/packages/packages.adb";
     };

@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/powerpc_8540/luci/";
     sourceInfo = {
-      hash = "sha256-kfMoop0hTqIL37g5SIDo3GaN1K6ZdTACupmQ3rdk3tA=";
+      errcode = 1;
       name = "powerpc_8540-luci-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/powerpc_8540/luci/Packages";
     };

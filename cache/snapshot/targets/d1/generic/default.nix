@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/d1/generic/";
   sha256sums = {
-    hash = "sha256-iIAIMJ1goOLNzfEQ+tUUXPdbpZPodKFZSguysw1aZgo=";
+    hash = "sha256-d1kyI6N0Txnu0dzVpzRf/v5Bye4wfSkv1MTGYyL+ieg=";
     name = "d1_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/d1/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "f33c2bcc8f23ca313165fca111f30fddc4792fe26fcc83940395a2e08a9f150a";
+    sha256 = "c4c64ea464616c0330bdb7f9e791c8f9ce69dda278a1400b252b7e945a78265c";
     filename = "openwrt-imagebuilder-d1-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-OeTHgd8ApAn/0qm7KvXhINr6aLg+3Povw1u76mB3MJg=";
+    hash = "sha256-d6gqGD2+hKG7PD2/dQey9hK68wPu5Wn8KykN3RcCMBs=";
     name = "d1_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/d1/generic/profiles.json";
   };
@@ -50,6 +50,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-363afd0016541c8ed1786260a6cc836d";
     profiles = {
@@ -76,7 +77,7 @@
   kmods."6.18.64-1-363afd0016541c8ed1786260a6cc836d" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/d1/generic/kmods/6.18.64-1-363afd0016541c8ed1786260a6cc836d/";
     sourceInfo = {
-      hash = "sha256-27+vZIIV23wW9MF02NztaECr6Om5/L5ej5jDc7PVXt8=";
+      hash = "sha256-CjejDqm1ukvvstnVhXVbfvBoX7rq0YrCt0JU81uqu8U=";
       name = "kmods-d1_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/d1/generic/kmods/6.18.64-1-363afd0016541c8ed1786260a6cc836d/packages.adb";
     };
@@ -89,7 +90,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/d1/generic/packages/";
     sourceInfo = {
-      hash = "sha256-Cdb255VgEDAYj2+V1xsQIMiYxmZMDUDTA/y71CrVqBQ=";
+      hash = "sha256-nPM12JZCS673CBjyqO7MMDOXviVgIFevIM/T0llAt9I=";
       name = "d1_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/d1/generic/packages/packages.adb";
     };

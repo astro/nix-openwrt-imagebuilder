@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for riscv64_riscv64
 {
   sha256sums = {
-    hash = "sha256-es6ACUW5CcN+m3nh0LquMhh0hC02tQVnNU3Lrtc2WK4=";
+    hash = "sha256-wBpHnvcA+WTe56IPgaCe33fqo0Ebb0BjnCvBw8UBgh8=";
     name = "riscv64_riscv64-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/packages/";
     sourceInfo = {
-      hash = "sha256-/nhbZBGIWnsN9qPSBZrKBk2CeYVI31xUqbCI2oLzkFc=";
+      hash = "sha256-H3cNx3AF8NNnMwIHgwLGgytZwHUzNpkBwpX8NExp7LE=";
       name = "riscv64_riscv64-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/packages/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/telephony/";
     sourceInfo = {
-      hash = "sha256-j/j2yaGkSrmSKr5cUb/unkPhsQed7Jq7d15SYeAdVU0=";
+      hash = "sha256-bc9DgsX8lpcYZFc4qx0bMXOe2PoYBTGRStK7JzoaZ4c=";
       name = "riscv64_riscv64-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/telephony/Packages";
     };

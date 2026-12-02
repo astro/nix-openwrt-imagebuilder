@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/";
   sha256sums = {
-    hash = "sha256-JSi4+nLL4pzlrEAxA5BS7MiHSJrymsSwZQHtcI0Nozk=";
+    hash = "sha256-mVysxB4k5hQasFB9iUj5BEgXq/BiLE31v3m+V3XXTR0=";
     name = "lantiq_xrx200_legacy-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/sha256sums";
   };
   imagebuilder = {
-    sha256 = "d69667d70f9cb434b06c4338d972e130ed140966a7f93127ab45f561654303a6";
+    sha256 = "80e2761887b4b7d89010558cc4d4e6bea2a378d455414c184bea3425e90b90b5";
     filename = "openwrt-imagebuilder-lantiq-xrx200_legacy.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-bhWBploLTfqIwR8m9HULlC7tc6Xv804rdxSmb/VgKIY=";
+    hash = "sha256-z0Y+3+8xl2dmrjIOprGWHkRryNABDLFXmTpkNOzy5Mc=";
     name = "lantiq_xrx200_legacy-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/profiles.json";
   };
@@ -59,6 +59,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-576d0c4b8f070f3d7652905d4c9f678a";
     profiles = {
@@ -94,7 +95,7 @@
   kmods."6.18.64-1-576d0c4b8f070f3d7652905d4c9f678a" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/kmods/6.18.64-1-576d0c4b8f070f3d7652905d4c9f678a/";
     sourceInfo = {
-      hash = "sha256-OM9xYxjcoXU++32S+ktMH/OUPkG71N5+XGNUgwxwDxI=";
+      hash = "sha256-qb/xsYX/vp4wvT52X6uxyI5C5TcSGSAsblYjygVLFNc=";
       name = "kmods-lantiq_xrx200_legacy-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/kmods/6.18.64-1-576d0c4b8f070f3d7652905d4c9f678a/packages.adb";
     };
@@ -107,7 +108,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/packages/";
     sourceInfo = {
-      hash = "sha256-49cJLNJGTYPlBDFbCHZ6dLa4oFMBbNaZ76TIDRnoXKM=";
+      hash = "sha256-ZTCDyca/uP3stYV08ZUR15wjISwnPjlDQe6TLFE+TZs=";
       name = "lantiq_xrx200_legacy-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/packages/packages.adb";
     };

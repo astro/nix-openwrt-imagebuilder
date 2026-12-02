@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/packages/aarch64_generic/packages/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-8H3iDQdKFo6x4KRfHLdi1EYCXmArNg1y2125gkvesZI=";
       name = "aarch64_generic-packages-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/packages/aarch64_generic/packages/Packages";
     };

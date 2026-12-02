@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/";
   sha256sums = {
-    hash = "sha256-MQN9YdMu2i8qPi37t8VdBuoGHbKMuS8DzILmeonACOw=";
+    hash = "sha256-PE9P/e0Dv1L9PeHzAn2PCFdmr8GquFa2RcnYOP57I0M=";
     name = "bcm47xx_mips74k-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/sha256sums";
   };
   imagebuilder = {
-    sha256 = "c5c720246ca7dbde21b41d0516e15b56daff24a04d8ff659a43ad4b08e951bcd";
+    sha256 = "74adf929c3c5fcb7d9d37f3868f1c42732b25128a4b2797d39ae40e9e8d561e4";
     filename = "openwrt-imagebuilder-bcm47xx-mips74k.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-YV5SHnJT7KkgmtKpzLX3JjxLr++3i5biKu7MW/dVFao=";
+    hash = "sha256-1Ejkn6YOzMUxrLWu3AEH2xppFmkD9zPlqnVuPjwKu3M=";
     name = "bcm47xx_mips74k-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/profiles.json";
   };
@@ -52,6 +52,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
     kmods_target = "6.18.64-1-7cb100a95f8f45fad6211a6a90cc03cc";
@@ -202,7 +203,7 @@
   kmods."6.18.64-1-7cb100a95f8f45fad6211a6a90cc03cc" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/kmods/6.18.64-1-7cb100a95f8f45fad6211a6a90cc03cc/";
     sourceInfo = {
-      hash = "sha256-QxEZuBoUdHYRH1n+vu6jnGgFjMVIec3OO4hUxJGXroY=";
+      hash = "sha256-pkB8TXt4J6YHLWK4GjtSad/sAYvnltckE8fLVJ/x2O0=";
       name = "kmods-bcm47xx_mips74k-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/kmods/6.18.64-1-7cb100a95f8f45fad6211a6a90cc03cc/packages.adb";
     };
@@ -215,7 +216,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/packages/";
     sourceInfo = {
-      hash = "sha256-pTf8lNL0fb/VIOBpW4MJRcXXXQSKu+BSKCgPIjBQA4Q=";
+      hash = "sha256-fa4XfYMzN4FE9ArFl6Wr0bMKizl+O3+GxlkMfT1uHW4=";
       name = "bcm47xx_mips74k-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/packages/packages.adb";
     };

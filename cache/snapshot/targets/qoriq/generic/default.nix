@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/";
   sha256sums = {
-    hash = "sha256-zDMICzXySXSVnIIBItt9BUFcucQI4iM9jvf+MoAZRDw=";
+    hash = "sha256-gfG7BQ9MqnrZGwL1E6CjXzniZW83b/OzN1bnTtzYhEI=";
     name = "qoriq_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "80468a533096838d1058b27a547fd64df238b978ccbfa3bf92bbb9dbb1271ab9";
+    sha256 = "e6cf8231149ead9ec86ae4d11df95223eb85dde6436a45fa33f68b505d1c9f0b";
     filename = "openwrt-imagebuilder-qoriq-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-9xYuMDFD4c0lsliUE866Lz9WGQSGa6jsf92t9/s49bA=";
+    hash = "sha256-h4qG/AIl8ixHdOjeR4N0V3labo5koq7w+AcZaRLheEU=";
     name = "qoriq_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/profiles.json";
   };
@@ -51,6 +51,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-eebc5491a694b358bedf871df45669fb";
     profiles = {
@@ -80,7 +81,7 @@
   kmods."6.18.64-1-eebc5491a694b358bedf871df45669fb" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/kmods/6.18.64-1-eebc5491a694b358bedf871df45669fb/";
     sourceInfo = {
-      hash = "sha256-sgPkWU96vhUxAwlm/QiyUDu1i4+rs88eGjO5kDF3haQ=";
+      hash = "sha256-/5r5p1RNQCv1rCzk8mXSJQNhqhHJ9HnmdNwj8zrqwKo=";
       name = "kmods-qoriq_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/kmods/6.18.64-1-eebc5491a694b358bedf871df45669fb/packages.adb";
     };
@@ -93,7 +94,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/packages/";
     sourceInfo = {
-      hash = "sha256-X0ZM5iR6yyBiZ3NY5meSV/fIpAv2Ea9za9306i0VmNc=";
+      hash = "sha256-YGTOrcNOCdqn8wxCebXUVJNRs7FNobQtcijoNfg7JTU=";
       name = "qoriq_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/packages/packages.adb";
     };

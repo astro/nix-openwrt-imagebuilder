@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/malta/le64/";
   sha256sums = {
-    hash = "sha256-7fSuly+mI+YzjMNejj5xJ2W8/NgYITbtqVyizQGjuvo=";
+    hash = "sha256-jvTFNC2wfLmzgOM3/uexJgXtFIThHhhsohNLDscCypM=";
     name = "malta_le64-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/malta/le64/sha256sums";
   };
   imagebuilder = {
-    sha256 = "750b473fd7a9935e52ec8b527987a963492d1fd42d6990acb8cfc94ed1c2d749";
+    sha256 = "9831345b633a8892b82e1c9dc8cf0b63b9ee03809171d6438d0a9662bb66753d";
     filename = "openwrt-imagebuilder-malta-le64.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-vYnPRwhBQcI5JdwYr6zVgar97K3V89HBSBAduegwEgg=";
+    hash = "sha256-Es7Uhmgqp9NmMAEdr4CWF1s1raFwQSuEY1ymjp2nm+Q=";
     name = "malta_le64-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/malta/le64/profiles.json";
   };
@@ -51,6 +51,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
     kmods_target = "6.18.64-1-c95ecca46a122b632f96c2d179ccc230";
@@ -63,7 +64,7 @@
   kmods."6.18.64-1-c95ecca46a122b632f96c2d179ccc230" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/malta/le64/kmods/6.18.64-1-c95ecca46a122b632f96c2d179ccc230/";
     sourceInfo = {
-      hash = "sha256-0R9HKzaSu2bFHECnA5o8PGUIcv1RTekmN1C9GZgBI6Y=";
+      hash = "sha256-HXutvokmMRV9NZNOHSOKA5ij4ihroVg3/oqjIZg//Wk=";
       name = "kmods-malta_le64-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/malta/le64/kmods/6.18.64-1-c95ecca46a122b632f96c2d179ccc230/packages.adb";
     };
@@ -76,7 +77,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/malta/le64/packages/";
     sourceInfo = {
-      hash = "sha256-1Z67Z7d+sZGCw+bCmUwl3UfGRBm5WQ+0rdeA0MCIFNg=";
+      hash = "sha256-2PLuUVJ5Rq0k53+a+AGzjTY3lQFLGMQvurDK1TltYK8=";
       name = "malta_le64-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/malta/le64/packages/packages.adb";
     };

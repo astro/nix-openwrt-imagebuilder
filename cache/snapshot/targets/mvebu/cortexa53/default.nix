@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa53/";
   sha256sums = {
-    hash = "sha256-L8L1bh/MCA4PXUD4kQr38nlQzJxFZffRCy6OK9Pq8ts=";
+    hash = "sha256-Qmc9LW4ciObC32jHN4Kd8+rRUxCLj+Sb6OWwLS7vcGA=";
     name = "mvebu_cortexa53-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa53/sha256sums";
   };
   imagebuilder = {
-    sha256 = "8be31c50b67cd339c3bc2f4a159f23175ec2fd61c63337c007c334d10042a10b";
+    sha256 = "e4bed859be2f72548ed46575b875b85c3cec1ef34eb3ed6e5edfe3b6a3670e02";
     filename = "openwrt-imagebuilder-mvebu-cortexa53.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-7ZZ0Y7JNN0za+qk0wDqegxpVnnXPZw1nmDUSuv43keQ=";
+    hash = "sha256-bGjEQ7FemeFmJ0kxjtc0uyWr5pAfzGryg/Z42RsP6rA=";
     name = "mvebu_cortexa53-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa53/profiles.json";
   };
@@ -53,6 +53,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-018d898989061b2880a6c4506aeee295";
     profiles = {
@@ -126,7 +127,7 @@
   kmods."6.18.64-1-018d898989061b2880a6c4506aeee295" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa53/kmods/6.18.64-1-018d898989061b2880a6c4506aeee295/";
     sourceInfo = {
-      hash = "sha256-y83helaaZnPuc9r8eEAJL0+Rmegmo9eMVKn+4ceebQI=";
+      hash = "sha256-si6Z1hqBBYrS/N6vI/Eexw4r3gpt6Sa6y04q8v2NxpE=";
       name = "kmods-mvebu_cortexa53-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa53/kmods/6.18.64-1-018d898989061b2880a6c4506aeee295/packages.adb";
     };
@@ -139,7 +140,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa53/packages/";
     sourceInfo = {
-      hash = "sha256-sGTw95p2EQvv7Upnj8DxoOnR8h+W6GVEl6rwcXFWMIE=";
+      hash = "sha256-kBCck0aujeFMYv4GNW16QRg0YVnYMsAAlpBihfeV4zc=";
       name = "mvebu_cortexa53-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa53/packages/packages.adb";
     };

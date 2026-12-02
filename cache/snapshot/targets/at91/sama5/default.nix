@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/";
   sha256sums = {
-    hash = "sha256-zywSK1Im0Qt38iN2ZvgfI+vDl0CKZzKD8I4vTyVR/28=";
+    hash = "sha256-vjUFdlnH6f/Tq5eqpK6AxEzF/9pY8FpwXinpGLmeLUQ=";
     name = "at91_sama5-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/sha256sums";
   };
   imagebuilder = {
-    sha256 = "cc8d1c61aea1985cf643a226c9f215054395bc53ae7aeb4bbf2614c6c217138f";
+    sha256 = "b2fb872864045acc42f806c39900a6dd5a586f6a61820cef997d76b56b8433a8";
     filename = "openwrt-imagebuilder-at91-sama5.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-zeWpiEPZcl4pPCfDKGBDIS1/z42ZFA9egtX5PqvH060=";
+    hash = "sha256-tbtyhu+adRSSg9QLmqjwPb2ISidsBFRyk4LOgXI5I6Q=";
     name = "at91_sama5-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/profiles.json";
   };
@@ -51,6 +51,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "video-support"
     ];
     kmods_target = "6.18.64-1-36610c050cc5da716445ecd90da5f04a";
@@ -81,7 +82,7 @@
   kmods."6.18.64-1-36610c050cc5da716445ecd90da5f04a" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/kmods/6.18.64-1-36610c050cc5da716445ecd90da5f04a/";
     sourceInfo = {
-      hash = "sha256-vleEh0VNqTEyAUFPFZsgtyKldpeLoAXRp+617MSSil0=";
+      hash = "sha256-FdER/bAgWcHHxef8teWsxVdqdgt2WEtTAmEk2zaacU0=";
       name = "kmods-at91_sama5-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/kmods/6.18.64-1-36610c050cc5da716445ecd90da5f04a/packages.adb";
     };
@@ -94,7 +95,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/packages/";
     sourceInfo = {
-      hash = "sha256-nezAFc9xNZDTSp2a74sGhXmjZRILqw+SRebcczthaZc=";
+      hash = "sha256-07NV759PTTL0C38ndug5uLcm4e6sf1SQGRinG33AtoE=";
       name = "at91_sama5-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/packages/packages.adb";
     };

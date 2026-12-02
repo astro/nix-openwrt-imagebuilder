@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/";
   sha256sums = {
-    hash = "sha256-UgnIi8lSqKir5uSFZjzrER94rmqATkcUc4aitY/zaVg=";
+    hash = "sha256-B60uD66mVIf7QsGIZ4Gyrcb1nTt9ZIdtowJsIW0hCbA=";
     name = "imx_cortexa9-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/sha256sums";
   };
   imagebuilder = {
-    sha256 = "2caaccb8549415960c4422a5a1f07a026c89edd27551b8ff8b1d1297fefcc2b2";
+    sha256 = "27beb51f3403e195def2b11ed9dd0afa72842b8e58d492846d7fec23e0f7540a";
     filename = "openwrt-imagebuilder-imx-cortexa9.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-wc4skr+KhcILY7Deqsgn4ASvshjbJbUtHjTfcinnRMM=";
+    hash = "sha256-Wrjt8f3D9dAKGcPFkYl7L7oOCwCVPAI9QDKBzXP/WwE=";
     name = "imx_cortexa9-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/profiles.json";
   };
@@ -51,6 +51,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "video-support"
     ];
     kmods_target = "6.18.64-1-0e54a45f173dd1339548a128b3e95f06";
@@ -115,7 +116,7 @@
   kmods."6.18.64-1-0e54a45f173dd1339548a128b3e95f06" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/kmods/6.18.64-1-0e54a45f173dd1339548a128b3e95f06/";
     sourceInfo = {
-      hash = "sha256-twOtyYEhSYzXzMixG7QbVi5zn9V46IXfBF/WqDgrpVM=";
+      hash = "sha256-yapm5dw4QCtmv/V0KVAp9555issdZrtyvyvJ5pbOnHE=";
       name = "kmods-imx_cortexa9-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/kmods/6.18.64-1-0e54a45f173dd1339548a128b3e95f06/packages.adb";
     };
@@ -128,7 +129,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/packages/";
     sourceInfo = {
-      hash = "sha256-t9LfBpYlTVsWps78JeRKc0XdIlV13QaZnJCdV5TQhuw=";
+      hash = "sha256-e3UrX5Hw8H1Xvs3OTmK1dx3I3rZ/or7k6Pak2PrloFQ=";
       name = "imx_cortexa9-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/packages/packages.adb";
     };

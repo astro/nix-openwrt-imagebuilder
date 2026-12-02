@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for aarch64_cortex-a72
 {
   sha256sums = {
-    hash = "sha256-7/vrjDlVH1qAtAbe4JlzWap2yQylubnkHN21TWbRvnE=";
+    hash = "sha256-D/XjLehqeWBTNhd/LKrBR2DG/DsRkGOyCB3qdH1U9H4=";
     name = "aarch64_cortex-a72-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a72/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a72/packages/";
     sourceInfo = {
-      hash = "sha256-jKV6Za/OBzJkdZZXIQ0HcqDMBxaNt7DvM2KXT4QpBzs=";
+      hash = "sha256-rkdeKi1Wos87yX6IOfPG44TTHLzb73GRBYrHDy18vFo=";
       name = "aarch64_cortex-a72-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a72/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a72/routing/";
     sourceInfo = {
-      hash = "sha256-XilDuwIfg800UKNSxxBWrmCk6itbSC0vIhyzrYlpqqM=";
+      hash = "sha256-6uA+MN4oVx2JG0Uo5YtfY3ve7wYeyVMKo3ZUgBCoEXg=";
       name = "aarch64_cortex-a72-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a72/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a72/telephony/";
     sourceInfo = {
-      hash = "sha256-r77vM9zlBAnZZEw0yEhM5sT6TDIn49q430nscTkyyg8=";
+      hash = "sha256-lzVnvfX5YhlgwlbmbYu6WPdfxUBuHpoiwYjNgmDwRNM=";
       name = "aarch64_cortex-a72-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a72/telephony/Packages";
     };

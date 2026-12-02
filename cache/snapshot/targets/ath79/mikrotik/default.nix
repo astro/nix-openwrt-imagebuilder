@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/";
   sha256sums = {
-    hash = "sha256-HaQ8UgYipAPiXXXsRKSgyRNjM/g4uTWGpiXaZOei0hI=";
+    hash = "sha256-bC9kHygzkj49yLWxjgF0g5LEe25j151bCN6m8TKNZ7s=";
     name = "ath79_mikrotik-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/sha256sums";
   };
   imagebuilder = {
-    sha256 = "c94182bc867dca9b4556508da3fd543564b4732a02fc38746b0b3407c48881dc";
+    sha256 = "cd1292546c35665c4fe95e50e368a01df44d8754b119b56750940d9bc53b0c33";
     filename = "openwrt-imagebuilder-ath79-mikrotik.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-3kdTY3/lLDxPoTMKRap4Vs2paiqIme13RDjua8PSnWE=";
+    hash = "sha256-FblFc/JqKie3DnNjYmH+R/V1WN60cai3t0AUdKl/bKc=";
     name = "ath79_mikrotik-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/profiles.json";
   };
@@ -53,6 +53,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
       "yafut"
     ];
@@ -217,7 +218,7 @@
   kmods."6.18.64-1-53b28f5f639d251a24cc79adfd064987" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/kmods/6.18.64-1-53b28f5f639d251a24cc79adfd064987/";
     sourceInfo = {
-      hash = "sha256-V2ksSC+uXXaDnYjuU3d1Od9/M+6KSJe73cp6Dz+VjyY=";
+      hash = "sha256-rQ0+bk/XDcFqhZ9BVM3OaXqpGRtHfahxlmKcknBa50E=";
       name = "kmods-ath79_mikrotik-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/kmods/6.18.64-1-53b28f5f639d251a24cc79adfd064987/packages.adb";
     };
@@ -230,7 +231,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/packages/";
     sourceInfo = {
-      hash = "sha256-v2WZnn1ABgyTiWoes1IwjS8vth+DA1vUoXUDvqSDfE4=";
+      hash = "sha256-GgUfiHT6jdJ/nMdCIgfevnzBOEO+DiBs5peSUpMmwjQ=";
       name = "ath79_mikrotik-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/packages/packages.adb";
     };

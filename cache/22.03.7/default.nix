@@ -36,7 +36,6 @@
   targets.mediatek.mt7623 = import ./targets/mediatek/mt7623/default.nix;
   targets.mediatek.mt7629 = import ./targets/mediatek/mt7629/default.nix;
   targets.mpc85xx.p1010 = import ./targets/mpc85xx/p1010/default.nix;
-  targets.mpc85xx.p1020 = import removed 'cache/22.03.7/targets/mpc85xx/p1020/default.nix.tmp';
   targets.mpc85xx.p1020 = import ./targets/mpc85xx/p1020/default.nix;
   targets.mpc85xx.p2020 = import ./targets/mpc85xx/p2020/default.nix;
   targets.mvebu.cortexa53 = import ./targets/mvebu/cortexa53/default.nix;

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/airoha/an7581/";
   sha256sums = {
-    hash = "sha256-OOZDEQ7jEDrOde62h3PPhPVpPoAX0B0obpwGX17TpHE=";
+    hash = "sha256-m9aiijMISYQP6J3w7jyzFT0EHfiuBc8yIgiioXD3EPE=";
     name = "airoha_an7581-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/airoha/an7581/sha256sums";
   };
   imagebuilder = {
-    sha256 = "d8b9b17af8cf1ea7d541512a12df3b56ba93fb02f41418fa2a684488176f4971";
+    sha256 = "0a1353d630117204a1755de6c2241b3c02baaf699ad670ece7f5a144c4ed766b";
     filename = "openwrt-imagebuilder-airoha-an7581.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-PfKUZ3BkdVFpGRWaPXdHZT7d8jN1JJVbPI+FjGtkboA=";
+    hash = "sha256-SOjGLZZH/ZL9KwUp6vjB8H7XnfXzjGzuwUhMh/+VxBI=";
     name = "airoha_an7581-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/airoha/an7581/profiles.json";
   };
@@ -51,6 +51,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
     ];
     kmods_target = "6.18.64-1-fccf39e14237f4641a7d02eca274b51f";
     profiles = {
@@ -135,7 +136,7 @@
   kmods."6.18.64-1-fccf39e14237f4641a7d02eca274b51f" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/airoha/an7581/kmods/6.18.64-1-fccf39e14237f4641a7d02eca274b51f/";
     sourceInfo = {
-      hash = "sha256-xhaeeZ6zZlG/ZJln527uS+iwRSEm4ADd9g8sE0+g3/8=";
+      hash = "sha256-mzzqV/pwegHgHoBdnLg/HDcNH/l9FWWGji6fIq7Zjj4=";
       name = "kmods-airoha_an7581-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/airoha/an7581/kmods/6.18.64-1-fccf39e14237f4641a7d02eca274b51f/packages.adb";
     };
@@ -148,7 +149,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/airoha/an7581/packages/";
     sourceInfo = {
-      hash = "sha256-Af2AAdWOTrkGmwN35Y1Z0uUM44WZ/7k0wCfQ6s5gYxk=";
+      hash = "sha256-8/QTwx7TNuzSYccmJlMl/E4dHIksyyeKvTNLHCCMTM8=";
       name = "airoha_an7581-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/airoha/an7581/packages/packages.adb";
     };

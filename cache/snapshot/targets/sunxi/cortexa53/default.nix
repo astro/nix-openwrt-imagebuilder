@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/";
   sha256sums = {
-    hash = "sha256-BdFYbNqP6Z0dFg5ARQpRJGDEWRODxp3i2Ft8ixN/Wn0=";
+    hash = "sha256-gdEm5f4HtAahJUK65ETm2eamsdujs4RwaBCyJ6XaDHo=";
     name = "sunxi_cortexa53-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/sha256sums";
   };
   imagebuilder = {
-    sha256 = "2311e9f5d94c5d3ec9b31c905787a5fa8d627c049c2a3e62792637c761b7b411";
+    sha256 = "86c99ca2f74975fcb04fc6fba59bda195bd82b15d31836376d707a036ca10bfe";
     filename = "openwrt-imagebuilder-sunxi-cortexa53.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-/3nU64ebykGMmEazfm/LuYQLTnv4IeU9bYZv5NRYiPk=";
+    hash = "sha256-v7ku/IAZasGJ2dLoBJIBw5yHq9k33MWgdXo0HJpUA5s=";
     name = "sunxi_cortexa53-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/profiles.json";
   };
@@ -51,6 +51,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "video-support"
     ];
     kmods_target = "6.18.64-1-9272c7b5e70e452fbbb407a087a02553";
@@ -123,7 +124,7 @@
   kmods."6.18.64-1-9272c7b5e70e452fbbb407a087a02553" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/kmods/6.18.64-1-9272c7b5e70e452fbbb407a087a02553/";
     sourceInfo = {
-      hash = "sha256-87jBgI0WKyFpvEiv3IWcm/npiz5RySjuv+mK0oXfX9Q=";
+      hash = "sha256-aS1dpHxwahschwHwH3QFGsZdXe8/IilV2aUPB5LFgmE=";
       name = "kmods-sunxi_cortexa53-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/kmods/6.18.64-1-9272c7b5e70e452fbbb407a087a02553/packages.adb";
     };
@@ -136,7 +137,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/packages/";
     sourceInfo = {
-      hash = "sha256-86/KzodOvavxBMp0tTWOUyOWRwWRgBnbZAtEUSGp/F4=";
+      hash = "sha256-TS1UskazBKEG+kGTj2gsBWn9oP7wU6qLjs0CYlCozv8=";
       name = "sunxi_cortexa53-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/packages/packages.adb";
     };

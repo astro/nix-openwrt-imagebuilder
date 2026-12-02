@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/malta/be/";
   sha256sums = {
-    hash = "sha256-rH7n3WN7uJzVkOrFGzfSTKIzjLpYB2YAITaXzvbOddI=";
+    hash = "sha256-yt6FoukWkkGTUGu2ZBVCg4AMbaDcJ6gD1WKRk5ZYHGM=";
     name = "malta_be-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/malta/be/sha256sums";
   };
   imagebuilder = {
-    sha256 = "bf5a184ef08dd2ff054a441c32dadcfe88f4906eb3d7e78f51094fcefc6c8184";
+    sha256 = "e8e2dab7c26197f96b536b9f3cbad69bf7f43f0b230c6f5b308a47db4f2c3417";
     filename = "openwrt-imagebuilder-malta-be.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-IlFAcDQ9vV3aQ4spABjWvl7YGCrrzBV4UKjIErjkGq8=";
+    hash = "sha256-06IaQC9BdgbssYU70/wDSQtKI3MMT15KxG41dzQtpHY=";
     name = "malta_be-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/malta/be/profiles.json";
   };
@@ -51,6 +51,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
     kmods_target = "6.18.64-1-3a4cdcb258c2e70f224e97f956721cbc";
@@ -63,7 +64,7 @@
   kmods."6.18.64-1-3a4cdcb258c2e70f224e97f956721cbc" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/malta/be/kmods/6.18.64-1-3a4cdcb258c2e70f224e97f956721cbc/";
     sourceInfo = {
-      hash = "sha256-WlOVlrBkDu0Ipyx6uThKaqLyw/8OoXzt9+L+yu+Nn08=";
+      hash = "sha256-2cMX09ckGquIWDskgyhg5fSYZEVyrTFvicthpnoYSn0=";
       name = "kmods-malta_be-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/malta/be/kmods/6.18.64-1-3a4cdcb258c2e70f224e97f956721cbc/packages.adb";
     };
@@ -76,7 +77,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/malta/be/packages/";
     sourceInfo = {
-      hash = "sha256-Yf8uCU9JnYzyfINRPSwkSaKykgpSsGjxgbYgeKWukWc=";
+      hash = "sha256-6iCWgW2HRFHjcu0GhNK3H8OTF7KuMAhDhC1ex1B5qTw=";
       name = "malta_be-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/malta/be/packages/packages.adb";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/mt76x8/";
   sha256sums = {
-    hash = "sha256-pZ/+ON/tfvD1Y38r31UsZVfxcfAbB7xG4f+sjx96wDg=";
+    hash = "sha256-9RqihXBui5VUlL1NB4q9LYtoKw0hseQ1L73U6b2sQG0=";
     name = "ramips_mt76x8-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt76x8/sha256sums";
   };
   imagebuilder = {
-    sha256 = "d8a89479472cf5a64f92ebfe8685ad4896fc78f2b4e521218e066cf00d2dc0aa";
+    sha256 = "8db2c7b1c8a0d7fd42fcb651a2f18ebc0ab39bae9f0dbb14cd6e8721dfbb4a6b";
     filename = "openwrt-imagebuilder-ramips-mt76x8.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-LiNb+qunsPnYlKaJbmbnauLF2YfMB/+QDpQAKHZMmdg=";
+    hash = "sha256-fl+FfD+yUa87vCY4pOo5fOkz1z4k9+RodJzpr8wz+h4=";
     name = "ramips_mt76x8-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt76x8/profiles.json";
   };
@@ -50,6 +50,7 @@
       "uclient-fetch"
       "urandom-seed"
       "urngd"
+      "ustp"
       "wpad-basic-mbedtls"
     ];
     kmods_target = "6.18.64-1-7d483f01ba5e305632e54664b053e18a";
@@ -811,7 +812,7 @@
   kmods."6.18.64-1-7d483f01ba5e305632e54664b053e18a" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/mt76x8/kmods/6.18.64-1-7d483f01ba5e305632e54664b053e18a/";
     sourceInfo = {
-      hash = "sha256-FcQwirhkz7Y8P8Gxa8BIjeCucyJP5AketRPn3zRIse4=";
+      hash = "sha256-4rG9eyoWcohjkADz98yrFvqI6DNfALvsVm898J/Yf6c=";
       name = "kmods-ramips_mt76x8-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt76x8/kmods/6.18.64-1-7d483f01ba5e305632e54664b053e18a/packages.adb";
     };
@@ -824,7 +825,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/mt76x8/packages/";
     sourceInfo = {
-      hash = "sha256-q2zPkNhbjvCpZn9GFc71vC0HSjFunoQRXhR3l5jOLAU=";
+      hash = "sha256-HT6yKRz5FsKWVlaMg7+x/0b3z/3BhGjZtkCIry4hg7w=";
       name = "ramips_mt76x8-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt76x8/packages/packages.adb";
     };
