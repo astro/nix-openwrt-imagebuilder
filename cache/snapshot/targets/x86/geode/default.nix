@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/geode/";
   sha256sums = {
-    hash = "sha256-GfraazIrzR8gScWF2BGtkgwpDa3YzqJc5Bi/LsYJglE=";
+    hash = "sha256-IRr6MCaMaDlz3oawA5TiVeO614D/pYQe70CvTNgUJ1k=";
     name = "x86_geode-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/geode/sha256sums";
   };
   imagebuilder = {
-    sha256 = "e1f3b0e6d19996fb4af51d11c51de55aeea2a44aad30929c408a892b6c584bbf";
+    sha256 = "c9146f68b69597ae6488f27a2f3e4bc25e0329b0afd483186916fa9fef5b5dcc";
     filename = "openwrt-imagebuilder-x86-geode.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-SprAjiQOOgNcTOuDAwjWgkATu1pcoQomp+ED95/ELLQ=";
+    hash = "sha256-IqhwSPlgXnuBFztySVn6aDs1Qy6eouYqzI+BDNBFIwo=";
     name = "x86_geode-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/geode/profiles.json";
   };
@@ -19,8 +19,8 @@
     arch_packages = "i386_pentium-mmx";
     linux_kernel = {
       release = "1";
-      vermagic = "37d00ae2e2f6f10123e3e34ea308e6ba";
-      version = "6.18.64";
+      vermagic = "09efd4db9dd64bb3d6cc92c2fba77fb9";
+      version = "6.18.66";
     };
     default_packages = [
       "apk-mbedtls"
@@ -55,7 +55,7 @@
       "ustp"
       "video-support"
     ];
-    kmods_target = "6.18.64-1-37d00ae2e2f6f10123e3e34ea308e6ba";
+    kmods_target = "6.18.66-1-09efd4db9dd64bb3d6cc92c2fba77fb9";
     profiles = {
       generic = {
         device_packages = [
@@ -87,12 +87,12 @@
       };
     };
   };
-  kmods."6.18.64-1-37d00ae2e2f6f10123e3e34ea308e6ba" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/geode/kmods/6.18.64-1-37d00ae2e2f6f10123e3e34ea308e6ba/";
+  kmods."6.18.66-1-09efd4db9dd64bb3d6cc92c2fba77fb9" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/geode/kmods/6.18.66-1-09efd4db9dd64bb3d6cc92c2fba77fb9/";
     sourceInfo = {
-      hash = "sha256-B5TM6I7BZ9TDaKHqTuzz/x//VtsbL0EhMoQ/9mo5pKo=";
+      hash = "sha256-A8YZwUYvpTVXeuE0mPGzvsumUenB1wy9Uc6zRTaTNzE=";
       name = "kmods-x86_geode-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/x86/geode/kmods/6.18.64-1-37d00ae2e2f6f10123e3e34ea308e6ba/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/x86/geode/kmods/6.18.66-1-09efd4db9dd64bb3d6cc92c2fba77fb9/packages.adb";
     };
     packages =
       let
@@ -103,7 +103,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/geode/packages/";
     sourceInfo = {
-      hash = "sha256-vD14JSM2YpXTimAWZexBeZj81QpUCcvqj28sejcrpUc=";
+      hash = "sha256-xUM61BXP5ctQ8A4X480e6FBAFi2+VKSydvhz+fluSeM=";
       name = "x86_geode-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/x86/geode/packages/packages.adb";
     };

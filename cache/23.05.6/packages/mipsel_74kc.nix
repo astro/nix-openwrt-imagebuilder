@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/packages/mipsel_74kc/routing/";
     sourceInfo = {
-      hash = "sha256-eFJ085teLETlDED5+tuKd994Rk3cM131RYsx9WFMVQI=";
+      errcode = 1;
       name = "mipsel_74kc-routing-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/packages/mipsel_74kc/routing/Packages";
     };

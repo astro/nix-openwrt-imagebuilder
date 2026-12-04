@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/packages/arm_xscale/routing/";
     sourceInfo = {
-      hash = "sha256-RWWMqaZG6yp5K9p1M8cuXh7H1Wamu5pjVTG4Me8Z5xY=";
+      errcode = 1;
       name = "arm_xscale-routing-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/packages/arm_xscale/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/packages/arm_xscale/telephony/";
     sourceInfo = {
-      hash = "sha256-5okdnnsKHbtFzSe4XozRxdIPRV3tKA94vx4RaYjXT1Y=";
+      errcode = 1;
       name = "arm_xscale-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/packages/arm_xscale/telephony/Packages";
     };

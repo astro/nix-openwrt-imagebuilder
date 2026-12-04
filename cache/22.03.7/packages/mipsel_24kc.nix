@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/mipsel_24kc/packages/";
     sourceInfo = {
-      hash = "sha256-vTU/RdT1Z4JW6PHmu6/oX4pfoR3a/Z6iUj7DuhwUASo=";
+      errcode = 1;
       name = "mipsel_24kc-packages-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/mipsel_24kc/packages/Packages";
     };

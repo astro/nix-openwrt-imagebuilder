@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/";
   sha256sums = {
-    hash = "sha256-H7AmiDS9gnwdA+EwvL9LgzB2H/SIhaXV2cQ5XMwaeSM=";
+    hash = "sha256-mDKq/a1ctAjotUOgxxDYU2Zaj8M0a2+czTfjYWespYI=";
     name = "kirkwood_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "5b540515bc0cf9de7882b4628e529f67c350b13d9dc8a32f3aa09d53757a51eb";
+    sha256 = "642967ca754ff85195f19e40cac46d0d17ed06fd2c192cc33b54733778a18b4e";
     filename = "openwrt-imagebuilder-kirkwood-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-o0EF2mF/uhEqHAiIn5TMjkG7D3BWWy6z43BCVohzcNU=";
+    hash = "sha256-wZth3WBZbGyipgu0C0sr8sEEVdEodzSavJhPmihNXiY=";
     name = "kirkwood_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/profiles.json";
   };
@@ -19,8 +19,8 @@
     arch_packages = "arm_xscale";
     linux_kernel = {
       release = "1";
-      vermagic = "51c203e4e1592f3a5c850978cf64114e";
-      version = "6.18.64";
+      vermagic = "4092c0fc28ba3f8b0cf3553007834c4d";
+      version = "6.18.66";
     };
     default_packages = [
       "apk-mbedtls"
@@ -51,7 +51,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.64-1-51c203e4e1592f3a5c850978cf64114e";
+    kmods_target = "6.18.66-1-4092c0fc28ba3f8b0cf3553007834c4d";
     profiles = {
       checkpoint_l-50 = {
         device_packages = [
@@ -286,12 +286,12 @@
       };
     };
   };
-  kmods."6.18.64-1-51c203e4e1592f3a5c850978cf64114e" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/kmods/6.18.64-1-51c203e4e1592f3a5c850978cf64114e/";
+  kmods."6.18.66-1-4092c0fc28ba3f8b0cf3553007834c4d" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/kmods/6.18.66-1-4092c0fc28ba3f8b0cf3553007834c4d/";
     sourceInfo = {
-      hash = "sha256-nZsm8fZTmdHb2dWqO+C6TRDkjqGwiAXDSd3+jRnuWq8=";
+      hash = "sha256-tZwXNIbllRYSFVSEeSBBiA67GTYdlHY+loRYptPaUu8=";
       name = "kmods-kirkwood_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/kmods/6.18.64-1-51c203e4e1592f3a5c850978cf64114e/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/kmods/6.18.66-1-4092c0fc28ba3f8b0cf3553007834c4d/packages.adb";
     };
     packages =
       let
@@ -302,7 +302,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/packages/";
     sourceInfo = {
-      hash = "sha256-qgu1oB163EIXvrKPedK6mV60jBWb60mJB/w5akR57wc=";
+      hash = "sha256-E0/PddQvVgCXq13xT+dFbnTMQRX2kDPgpTo6o96P3VA=";
       name = "kirkwood_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/kirkwood/generic/packages/packages.adb";
     };

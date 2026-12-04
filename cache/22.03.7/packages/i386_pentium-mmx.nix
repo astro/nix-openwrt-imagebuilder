@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/i386_pentium-mmx/luci/";
     sourceInfo = {
-      hash = "sha256-gYHOzwp1E6GAKkksib333s09PFhE6pNO+OiGqF072Wc=";
+      errcode = 1;
       name = "i386_pentium-mmx-luci-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/i386_pentium-mmx/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/i386_pentium-mmx/packages/";
     sourceInfo = {
-      hash = "sha256-yYVYvktsPaNsBjpcuoX/sUj0KeP1AC86Jmy07bZTDfg=";
+      errcode = 1;
       name = "i386_pentium-mmx-packages-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/i386_pentium-mmx/packages/Packages";
     };

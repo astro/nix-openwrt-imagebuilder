@@ -2,7 +2,9 @@
 {
   targets.apm821xx.nand = import ./targets/apm821xx/nand/default.nix;
   targets.apm821xx.sata = import ./targets/apm821xx/sata/default.nix;
+  targets.armsr.armv7 = import removed 'cache/23.05.6/targets/armsr/armv7/default.nix.tmp';
   targets.armsr.armv7 = import ./targets/armsr/armv7/default.nix;
+  targets.armsr.armv8 = import removed 'cache/23.05.6/targets/armsr/armv8/default.nix.tmp';
   targets.armsr.armv8 = import ./targets/armsr/armv8/default.nix;
   targets.at91.sam9x = import ./targets/at91/sam9x/default.nix;
   targets.at91.sama5 = import ./targets/at91/sama5/default.nix;
@@ -10,8 +12,10 @@
   targets.ath79.generic = import ./targets/ath79/generic/default.nix;
   targets.ath79.mikrotik = import ./targets/ath79/mikrotik/default.nix;
   targets.ath79.nand = import ./targets/ath79/nand/default.nix;
+  targets.ath79.tiny = import removed 'cache/23.05.6/targets/ath79/tiny/default.nix.tmp';
   targets.ath79.tiny = import ./targets/ath79/tiny/default.nix;
   targets.bcm27xx.bcm2708 = import ./targets/bcm27xx/bcm2708/default.nix;
+  targets.bcm27xx.bcm2709 = import removed 'cache/23.05.6/targets/bcm27xx/bcm2709/default.nix.tmp';
   targets.bcm27xx.bcm2709 = import ./targets/bcm27xx/bcm2709/default.nix;
   targets.bcm27xx.bcm2710 = import ./targets/bcm27xx/bcm2710/default.nix;
   targets.bcm27xx.bcm2711 = import ./targets/bcm27xx/bcm2711/default.nix;
@@ -24,16 +28,21 @@
   targets.bcm63xx.smp = import ./targets/bcm63xx/smp/default.nix;
   targets.bmips.bcm6318 = import ./targets/bmips/bcm6318/default.nix;
   targets.bmips.bcm63268 = import ./targets/bmips/bcm63268/default.nix;
+  targets.bmips.bcm6328 = import removed 'cache/23.05.6/targets/bmips/bcm6328/default.nix.tmp';
   targets.bmips.bcm6328 = import ./targets/bmips/bcm6328/default.nix;
   targets.bmips.bcm6358 = import ./targets/bmips/bcm6358/default.nix;
   targets.bmips.bcm6362 = import ./targets/bmips/bcm6362/default.nix;
   targets.bmips.bcm6368 = import ./targets/bmips/bcm6368/default.nix;
   targets.gemini.generic = import ./targets/gemini/generic/default.nix;
+  targets.imx.cortexa7 = import removed 'cache/23.05.6/targets/imx/cortexa7/default.nix.tmp';
   targets.imx.cortexa7 = import ./targets/imx/cortexa7/default.nix;
   targets.imx.cortexa9 = import ./targets/imx/cortexa9/default.nix;
   targets.ipq40xx.chromium = import ./targets/ipq40xx/chromium/default.nix;
+  targets.ipq40xx.generic = import removed 'cache/23.05.6/targets/ipq40xx/generic/default.nix.tmp';
   targets.ipq40xx.generic = import ./targets/ipq40xx/generic/default.nix;
+  targets.ipq40xx.mikrotik = import removed 'cache/23.05.6/targets/ipq40xx/mikrotik/default.nix.tmp';
   targets.ipq40xx.mikrotik = import ./targets/ipq40xx/mikrotik/default.nix;
+  targets.ipq806x.chromium = import removed 'cache/23.05.6/targets/ipq806x/chromium/default.nix.tmp';
   targets.ipq806x.chromium = import ./targets/ipq806x/chromium/default.nix;
   targets.ipq806x.generic = import ./targets/ipq806x/generic/default.nix;
   targets.ipq807x.generic = import ./targets/ipq807x/generic/default.nix;
@@ -50,6 +59,7 @@
   targets.mpc85xx.p1020 = import ./targets/mpc85xx/p1020/default.nix;
   targets.mpc85xx.p2020 = import ./targets/mpc85xx/p2020/default.nix;
   targets.mvebu.cortexa53 = import ./targets/mvebu/cortexa53/default.nix;
+  targets.mvebu.cortexa72 = import removed 'cache/23.05.6/targets/mvebu/cortexa72/default.nix.tmp';
   targets.mvebu.cortexa72 = import ./targets/mvebu/cortexa72/default.nix;
   targets.mvebu.cortexa9 = import ./targets/mvebu/cortexa9/default.nix;
   targets.mxs.generic = import ./targets/mxs/generic/default.nix;
@@ -72,7 +82,9 @@
   targets.tegra.generic = import ./targets/tegra/generic/default.nix;
   targets.x86."64" = import ./targets/x86/64/default.nix;
   targets.x86.generic = import ./targets/x86/generic/default.nix;
+  targets.x86.geode = import removed 'cache/23.05.6/targets/x86/geode/default.nix.tmp';
   targets.x86.geode = import ./targets/x86/geode/default.nix;
+  targets.x86.legacy = import removed 'cache/23.05.6/targets/x86/legacy/default.nix.tmp';
   targets.x86.legacy = import ./targets/x86/legacy/default.nix;
   targets.zynq.generic = import ./targets/zynq/generic/default.nix;
 }

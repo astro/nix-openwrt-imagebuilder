@@ -72,7 +72,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/targets/bcm27xx/bcm2708/packages/";
     sourceInfo = {
-      hash = "sha256-KhqXfL6iM3Wi8jvJvofTcbn/8/vhSUxxIcCdm7ky3CE=";
+      errcode = 1;
       name = "bcm27xx_bcm2708-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/targets/bcm27xx/bcm2708/packages/Packages";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq807x/";
   sha256sums = {
-    hash = "sha256-X1dvjhED8RPDrKeZycUs25e33AV82MxbD5UWaP01cCo=";
+    hash = "sha256-QMFKJEns1CzRVo/Q26hnEnAgnvEX508/JtJeYV1Pp08=";
     name = "qualcommax_ipq807x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq807x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "6f28d7e7b4e85c823028cb6eb6bd331d30806394287c46e85958dea05d9dc12e";
+    sha256 = "3deb59acaf85184111a0cb735ea79a503a92a6d7b8cab5401f368d230da54f08";
     filename = "openwrt-imagebuilder-qualcommax-ipq807x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-kW8mXO3Cp//qTbrgzopXQXGGsc6KbPvBesYu79SQ8Uo=";
+    hash = "sha256-/qDJU8OOrMAsYOFN6pRlJMZmK+/Lvk7mc1Ew85qd+l8=";
     name = "qualcommax_ipq807x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq807x/profiles.json";
   };
@@ -19,8 +19,8 @@
     arch_packages = "aarch64_cortex-a53";
     linux_kernel = {
       release = "1";
-      vermagic = "527318c33510129298a8fcb12b479378";
-      version = "6.18.64";
+      vermagic = "b612677a1baf8a73332f950e767cffa9";
+      version = "6.18.66";
     };
     default_packages = [
       "apk-mbedtls"
@@ -61,7 +61,7 @@
       "ustp"
       "wpad-basic-mbedtls"
     ];
-    kmods_target = "6.18.64-1-527318c33510129298a8fcb12b479378";
+    kmods_target = "6.18.66-1-b612677a1baf8a73332f950e767cffa9";
     profiles = {
       aliyun_ap8220 = {
         device_packages = [ "ipq-wifi-aliyun_ap8220" ];
@@ -320,12 +320,12 @@
       };
     };
   };
-  kmods."6.18.64-1-527318c33510129298a8fcb12b479378" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq807x/kmods/6.18.64-1-527318c33510129298a8fcb12b479378/";
+  kmods."6.18.66-1-b612677a1baf8a73332f950e767cffa9" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq807x/kmods/6.18.66-1-b612677a1baf8a73332f950e767cffa9/";
     sourceInfo = {
-      hash = "sha256-52qbnDJIdQNqx5MYdHigd+H3yEtZ7GWyZzJXqhvrHuI=";
+      hash = "sha256-we7eoHUNaHa1AIGS2pFnJxulKJ9+P8D6z923OEQ5olU=";
       name = "kmods-qualcommax_ipq807x-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq807x/kmods/6.18.64-1-527318c33510129298a8fcb12b479378/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq807x/kmods/6.18.66-1-b612677a1baf8a73332f950e767cffa9/packages.adb";
     };
     packages =
       let
@@ -336,7 +336,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq807x/packages/";
     sourceInfo = {
-      hash = "sha256-eOl6ElyXKGNMk0oHUfCf9lVPcnAeirf+kHir5bCZ6t0=";
+      hash = "sha256-Pg4DeXr0jOCLuP3usZcvL3UzVeEMXMb5k01qOii13oM=";
       name = "qualcommax_ipq807x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/qualcommax/ipq807x/packages/packages.adb";
     };

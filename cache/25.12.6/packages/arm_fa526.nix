@@ -1,14 +1,14 @@
 # 25.12.6 package feeds for arm_fa526
 {
   sha256sums = {
-    hash = "sha256-mFj5yQLNXa4pHzSYUi1h61si6k4EE/LTEu/Btnli1CY=";
+    hash = "sha256-1+V24VqOijWaOSKa5zkgl8CTLeMA2iTFqla8sqUBViE=";
     name = "arm_fa526-sha256sums";
     url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/base/";
     sourceInfo = {
-      hash = "sha256-njaohXI3LmDSEkOQAkFv58RfZ4slFr+tVW8y5GQ9VFc=";
+      hash = "sha256-DplQy4Yo8qBHMlqPrY1rMRUttMyeyMskf1xKfRNmOYg=";
       name = "arm_fa526-base-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/luci/";
     sourceInfo = {
-      hash = "sha256-Jlt4CJ5FiPGJMyRqLY1z35wSi1GSQH++Rg69KBKpbh0=";
+      hash = "sha256-v/4Ya9MWF2XkKqBTn/lPZnW1xrtEMX093RzowRZSR8s=";
       name = "arm_fa526-luci-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/packages/";
     sourceInfo = {
-      hash = "sha256-KZNUJWnvdmE3qxMxlg7EgG5Rt2nJJinjWSVTA8cFATc=";
+      hash = "sha256-1TDhrWw6O52qW4csVradvWWFC/YseoABqT7zgMAkCGE=";
       name = "arm_fa526-packages-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/routing/";
     sourceInfo = {
-      hash = "sha256-2RAaFMTtHYr4v1I1MGAvR1HLG3imV2l1tYLdqDCD9ak=";
+      hash = "sha256-uuXwaw1d2BvBZoi27PhVXaBq0eL+ZBjsw2b11YtRvA4=";
       name = "arm_fa526-routing-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/telephony/";
     sourceInfo = {
-      hash = "sha256-+2zZEkTaKkCIRD6GjtqxBW/mp3Ud7aba20XerlM0reg=";
+      hash = "sha256-vPF7z6ShYMrXLFlnkYSRiQQqJyO7Dn6CTMBoocrOvcI=";
       name = "arm_fa526-telephony-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_fa526/telephony/packages.adb";
     };

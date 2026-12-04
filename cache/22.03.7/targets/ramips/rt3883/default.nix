@@ -116,7 +116,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/targets/ramips/rt3883/packages/";
     sourceInfo = {
-      hash = "sha256-/b2TewUhv3w8BkM2aDNRrM+xOxxBCHkIIbW358ROmjk=";
+      errcode = 1;
       name = "ramips_rt3883-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/targets/ramips/rt3883/packages/Packages";
     };

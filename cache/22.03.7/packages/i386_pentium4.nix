@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/i386_pentium4/packages/";
     sourceInfo = {
-      hash = "sha256-j68l1KW89ZN+WnBT9oQv4Vl9OvjOawL8Z9HRK3uK4uU=";
+      errcode = 1;
       name = "i386_pentium4-packages-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/i386_pentium4/packages/Packages";
     };

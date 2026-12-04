@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/microchipsw/lan969x/";
   sha256sums = {
-    hash = "sha256-0BWU0Ss5lOcYd4wMXZaWe3lFnOI4prxbYY+jYQbCsYQ=";
+    hash = "sha256-4EJzxexsNFXmEHK4phgHLDAbCOPezkd9ip2KoJ43mBk=";
     name = "microchipsw_lan969x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/microchipsw/lan969x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "73091e67017df3b2720c792e13b22695e8b4cf5880a096d06ac4439adadac8bf";
+    sha256 = "a7c48b069902149704b1255b8b952a103992cb8cf34c7be59f4960dfdadd01bd";
     filename = "openwrt-imagebuilder-microchipsw-lan969x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-yPVfhZjMgvQW9twYtcUZzG1SlCl+H6ae9/T53a/cwrI=";
+    hash = "sha256-8WQieOG8Jg2IfPjVSk4TOU3/Fn1XG2sMXMvUz9crVPM=";
     name = "microchipsw_lan969x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/microchipsw/lan969x/profiles.json";
   };
@@ -19,8 +19,8 @@
     arch_packages = "aarch64_cortex-a53";
     linux_kernel = {
       release = "1";
-      vermagic = "7c43732ee607fae45711d651adcd072b";
-      version = "6.18.64";
+      vermagic = "6ad145d631a78b1803d0dd132490701b";
+      version = "6.18.66";
     };
     default_packages = [
       "apk-mbedtls"
@@ -65,7 +65,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.64-1-7c43732ee607fae45711d651adcd072b";
+    kmods_target = "6.18.66-1-6ad145d631a78b1803d0dd132490701b";
     profiles = {
       microchip_ev23x71a = {
         device_packages = [ "kmod-i2c-mux-gpio" ];
@@ -82,12 +82,12 @@
       };
     };
   };
-  kmods."6.18.64-1-7c43732ee607fae45711d651adcd072b" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/microchipsw/lan969x/kmods/6.18.64-1-7c43732ee607fae45711d651adcd072b/";
+  kmods."6.18.66-1-6ad145d631a78b1803d0dd132490701b" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/microchipsw/lan969x/kmods/6.18.66-1-6ad145d631a78b1803d0dd132490701b/";
     sourceInfo = {
-      hash = "sha256-FBY2h2gaoGnHNPuvRc1lgEBRQNYd1sFA0dA/U9QuWMA=";
+      hash = "sha256-DFvhvkJjUD1D880RkEZHCov2WtPdkRJNbMapl6CFMfE=";
       name = "kmods-microchipsw_lan969x-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/microchipsw/lan969x/kmods/6.18.64-1-7c43732ee607fae45711d651adcd072b/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/microchipsw/lan969x/kmods/6.18.66-1-6ad145d631a78b1803d0dd132490701b/packages.adb";
     };
     packages =
       let
@@ -98,7 +98,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/microchipsw/lan969x/packages/";
     sourceInfo = {
-      hash = "sha256-kjOONCXfhbdrAcazCBq+1Qm20Iy8muGTcZ9WQ0xr+vQ=";
+      hash = "sha256-qbfPVaUFOEmf1rijL98ivIJ23diHAS/YshXzvddXnuU=";
       name = "microchipsw_lan969x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/microchipsw/lan969x/packages/packages.adb";
     };

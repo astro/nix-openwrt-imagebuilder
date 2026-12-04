@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/packages/arm_cortex-a8_vfpv3/telephony/";
     sourceInfo = {
-      hash = "sha256-Rl5xlTT9+84jNqt/aio31jLPyI9BLbtDoQd6OVac0VE=";
+      errcode = 1;
       name = "arm_cortex-a8_vfpv3-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/packages/arm_cortex-a8_vfpv3/telephony/Packages";
     };

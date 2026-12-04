@@ -1,14 +1,14 @@
 # 23.05.6 package feeds for mipsel_24kc
 {
   sha256sums = {
-    hash = "sha256-TEQGjosxzqPnlJxlErCVaowvEE/qDaNDmteTtnT2BtA=";
+    errcode = 1;
     name = "mipsel_24kc-sha256sums";
     url = "https://downloads.openwrt.org/releases/23.05.6/packages/mipsel_24kc/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/packages/mipsel_24kc/base/";
     sourceInfo = {
-      hash = "sha256-UIqr+MivSku1ITUxqLz1zqeRtxbFAIpcs4/VlNuUdOM=";
+      errcode = 1;
       name = "mipsel_24kc-base-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/packages/mipsel_24kc/base/Packages";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/packages/mipsel_24kc/luci/";
     sourceInfo = {
-      hash = "sha256-pdsPWsLeTEWJrp5lda+se8wAxfUmnneqNLC5JKZYeNg=";
+      errcode = 1;
       name = "mipsel_24kc-luci-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/packages/mipsel_24kc/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/packages/mipsel_24kc/packages/";
     sourceInfo = {
-      hash = "sha256-YiZSXKDBiOs+ZPtQuZnm1blDmoqN90lJXwxPtN2atjM=";
+      errcode = 1;
       name = "mipsel_24kc-packages-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/packages/mipsel_24kc/packages/Packages";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7620/";
   sha256sums = {
-    hash = "sha256-8JQxOm4Re9aQ8ZFHPp/JS8jKPuamcLt7VeYuDCuuM28=";
+    hash = "sha256-28oImC3HdlXEBhcgTN/E7DeClBIIzNie0CGVIeNbBUY=";
     name = "ramips_mt7620-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7620/sha256sums";
   };
   imagebuilder = {
-    sha256 = "ee2a425468acb25710aaae3c5c5c7177f6d593d45a27d7fc2bad2a975db0b57a";
+    sha256 = "57b4005077a415a964a21deebaa0f1c787e251e3e9e5a2bba56b080eae513408";
     filename = "openwrt-imagebuilder-ramips-mt7620.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-sJZmExwoP+9b+YCJaKLAxZoa9w1w86+xPkI0NBO8EHQ=";
+    hash = "sha256-rNsPCQNSrMhAemyOOzB97GcJpkr4mTU9TpfGE3nrcaY=";
     name = "ramips_mt7620-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7620/profiles.json";
   };
@@ -19,8 +19,8 @@
     arch_packages = "mipsel_24kc";
     linux_kernel = {
       release = "1";
-      vermagic = "fe0c22c97b44560af608f89d7c0b1e77";
-      version = "6.18.64";
+      vermagic = "a64ccb54bc9934fb3c15ad2632ce2c72";
+      version = "6.18.66";
     };
     default_packages = [
       "apk-mbedtls"
@@ -54,7 +54,7 @@
       "ustp"
       "wpad-basic-mbedtls"
     ];
-    kmods_target = "6.18.64-1-fe0c22c97b44560af608f89d7c0b1e77";
+    kmods_target = "6.18.66-1-a64ccb54bc9934fb3c15ad2632ce2c72";
     profiles = {
       aigale_ai-br100 = {
         device_packages = [
@@ -895,12 +895,12 @@
       };
     };
   };
-  kmods."6.18.64-1-fe0c22c97b44560af608f89d7c0b1e77" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7620/kmods/6.18.64-1-fe0c22c97b44560af608f89d7c0b1e77/";
+  kmods."6.18.66-1-a64ccb54bc9934fb3c15ad2632ce2c72" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7620/kmods/6.18.66-1-a64ccb54bc9934fb3c15ad2632ce2c72/";
     sourceInfo = {
-      hash = "sha256-LhWTSSn+zyyiMl8NeVuT8Pm0FVymYBoBkvWE0/Q39Q8=";
+      hash = "sha256-WYsZpjb7GqBqhnCVhLSWfw+T9NqSL8L8+1KaQc/XpNI=";
       name = "kmods-ramips_mt7620-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7620/kmods/6.18.64-1-fe0c22c97b44560af608f89d7c0b1e77/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7620/kmods/6.18.66-1-a64ccb54bc9934fb3c15ad2632ce2c72/packages.adb";
     };
     packages =
       let
@@ -911,7 +911,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7620/packages/";
     sourceInfo = {
-      hash = "sha256-4+evzM3UO2j2YZhmD1SrsQ6a6/kAtkxjvsIpr88ojxk=";
+      hash = "sha256-/aUlEPpec7Gz4lKnV/MlotuhpXRX4FU44ru+AvNAV10=";
       name = "ramips_mt7620-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7620/packages/packages.adb";
     };

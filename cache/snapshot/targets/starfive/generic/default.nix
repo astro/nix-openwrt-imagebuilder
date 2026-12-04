@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/";
   sha256sums = {
-    hash = "sha256-lkWtg1epsxpNq1DPZTx3AZg7L5Tt9DA8IVtMjs+IbDk=";
+    hash = "sha256-7dJwij413jeYJPH0JhmxzRXCkhhUNRZIrXauBMXE6Zo=";
     name = "starfive_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "e8de316ea2fde73f424a266c6245a6e5136bdb3d2fa4a4a78e883cbbefacaf1c";
+    sha256 = "2eea5ef35c9d14eada04765e7b4a03391bb865671458b1a7606f332f1e753df2";
     filename = "openwrt-imagebuilder-starfive-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-SjWHE6v9vrAq+Tijdk8s9/cvMqd+cTyw1aSSqKtXneY=";
+    hash = "sha256-ApnnzW2A9FjoLgXdsP/6UxVHAI6ebkJYStWv95NvnEs=";
     name = "starfive_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/profiles.json";
   };
@@ -19,8 +19,8 @@
     arch_packages = "riscv64_generic";
     linux_kernel = {
       release = "1";
-      vermagic = "b5fa6385dcde2bfa6601c9345470e34e";
-      version = "6.18.64";
+      vermagic = "a2091fff5fa3d9b4f33d00b156a1d561";
+      version = "6.18.66";
     };
     default_packages = [
       "apk-mbedtls"
@@ -49,7 +49,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.64-1-b5fa6385dcde2bfa6601c9345470e34e";
+    kmods_target = "6.18.66-1-a2091fff5fa3d9b4f33d00b156a1d561";
     profiles = {
       beaglev-starlight = {
         device_packages = [ ];
@@ -78,12 +78,12 @@
       };
     };
   };
-  kmods."6.18.64-1-b5fa6385dcde2bfa6601c9345470e34e" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/kmods/6.18.64-1-b5fa6385dcde2bfa6601c9345470e34e/";
+  kmods."6.18.66-1-a2091fff5fa3d9b4f33d00b156a1d561" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/kmods/6.18.66-1-a2091fff5fa3d9b4f33d00b156a1d561/";
     sourceInfo = {
-      hash = "sha256-X23BXW1P2Btp2UUCJo8Od0V6FUnQpI/XjmTpLpYd3X0=";
+      hash = "sha256-NdLbcdOLwdIj49a9HNEIRlaSZVNS5Kk4ZoLhMHre2Qw=";
       name = "kmods-starfive_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/kmods/6.18.64-1-b5fa6385dcde2bfa6601c9345470e34e/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/kmods/6.18.66-1-a2091fff5fa3d9b4f33d00b156a1d561/packages.adb";
     };
     packages =
       let
@@ -94,7 +94,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/packages/";
     sourceInfo = {
-      hash = "sha256-wTx5zhqMfBQbonBOhwu/xr4EnEkjLcTay9gNdpMAYU4=";
+      hash = "sha256-bNWa/5i3wJbs2z4GPGGCeG09UBzgnTFbdEVcSHki4fA=";
       name = "starfive_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/packages/packages.adb";
     };

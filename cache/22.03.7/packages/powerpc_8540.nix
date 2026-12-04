@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/powerpc_8540/luci/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-kfMoop0hTqIL37g5SIDo3GaN1K6ZdTACupmQ3rdk3tA=";
       name = "powerpc_8540-luci-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/powerpc_8540/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/powerpc_8540/packages/";
     sourceInfo = {
-      hash = "sha256-WqKlVkeXxSLgdC5UQbzDBQ8vGAzfURKWH7xVyvvkYf0=";
+      errcode = 1;
       name = "powerpc_8540-packages-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/powerpc_8540/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/powerpc_8540/routing/";
     sourceInfo = {
-      hash = "sha256-EpGcFGujEVn5FeW6EscaJIxpWLo4Cf+rjug7qrb4DXg=";
+      errcode = 1;
       name = "powerpc_8540-routing-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/powerpc_8540/routing/Packages";
     };
