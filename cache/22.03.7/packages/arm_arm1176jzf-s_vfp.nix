@@ -8,7 +8,7 @@
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_arm1176jzf-s_vfp/base/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-AniIn9ouoGbNYGHzYj5jbJvLLvh/A20ig7zl2kmpJ5s=";
       name = "arm_arm1176jzf-s_vfp-base-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_arm1176jzf-s_vfp/base/Packages";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_arm1176jzf-s_vfp/luci/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-Em8czgFvs+gMLOUvh89cH0Kq6+jDMDmKsjw3wvA0T+w=";
       name = "arm_arm1176jzf-s_vfp-luci-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_arm1176jzf-s_vfp/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_arm1176jzf-s_vfp/packages/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-NXDLR8In6iIZn23g3IeYu8M31aAy2f191GslNA5+rsM=";
       name = "arm_arm1176jzf-s_vfp-packages-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_arm1176jzf-s_vfp/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_arm1176jzf-s_vfp/routing/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-QSJtcS0ZSx3FuobwxJRQ3QU2SaiC0t57Lilex0tLiI4=";
       name = "arm_arm1176jzf-s_vfp-routing-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_arm1176jzf-s_vfp/routing/Packages";
     };

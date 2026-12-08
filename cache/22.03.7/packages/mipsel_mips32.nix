@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/mipsel_mips32/packages/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-WlXTcpz3bACdbZarW7HfAMPsc8w0cA5KJzASxGTbFmw=";
       name = "mipsel_mips32-packages-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/mipsel_mips32/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/mipsel_mips32/routing/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-oT3GbKFl8WYeb2oVyo4AD61J4L497cxOleCEOJouBD0=";
       name = "mipsel_mips32-routing-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/mipsel_mips32/routing/Packages";
     };

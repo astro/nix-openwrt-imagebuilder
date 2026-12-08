@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/";
   sha256sums = {
-    hash = "sha256-NZqNOddm5ptDQJJHkf048qe4hXo8/urAW8LlmZbmSI8=";
+    hash = "sha256-eDsnG5Fy/8A+4yz+1PAAEXjukhQ/dtAaIG1vao8zi5w=";
     name = "rockchip_armv8-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/sha256sums";
   };
   imagebuilder = {
-    sha256 = "91f72b1b66748af9a7c7535dd9e22d86b5ae6264d7b1cbf2e0234034c80e1500";
+    sha256 = "814a4d1e28f10792c12b52ff7d6dd0a09d52baea5b9dab89a748bbf83c0f2f8c";
     filename = "openwrt-imagebuilder-rockchip-armv8.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-Foclc1j2eM/H2aV13jAhhr/bFJnJYKEbC7jP0Oe8y8k=";
+    hash = "sha256-youM2gjiceF/BH9qM6ctQBDLnHKRqw81yjbnsmmezfs=";
     name = "rockchip_armv8-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/profiles.json";
   };
@@ -85,6 +85,13 @@
           "kmod-button-hotplug"
           "kmod-input-adc-keys"
           "kmod-nvme"
+        ];
+      };
+      friendlyarm_nanopi-r28s = {
+        device_packages = [
+          "kmod-button-hotplug"
+          "kmod-input-adc-keys"
+          "kmod-r8169"
         ];
       };
       friendlyarm_nanopi-r2c = {
@@ -381,7 +388,7 @@
   kmods."6.18.66-1-301a332d695ae021568274fedcc043b3" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/kmods/6.18.66-1-301a332d695ae021568274fedcc043b3/";
     sourceInfo = {
-      hash = "sha256-U/2cS0Ka1tHWOQCaGUCADfV/JtzLBFKtJVJAjLrilYE=";
+      hash = "sha256-D13LLcxZcezDV6yEzv1P7SjP2aAWMk2XBsZdArOfETk=";
       name = "kmods-rockchip_armv8-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/kmods/6.18.66-1-301a332d695ae021568274fedcc043b3/packages.adb";
     };
@@ -394,7 +401,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/packages/";
     sourceInfo = {
-      hash = "sha256-1z9eWGhtFcqMAz0zRH8U+KBZ7jFPOjJ1+yu2Yj6lHQ8=";
+      hash = "sha256-mhW7CicF//6B3lc2A63O23ebukCDjm4LjIte1bDbJQI=";
       name = "rockchip_armv8-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/rockchip/armv8/packages/packages.adb";
     };

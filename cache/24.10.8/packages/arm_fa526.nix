@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for arm_fa526
 {
   sha256sums = {
-    hash = "sha256-OVqYILHyIY2mPhwV7uL9nI7mXTpwwH1IRp+jMionrIs=";
+    hash = "sha256-ScXojv1xLIXAeViRS8O8KGT3MnHQtgxnSMyd7sw5VZU=";
     name = "arm_fa526-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/base/";
     sourceInfo = {
-      hash = "sha256-OWDGD9WE/1jqVAbf+CpejciFJ1fD8l5rJXrekd1XrPQ=";
+      hash = "sha256-3OcHn6Hk1sYz/nunExhVQaMVsY/eZklphlONXGvj7TQ=";
       name = "arm_fa526-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/base/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/packages/";
     sourceInfo = {
-      hash = "sha256-/L0sYhvbuGPitllPOOBJNC7UGXXaIdodMB6n3wn3Xvg=";
+      hash = "sha256-iHs+rjxBG5TLy60D8dvccYM8zl0YMEvkW1InmMEeuPM=";
       name = "arm_fa526-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/routing/";
     sourceInfo = {
-      hash = "sha256-m8OpS62RMmzBCtkmIKT/cCjZ3RsNGofGVMi6tbZ9Css=";
+      hash = "sha256-l3Exb2PmvwU4J0Nv6CSljFtSrUY953qEDuo1dcfmfNU=";
       name = "arm_fa526-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/telephony/";
     sourceInfo = {
-      hash = "sha256-M6SPyRIMTPTsy+hquXpBRtu0aIdQyJo0aX3jS2+uGqU=";
+      hash = "sha256-ciD7y1ro68O2rD5LP9RFcGRzzXxZEB9BNQkjpdA/jjc=";
       name = "arm_fa526-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/telephony/Packages";
     };

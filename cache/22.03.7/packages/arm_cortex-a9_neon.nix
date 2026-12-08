@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_cortex-a9_neon/packages/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-E9V3eS+YkmDaXahKJMfrtr/9Eqbphs/jDcdT4ju7coI=";
       name = "arm_cortex-a9_neon-packages-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_cortex-a9_neon/packages/Packages";
     };

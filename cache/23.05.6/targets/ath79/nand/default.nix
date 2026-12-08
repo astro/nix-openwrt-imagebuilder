@@ -285,7 +285,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/targets/ath79/nand/packages/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-ZGKZhutKYwFgBKWcvx2XhAJyB0glYH4cO2/bmgaikxc=";
       name = "ath79_nand-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/targets/ath79/nand/packages/Packages";
     };

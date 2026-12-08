@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_mpcore/packages/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-F9egG1ToigW/4ucEtgadObILeI6AYnuExtcgxP5F0LE=";
       name = "arm_mpcore-packages-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_mpcore/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_mpcore/routing/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-oJ80cxZDZ5t20Japy08+NsuXPiQfL7xzNADT6GS73IE=";
       name = "arm_mpcore-routing-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_mpcore/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_mpcore/telephony/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-tbmSAvmpWWV1ziAxcjqS4w83LAWIvRqcgXsgzpXvW5U=";
       name = "arm_mpcore-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/arm_mpcore/telephony/Packages";
     };

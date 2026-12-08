@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for mips_4kec
 {
   sha256sums = {
-    hash = "sha256-rOPDF7jxRXKX1zJ2KtT1SIG5KkYZc4uf8z5mV196a+M=";
+    hash = "sha256-b9sy3cABh060jz3rUVxg1aNjtM22oU7ciIyA9yOD15Y=";
     name = "mips_4kec-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_4kec/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_4kec/base/";
     sourceInfo = {
-      hash = "sha256-uLQ/Z9oEXVTRQyEHxpqtLFTPq8nGvC1u8DRyw9xmDAE=";
+      hash = "sha256-PqBcv6CizNLxIloevjohaP9wc6ElMitbtfG2o0CNBkI=";
       name = "mips_4kec-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_4kec/base/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_4kec/packages/";
     sourceInfo = {
-      hash = "sha256-hBiv7pxhnMf7nx1yogkzJ3VjkiLnAQmziwsspG3Rfdc=";
+      hash = "sha256-Wd2PC5KAfIpdlWrhl8Iziv3lJYeHvttJLXXY6Q8MmhQ=";
       name = "mips_4kec-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_4kec/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_4kec/routing/";
     sourceInfo = {
-      hash = "sha256-0knXFiIr2Wtot4vXCys/bMSzdnxe9ZvBu7xhoaRr4f0=";
+      hash = "sha256-bH0reAiXzxc/LsGbcS6mK/e0r3WJC8AKA4cwWRzmwc4=";
       name = "mips_4kec-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_4kec/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_4kec/telephony/";
     sourceInfo = {
-      hash = "sha256-HQv04I7pH0a5eXwK3QaxfveGKbkIa/f100f26pEJutk=";
+      hash = "sha256-cHvxk1REJthIyHp7rSfYJWDez4pL3uKH7Ya7wcClyxI=";
       name = "mips_4kec-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_4kec/telephony/Packages";
     };
