@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/mikrotik/";
   sha256sums = {
-    hash = "sha256-+E9Rkp1st/skKelaaAZOEqj4csB/PmdkwYxAHgye/l0=";
+    hash = "sha256-8xo6pKO3B+eLaqluyB8ZyiVprLxWaPVSbKW0moLX/gM=";
     name = "ipq40xx_mikrotik-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/mikrotik/sha256sums";
   };
   imagebuilder = {
-    sha256 = "61f1c74858a5d592dff9fa203ef70ad1e804e2a9a2f16e902b6735f5a0dd8b78";
+    sha256 = "69a683a9827be252f4bdaf09801e79a66b0e82b2b6fbe005f0075dbb0f152114";
     filename = "openwrt-imagebuilder-ipq40xx-mikrotik.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-gWrwCNeANqZTHPkP3gvzvfjbqnT+nWx03OMDMlFhC4w=";
+    hash = "sha256-C+Psrxx7zZa97gQzMh+gXMGKf6zoSFp5ylvoaLyVQxM=";
     name = "ipq40xx_mikrotik-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/mikrotik/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "arm_cortex-a7_neon-vfpv4";
     linux_kernel = {
       release = "1";
-      vermagic = "76d674fc8fcda8c13c79069093b27e19";
+      vermagic = "af289d697e579b85fe98b822347ce9c1";
       version = "6.18.66";
     };
     default_packages = [
@@ -58,7 +58,7 @@
       "ustp"
       "wpad-basic-mbedtls"
     ];
-    kmods_target = "6.18.66-1-76d674fc8fcda8c13c79069093b27e19";
+    kmods_target = "6.18.66-1-af289d697e579b85fe98b822347ce9c1";
     profiles = {
       mikrotik_cap-ac = {
         device_packages = [
@@ -118,12 +118,12 @@
       };
     };
   };
-  kmods."6.18.66-1-76d674fc8fcda8c13c79069093b27e19" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/mikrotik/kmods/6.18.66-1-76d674fc8fcda8c13c79069093b27e19/";
+  kmods."6.18.66-1-af289d697e579b85fe98b822347ce9c1" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/mikrotik/kmods/6.18.66-1-af289d697e579b85fe98b822347ce9c1/";
     sourceInfo = {
-      hash = "sha256-KKPqQQ48kYB5yrisGSNXyZHvaCYqholrFlvuyd2Szw4=";
+      hash = "sha256-rwCqiYNuJFMYOEMzzipAjGPi4eHKa+fxjM3ecvn5f9E=";
       name = "kmods-ipq40xx_mikrotik-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/mikrotik/kmods/6.18.66-1-76d674fc8fcda8c13c79069093b27e19/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/mikrotik/kmods/6.18.66-1-af289d697e579b85fe98b822347ce9c1/packages.adb";
     };
     packages =
       let
@@ -134,7 +134,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/mikrotik/packages/";
     sourceInfo = {
-      hash = "sha256-8Qapfg22m/aQbONBCaKAm0Q8MpKDxJfql/Cxojtcj/w=";
+      hash = "sha256-11qbqshXKLqUem4T319mJfard87GnSfvmmOvC1FkOuM=";
       name = "ipq40xx_mikrotik-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/mikrotik/packages/packages.adb";
     };

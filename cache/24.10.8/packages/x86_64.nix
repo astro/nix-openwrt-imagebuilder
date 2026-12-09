@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for x86_64
 {
   sha256sums = {
-    hash = "sha256-M+kQOtwNp1AjJmxq8BNtPN/efiW5wajrRWTq7o7J2p4=";
+    hash = "sha256-6t8FEfcqmENYbWJ4rI4iYrCCfn5SkABdzjM54diuB0M=";
     name = "x86_64-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/base/";
     sourceInfo = {
-      hash = "sha256-/TIWckkd8yVEQhnT/ctlbQ3QB8n6sCLN5nAjndrIFao=";
+      hash = "sha256-EQPpQKbX4+v+ww1Xo0hc/UySJySzVwgVWD/qryL/Hl4=";
       name = "x86_64-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/base/Packages";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/luci/";
     sourceInfo = {
-      hash = "sha256-w9Ud0Q/pFwtTcz6wR8vUqjFuYMcWCl/3MINZJPKMqEs=";
+      hash = "sha256-/GvG8U2qCKlVjlM9Eao1DmJN+78baCz94gCIVRqYnfI=";
       name = "x86_64-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/packages/";
     sourceInfo = {
-      hash = "sha256-wG3IeBwBl9nwnfEj8YY8bshsyXZTnan6PqAW/7toEKQ=";
+      hash = "sha256-xouxWWWmmXk38yCoIZcmK24Uqs8DD5rLA+7XyPti49o=";
       name = "x86_64-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/routing/";
     sourceInfo = {
-      hash = "sha256-1rYhBo4me3PywPFCgKVSzDi0PsOZzGLW6Zp1mPyprTo=";
+      hash = "sha256-oC28FL2V4AGcy/ZpC+pJOiXFJz9xukkknMZWUIVB24k=";
       name = "x86_64-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/telephony/";
     sourceInfo = {
-      hash = "sha256-fKhUstFbJ1LsWHNXy8npPXPf05AobomB2gNsNlZUkq4=";
+      hash = "sha256-THYvt6nW1l6Kvz5cI0Zvo4xOA4YiMtf2XedENrx0G5A=";
       name = "x86_64-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/telephony/Packages";
     };

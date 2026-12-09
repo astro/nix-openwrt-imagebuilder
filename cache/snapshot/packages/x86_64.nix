@@ -1,14 +1,14 @@
 # snapshot package feeds for x86_64
 {
   sha256sums = {
-    hash = "sha256-n+zAi9fzzAMqcRCAJ+waXAGY8iE8tLBvhZln46HUtkE=";
+    hash = "sha256-x74RHx0n3SE/3hvFLEsWdoqGNkH94kjRbiaYlnsFIAU=";
     name = "x86_64-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/x86_64/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/x86_64/base/";
     sourceInfo = {
-      hash = "sha256-p4geGONBc3T7Kd2gyb03FXb7uDoajyTMoTHWqcpn/XM=";
+      hash = "sha256-CettD2Y0Brc3/4F+5I6K8JtQA3VBIM05TmogPfuqXw4=";
       name = "x86_64-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/x86_64/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/x86_64/luci/";
     sourceInfo = {
-      hash = "sha256-dXwx3OcBYL3SCcaesSsLi8D7B736jOnKtoYRBlizBN4=";
+      hash = "sha256-BDnd70DhadpyDb9AkAd1z/YBZIEUnHT0pZko9WHmqQU=";
       name = "x86_64-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/x86_64/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/x86_64/packages/";
     sourceInfo = {
-      hash = "sha256-w+x3E/QlAs6JahmGKjj4qbl/Xs7QTEIaNOrKLYjA1Nk=";
+      hash = "sha256-8WZpTfd8Dzyw+XDtC5l529dCAymfUUGViyVGPgFn5jc=";
       name = "x86_64-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/x86_64/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/x86_64/routing/";
     sourceInfo = {
-      hash = "sha256-HZrE28z4wJBAV+fAPEQZ+t6f98e4bk3M9ETHYIUcbVU=";
+      hash = "sha256-tyfYhZwet5Ovvr0pEeqDw4316FK0yBKbYd3ATGnoRt4=";
       name = "x86_64-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/x86_64/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/x86_64/telephony/";
     sourceInfo = {
-      hash = "sha256-hGPfyrxSl5xSWyFDtmSjGjCV2x3G9z+75n4sy8T4aMc=";
+      hash = "sha256-J6ZtdERCK3Z6+RDBRRGNSNZYlaq7rttULEQRsvQ5yE0=";
       name = "x86_64-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/x86_64/telephony/packages.adb";
     };

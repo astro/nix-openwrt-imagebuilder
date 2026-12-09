@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for powerpc64_e5500
 {
   sha256sums = {
-    hash = "sha256-FFiPlf213Fr2pZ8SbA8AXcBqiOkZeA1sF/E/xuVad+c=";
+    hash = "sha256-+K8raUWLRXRSudUlCPu8FOsWOSx+jXOXHYiOgUJ+Le8=";
     name = "powerpc64_e5500-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/base/";
     sourceInfo = {
-      hash = "sha256-2UvrqzXnR4F0W7z8tTHsJwEqwiZ4gw6a9Rz2ebz8w2s=";
+      hash = "sha256-Ffj1xdjP006IazylKSIdfaIqiPLJB4yFgw7+cRKyrvw=";
       name = "powerpc64_e5500-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/base/Packages";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/luci/";
     sourceInfo = {
-      hash = "sha256-u+lBq4dv1CSCTOvshQzQ7JiL5bTMDS/IjI2p1gkguoY=";
+      hash = "sha256-DvbgqzM/CrPllDdeISdDVhtwrq7Uy+ZD1ZhBecxmbi4=";
       name = "powerpc64_e5500-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/packages/";
     sourceInfo = {
-      hash = "sha256-P/vU46G86caXZyOFJM6D+9Eq2M8naSRCcHeTjrh6hr4=";
+      hash = "sha256-508/J45TQrtI8ewRCLGJsThZEdK3oUL5KTVYvNpuqQY=";
       name = "powerpc64_e5500-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/routing/";
     sourceInfo = {
-      hash = "sha256-fe9VIyv1vsyV6VMU/rz5o+nQKUllhwqZ3p8ZvInAleE=";
+      hash = "sha256-SubAdDmXIfmIQFXUCOJftlOoZMWdI0jyNqvhP6FKR+E=";
       name = "powerpc64_e5500-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/telephony/";
     sourceInfo = {
-      hash = "sha256-m+NpDmBwqEj1NlobzrKHPcNYXZtdYbiuWfSlTxtK/6U=";
+      hash = "sha256-SkLF/yK0MImioCBijEW3R59Mw1g2YdBgn1IDOWmzk5E=";
       name = "powerpc64_e5500-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc64_e5500/telephony/Packages";
     };
