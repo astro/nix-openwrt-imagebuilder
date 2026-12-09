@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for aarch64_generic
 {
   sha256sums = {
-    hash = "sha256-ELfB1gIJ2GcOUYyXFBjIrNprV5SbKu+9Q2tQAgaaBjk=";
+    hash = "sha256-R3AqkObmNuxMGq9gprd3LxdaSuwfKE0xWLH53b39mtY=";
     name = "aarch64_generic-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/base/";
     sourceInfo = {
-      hash = "sha256-3jdM4gn3BNo3HP8iBBkMlAtEEC8nuIIRqvBzOUso0kc=";
+      hash = "sha256-j6zmXYKwjNpLKyH5F8ZGEdx346AEhPgjA/ntohjDZ1o=";
       name = "aarch64_generic-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/base/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/packages/";
     sourceInfo = {
-      hash = "sha256-lZfG2KmHsJd7xzfyqTNOfzUcLActCePCDkaPYyuIma0=";
+      hash = "sha256-TJ+JQkHaYKwWr5wNYagHFC6Wp1FSmjNQBqpg0qR4y8A=";
       name = "aarch64_generic-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/routing/";
     sourceInfo = {
-      hash = "sha256-w2gLkwzGdRYZmx/ZMqJC9W6a1vSFsZl2vR25aOh5zwc=";
+      hash = "sha256-6MDaLkXsOwA1sYaTjB3NMHY2ovhPeBcpTG1Nab3cDO8=";
       name = "aarch64_generic-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/telephony/";
     sourceInfo = {
-      hash = "sha256-F6xuddcwx2x4dzUqXdsRbacA29kvaRDNScpyRUuOoB8=";
+      hash = "sha256-42BSFPIq3sDlJLKV52qG2qjCUuWCg+yGSOPrbPFKjxo=";
       name = "aarch64_generic-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/telephony/Packages";
     };

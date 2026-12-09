@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/";
   sha256sums = {
-    hash = "sha256-wNwFjyJiV8p+FVBCxrqRjepbZwkJS+HtdDRae4sWDbM=";
+    hash = "sha256-nZjb+fu2mbNvjN9R3RfXTP99r9XEHpRsG3BIu+TXI8E=";
     name = "bmips_bcm6328-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/sha256sums";
   };
   imagebuilder = {
-    sha256 = "6b8b826ddb40b7a2c9f63c419b7e684a0e698f7584e83b3076f78068e34291c1";
+    sha256 = "5f440b8113b7eae07cff6f550b39b3259ccc350f7a997d1d79feed2e96cce38d";
     filename = "openwrt-imagebuilder-bmips-bcm6328.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-dxyltlpXWHW5RaVL75sl3c0Fb1Z2ZiazbRGKrUpc5PU=";
+    hash = "sha256-5zNGpDpC3RpV6dhEyZZARbV4YtcCxiIJIcHteiYuRZk=";
     name = "bmips_bcm6328-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/profiles.json";
   };
@@ -146,7 +146,7 @@
   kmods."6.18.66-1-dbb71b7cade22e7b66ca5aba936431f5" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/kmods/6.18.66-1-dbb71b7cade22e7b66ca5aba936431f5/";
     sourceInfo = {
-      hash = "sha256-3q5Bi5rxp05Hi7jv5amO4r5WxpSSxKiQChXQ1RnZUYg=";
+      hash = "sha256-HRbsK3QHcABp8xL5HAhLxNxRUu0TfdhJLDSR/+nmCDM=";
       name = "kmods-bmips_bcm6328-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/kmods/6.18.66-1-dbb71b7cade22e7b66ca5aba936431f5/packages.adb";
     };
@@ -159,7 +159,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/packages/";
     sourceInfo = {
-      hash = "sha256-IARuggAlCMl86MSDEwdiPAxjRi/vYEddEMFaM1u2Cj0=";
+      hash = "sha256-hYlK1w+UBLMcVFlBtlZluGzNyVu+rRdG7N84LTquI+g=";
       name = "bmips_bcm6328-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bmips/bcm6328/packages/packages.adb";
     };

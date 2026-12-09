@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/stm32/stm32mp1/";
   sha256sums = {
-    hash = "sha256-q3LWr+MiSSTGRsDRtv+rlDOB6T5cr91PUHnrMWCoCVU=";
+    hash = "sha256-wNpPsYZxN3QTj/2AzBjrdJMszQs+Vsado+b0NsXibCo=";
     name = "stm32_stm32mp1-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/stm32/stm32mp1/sha256sums";
   };
   imagebuilder = {
-    sha256 = "3745857dd93c5abd9ec7b90fc404f1d2c77a2a844c70e4b7608ac112b10d0dd9";
+    sha256 = "f8f7b7f58250a7cc7c54683e27271eb258baebd85efcefaa3c0aa8f01a4dad68";
     filename = "openwrt-imagebuilder-stm32-stm32mp1.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-p1s4nicqvRnfK4fGNQmsyLu/GM7GhG7fxCnBHUhdd3o=";
+    hash = "sha256-GHS/vOmtSySv/WYo97p7nxrfoWFoO3Lt8QWfxN34PMw=";
     name = "stm32_stm32mp1-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/stm32/stm32mp1/profiles.json";
   };
@@ -98,7 +98,7 @@
   kmods."6.18.66-1-12bf431721ef66d5d99c44065098f409" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/stm32/stm32mp1/kmods/6.18.66-1-12bf431721ef66d5d99c44065098f409/";
     sourceInfo = {
-      hash = "sha256-+6M8Q6LZogFayTnXi+SjIxk2qQz6ytv/vaFy13DRb2s=";
+      hash = "sha256-Ems6enHdmmHOqgLE+tLDzUVJ071mlMY88oayE/zhzuI=";
       name = "kmods-stm32_stm32mp1-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/stm32/stm32mp1/kmods/6.18.66-1-12bf431721ef66d5d99c44065098f409/packages.adb";
     };
@@ -111,7 +111,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/stm32/stm32mp1/packages/";
     sourceInfo = {
-      hash = "sha256-1KcNxW31Tb8Ghfs94e9s8n99FHTOu1WY2GXWQoJgzVk=";
+      hash = "sha256-Xc5pRK1hcHl8/QdM5DZtkJ0uRf19AO+RsAIWLMu8qd4=";
       name = "stm32_stm32mp1-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/stm32/stm32mp1/packages/packages.adb";
     };

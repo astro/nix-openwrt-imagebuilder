@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/";
   sha256sums = {
-    hash = "sha256-fOAour3X/QP9QZjvE28sXc/N2g/2aiaeHsU/jx49yeA=";
+    hash = "sha256-OcmcxAIYaXK78h0ZJ/u+mud6D8vsW4GnBaqKAJwvwG0=";
     name = "bcm47xx_mips74k-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/sha256sums";
   };
   imagebuilder = {
-    sha256 = "cbde5ce0042fa39626285837f92a63a03ed011de4d2fad99d3e641ce3f408875";
+    sha256 = "ee6406270bd97950ed9f8fdb772ff646209e90da24a672e7c8f58c6af02c6003";
     filename = "openwrt-imagebuilder-bcm47xx-mips74k.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-YPOUccf97SH+9QoLxEi54LqbgiVudggLXdNYWewT/z4=";
+    hash = "sha256-XjL/aM0rAFq4hm8HkoelZ7P/Uo0aohI5WCtl59e7SlU=";
     name = "bcm47xx_mips74k-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/profiles.json";
   };
@@ -203,7 +203,7 @@
   kmods."6.18.66-1-da61a4428bf77e394dd732794f48b5c8" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/kmods/6.18.66-1-da61a4428bf77e394dd732794f48b5c8/";
     sourceInfo = {
-      hash = "sha256-WEkEcyQUJ+DmnM20eWTGwxJpap+88YD0MPYOkIZ0eWk=";
+      hash = "sha256-qOP1YcioWWiUWccpRew8lmcxfDtQ7gx6hbkoHlF/A8A=";
       name = "kmods-bcm47xx_mips74k-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/kmods/6.18.66-1-da61a4428bf77e394dd732794f48b5c8/packages.adb";
     };
@@ -216,7 +216,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/packages/";
     sourceInfo = {
-      hash = "sha256-Q/23hJ9jE8/jtU8Mq+OxiEHyAMpGEo91sEft/n13Ov0=";
+      hash = "sha256-eCGN4yfj37idG4RAChlTiYIu4wMgfIgQkdA3b0/tUP8=";
       name = "bcm47xx_mips74k-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/mips74k/packages/packages.adb";
     };

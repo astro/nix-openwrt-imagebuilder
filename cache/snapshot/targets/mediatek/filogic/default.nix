@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/mediatek/filogic/";
   sha256sums = {
-    hash = "sha256-+hbMHyTbkbe92OwOzMJTYsbgMJcJPyfwXTTrYYEbrZU=";
+    hash = "sha256-ObbSg2MjaJ/Ic+rQemsvPYCbEUzuRwO7/1htgTVOYP0=";
     name = "mediatek_filogic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/mediatek/filogic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "9972457800dc4b3c16858d39404e8fd076d691875415cc23f998434319e26c36";
+    sha256 = "dbdad1c3a737c3b2efa294a72fc592beb95ffa5ec5b94020f3acf913e08a3371";
     filename = "openwrt-imagebuilder-mediatek-filogic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-Nlw0xKyFAjHS5IObZgyACZfgGMvP96jeCwDWpRkwTO0=";
+    hash = "sha256-ozwqSGKCEvZtFhDgoiDI7erY6jZmOQoVs8vKnJXPuLE=";
     name = "mediatek_filogic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/mediatek/filogic/profiles.json";
   };
@@ -2067,7 +2067,7 @@
   kmods."6.18.66-1-fbf4d22319732fcd524e932d8153fa00" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mediatek/filogic/kmods/6.18.66-1-fbf4d22319732fcd524e932d8153fa00/";
     sourceInfo = {
-      hash = "sha256-eWb4vocU4tKJHAg4bIqpvSwcsxQcX56EsrrhCu0c3Ws=";
+      hash = "sha256-0UbpW2Jfa7VLKILPTp7xGCskVPm7DM4LRQo65q8WNKU=";
       name = "kmods-mediatek_filogic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mediatek/filogic/kmods/6.18.66-1-fbf4d22319732fcd524e932d8153fa00/packages.adb";
     };
@@ -2080,7 +2080,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mediatek/filogic/packages/";
     sourceInfo = {
-      hash = "sha256-cIoNStGDWS8swGBp2tO/hDGzAZVcqlxh2Rwc/sGVWVU=";
+      hash = "sha256-lKQb4FxxCBE0VUwjddtep9R4Ac+vmB9ar6OGpAbzH/0=";
       name = "mediatek_filogic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mediatek/filogic/packages/packages.adb";
     };

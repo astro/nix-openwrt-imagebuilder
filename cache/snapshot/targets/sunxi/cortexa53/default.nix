@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/";
   sha256sums = {
-    hash = "sha256-xNqfE3ysA2nmXM/UG9vHgQoX0nDNKsgL77ipExUdB5Y=";
+    hash = "sha256-NZ/AR+RByZ+LPBPRm1clU0Bd1GubvQ+9NZHxl76W5To=";
     name = "sunxi_cortexa53-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/sha256sums";
   };
   imagebuilder = {
-    sha256 = "9670e143a5b8f69f2045688763919bc867836ae609e600601e76da22ae94275d";
+    sha256 = "dedbbf8c809b58531e15ba3df764cc68b744ec07462c829865fb3f5f578b9c7b";
     filename = "openwrt-imagebuilder-sunxi-cortexa53.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-L7JLqsPn0zHGFqeOw1DVgFdVG6c2qTWl78QuDbRdlhA=";
+    hash = "sha256-EhTSMxVaCB2iup56AZxMG5+DkLAo/BG/ub+NbGjVcf4=";
     name = "sunxi_cortexa53-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "aarch64_cortex-a53";
     linux_kernel = {
       release = "1";
-      vermagic = "6cdfc3a8b342ad8e3dd694c71d665b8d";
+      vermagic = "266596cf19f26ce8b784a7f6f0ed3a1a";
       version = "6.18.66";
     };
     default_packages = [
@@ -52,9 +52,8 @@
       "urandom-seed"
       "urngd"
       "ustp"
-      "video-support"
     ];
-    kmods_target = "6.18.66-1-6cdfc3a8b342ad8e3dd694c71d665b8d";
+    kmods_target = "6.18.66-1-266596cf19f26ce8b784a7f6f0ed3a1a";
     profiles = {
       friendlyarm_nanopi-neo-plus2 = {
         device_packages = [ ];
@@ -121,12 +120,12 @@
       };
     };
   };
-  kmods."6.18.66-1-6cdfc3a8b342ad8e3dd694c71d665b8d" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/kmods/6.18.66-1-6cdfc3a8b342ad8e3dd694c71d665b8d/";
+  kmods."6.18.66-1-266596cf19f26ce8b784a7f6f0ed3a1a" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/kmods/6.18.66-1-266596cf19f26ce8b784a7f6f0ed3a1a/";
     sourceInfo = {
-      hash = "sha256-KkoGsFfwtEk+yO561/T611mSVHf7tn3mGhJb3mQ3Jzs=";
+      hash = "sha256-yhRMytu5iEGBLO/GgqJOkyHl/XaCtAssmLyubUVXpww=";
       name = "kmods-sunxi_cortexa53-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/kmods/6.18.66-1-6cdfc3a8b342ad8e3dd694c71d665b8d/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/kmods/6.18.66-1-266596cf19f26ce8b784a7f6f0ed3a1a/packages.adb";
     };
     packages =
       let
@@ -137,7 +136,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/packages/";
     sourceInfo = {
-      hash = "sha256-ret7mHT44+o9U1fTdeTeuQd5/EogvvK/q/0hwLZ3kw4=";
+      hash = "sha256-3nKjJfckVxrNf+KvzBnIo1xDAhbP6vnLNrx079xOqtw=";
       name = "sunxi_cortexa53-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa53/packages/packages.adb";
     };
