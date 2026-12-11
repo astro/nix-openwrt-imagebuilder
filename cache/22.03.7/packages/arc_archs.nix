@@ -8,7 +8,7 @@
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/22.03.7/packages/arc_archs/base/";
     sourceInfo = {
-      hash = "sha256-7qJkkeaBJn8humHskRbVukqyPuKK/exh28vEjF8MzkY=";
+      errcode = 1;
       name = "arc_archs-base-Packages";
       url = "https://downloads.openwrt.org/releases/22.03.7/packages/arc_archs/base/Packages";
     };

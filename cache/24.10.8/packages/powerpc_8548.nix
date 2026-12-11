@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for powerpc_8548
 {
   sha256sums = {
-    hash = "sha256-STvSsFmzV2x8dfN6zN6cQlRn5JSBUG8zWrFg07yYxZg=";
+    hash = "sha256-xcthqHqvs+ZhsNrPl6PT9jVDtWmnynDdMzFnolkrB/w=";
     name = "powerpc_8548-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/base/";
     sourceInfo = {
-      hash = "sha256-d1kP1MvV6H4Zec5JAXFGA5frGVtMmcGbWGne0GDzAjE=";
+      hash = "sha256-CUEzqcFGzZCNOJuXqr3SN+0oz+16fAG0U/s+peK7er0=";
       name = "powerpc_8548-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/base/Packages";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/luci/";
     sourceInfo = {
-      hash = "sha256-slo2+B9bPurRNfR7ljwfcpCaeyETONHVs77YBwlNT+k=";
+      hash = "sha256-wO+LY6Z5cctwngCP2Np8VbrWvPq2CDKvSr8VqChSHbo=";
       name = "powerpc_8548-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/packages/";
     sourceInfo = {
-      hash = "sha256-133i6XOfzqL7gj7LGRHkCWfGMS9ULy/iI2U6+LcQx8w=";
+      hash = "sha256-/uCOdWxsboQzMTsEnLxuNK0xHmHe6jngOAssXNB0tsA=";
       name = "powerpc_8548-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/routing/";
     sourceInfo = {
-      hash = "sha256-yv/wS1WlWO8ZyUV9JkW8W1zCqlVA/DSZT5a2yWIUP98=";
+      hash = "sha256-dn6sgrjcVO995fbyucQc+V2mkCbeNvDv33S2kYRgElU=";
       name = "powerpc_8548-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/telephony/";
     sourceInfo = {
-      hash = "sha256-KJo1HJ9cuP311BOcFT9jF22R49e1djXvT5HlUeCExlE=";
+      hash = "sha256-xcmHkOYeeW8sKBe73OjKVP6p+7NGY1aWEieAuBQFqdw=";
       name = "powerpc_8548-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/telephony/Packages";
     };

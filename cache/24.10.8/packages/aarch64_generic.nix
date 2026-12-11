@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for aarch64_generic
 {
   sha256sums = {
-    hash = "sha256-R3AqkObmNuxMGq9gprd3LxdaSuwfKE0xWLH53b39mtY=";
+    hash = "sha256-wPDNRKUkmqtg1tlvP7pD8XFg1f+nZKnZrOrwz1q5BZY=";
     name = "aarch64_generic-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/base/";
     sourceInfo = {
-      hash = "sha256-j6zmXYKwjNpLKyH5F8ZGEdx346AEhPgjA/ntohjDZ1o=";
+      hash = "sha256-sEpQOW0i9adSs8muKkZdQqc2Nk5GaTk7tOouixxgeG0=";
       name = "aarch64_generic-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/base/Packages";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/luci/";
     sourceInfo = {
-      hash = "sha256-zo9TkL+MaMAMEflBqXnuemixoIwBUO+jwY8qkbDrcOo=";
+      hash = "sha256-HqNCto9P824sax/B18NTKsC2cmTEiEyh+BXeCZF0qug=";
       name = "aarch64_generic-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/packages/";
     sourceInfo = {
-      hash = "sha256-TJ+JQkHaYKwWr5wNYagHFC6Wp1FSmjNQBqpg0qR4y8A=";
+      hash = "sha256-rQsqvlGK9O6siZphIYMOpgGQy6DDT58vX7G7il1ch5U=";
       name = "aarch64_generic-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/routing/";
     sourceInfo = {
-      hash = "sha256-6MDaLkXsOwA1sYaTjB3NMHY2ovhPeBcpTG1Nab3cDO8=";
+      hash = "sha256-RSSe1pj7zCRTOxmK5TQpyUBoBlLITePeo2t40thhpcc=";
       name = "aarch64_generic-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/telephony/";
     sourceInfo = {
-      hash = "sha256-42BSFPIq3sDlJLKV52qG2qjCUuWCg+yGSOPrbPFKjxo=";
+      hash = "sha256-grFCk5y6pVONmtRkTtJxkQsHyiMufnRGNk/a1YY42tA=";
       name = "aarch64_generic-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_generic/telephony/Packages";
     };

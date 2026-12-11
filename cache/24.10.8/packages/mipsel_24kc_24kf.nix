@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for mipsel_24kc_24kf
 {
   sha256sums = {
-    hash = "sha256-XTDN0dPzMMCVpGgX3BaUjW0iTl59W7ky15n5nTn5uTM=";
+    hash = "sha256-zzBFkWP6zBQcxxupFkkmYhv+8W7PrEuk867KYfKdhgw=";
     name = "mipsel_24kc_24kf-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/base/";
     sourceInfo = {
-      hash = "sha256-LN+AjtenCm7FuSVCpbYBPLMD4XNHyAzz0pAEalvWua0=";
+      hash = "sha256-rDHcH1j4jkILz1MJiUiu7eSjb8Kb4J/S/3oFnlt7MN0=";
       name = "mipsel_24kc_24kf-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/base/Packages";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/luci/";
     sourceInfo = {
-      hash = "sha256-zudRYB5FSTs9b7/quNtkNUC8J/62TmcQ1FgfaAyNdXE=";
+      hash = "sha256-gQDkA3eVUeQ7EXe6i0KWAz5DpN6gJAzUeLFhZUyuBDo=";
       name = "mipsel_24kc_24kf-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/packages/";
     sourceInfo = {
-      hash = "sha256-/3YSkP3I/uIhJ9NDjLUiZGsmpNlcx5IPu/Kf3XzCzOM=";
+      hash = "sha256-SeDM35DKzwKWAG8XhHgwaaBPlTaox30X5/oZVSWL0ho=";
       name = "mipsel_24kc_24kf-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/routing/";
     sourceInfo = {
-      hash = "sha256-fV9N05XH1sglvIphD5LHZ3jil6C1GK6HoIikl+g2vlk=";
+      hash = "sha256-IZfsqud9fB73zKTVEkJQbIU064n+/DpPmNZUm++etnw=";
       name = "mipsel_24kc_24kf-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/telephony/";
     sourceInfo = {
-      hash = "sha256-PUdy4KlFy0kjbP6p2QKY34fqHLm+oXgAVec32KaCr0c=";
+      hash = "sha256-WZ7RdcS+BFBT28Fe09GK2UeZka5Y9mWbBNsGN/svWOk=";
       name = "mipsel_24kc_24kf-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_24kc_24kf/telephony/Packages";
     };

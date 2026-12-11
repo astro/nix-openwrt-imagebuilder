@@ -34,6 +34,7 @@
   targets.layerscape.armv8_64b = import ./targets/layerscape/armv8_64b/default.nix;
   targets.mediatek.mt7622 = import ./targets/mediatek/mt7622/default.nix;
   targets.mediatek.mt7623 = import ./targets/mediatek/mt7623/default.nix;
+  targets.mediatek.mt7629 = import removed 'cache/22.03.7/targets/mediatek/mt7629/default.nix.tmp';
   targets.mediatek.mt7629 = import ./targets/mediatek/mt7629/default.nix;
   targets.mpc85xx.p1010 = import ./targets/mpc85xx/p1010/default.nix;
   targets.mpc85xx.p1020 = import ./targets/mpc85xx/p1020/default.nix;
@@ -42,6 +43,7 @@
   targets.mvebu.cortexa72 = import ./targets/mvebu/cortexa72/default.nix;
   targets.mvebu.cortexa9 = import ./targets/mvebu/cortexa9/default.nix;
   targets.octeon.generic = import ./targets/octeon/generic/default.nix;
+  targets.omap.generic = import removed 'cache/22.03.7/targets/omap/generic/default.nix.tmp';
   targets.omap.generic = import ./targets/omap/generic/default.nix;
   targets.oxnas.ox820 = import ./targets/oxnas/ox820/default.nix;
   targets.pistachio.generic = import ./targets/pistachio/generic/default.nix;
@@ -49,6 +51,7 @@
   targets.ramips.mt7621 = import ./targets/ramips/mt7621/default.nix;
   targets.ramips.mt76x8 = import ./targets/ramips/mt76x8/default.nix;
   targets.ramips.rt288x = import ./targets/ramips/rt288x/default.nix;
+  targets.ramips.rt305x = import removed 'cache/22.03.7/targets/ramips/rt305x/default.nix.tmp';
   targets.ramips.rt305x = import ./targets/ramips/rt305x/default.nix;
   targets.ramips.rt3883 = import ./targets/ramips/rt3883/default.nix;
   targets.realtek.rtl838x = import ./targets/realtek/rtl838x/default.nix;

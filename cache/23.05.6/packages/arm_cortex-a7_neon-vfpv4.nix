@@ -8,7 +8,7 @@
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/packages/arm_cortex-a7_neon-vfpv4/base/";
     sourceInfo = {
-      hash = "sha256-eScBC83DgG5kyHkiFTtz/tAqQyCm+M2VcOaQO5sGcmE=";
+      errcode = 1;
       name = "arm_cortex-a7_neon-vfpv4-base-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/packages/arm_cortex-a7_neon-vfpv4/base/Packages";
     };

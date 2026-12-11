@@ -1,14 +1,14 @@
 # snapshot package feeds for arm_cortex-a7_neon-vfpv4
 {
   sha256sums = {
-    hash = "sha256-wjJllO4ytqfUSG8FxpHLtxBnMbS4BQM76WI8gxEwz6k=";
+    hash = "sha256-tIpwL35juXn9VJeQPOXZ41zG+4F6yZNvM1u9xzV0ZL0=";
     name = "arm_cortex-a7_neon-vfpv4-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/base/";
     sourceInfo = {
-      hash = "sha256-6mMJPxHk333GhgWToCcrSb6TBYANL/NIMvRFrS0sRzU=";
+      hash = "sha256-Vkt+rDWcVxfHwMMltNUpvFDEAeKsz6utwzhmzVkEYxM=";
       name = "arm_cortex-a7_neon-vfpv4-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/luci/";
     sourceInfo = {
-      hash = "sha256-EgI4K9c7403FCEMd39oef6AcgbpExB62h7phBQ/i7A4=";
+      hash = "sha256-ks1ofNOx/V96QT/++vPM8zD//8GVpu+9Fa9/csgLjBI=";
       name = "arm_cortex-a7_neon-vfpv4-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/packages/";
     sourceInfo = {
-      hash = "sha256-Q/oZTlee7H8ZL+GVxScD3mQmD+U6exe3ogARm1nEzCM=";
+      hash = "sha256-4QXd5Vxbwy6r5YaQAytwmckbnnWDZUrP0YEUhKNC0MM=";
       name = "arm_cortex-a7_neon-vfpv4-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/routing/";
     sourceInfo = {
-      hash = "sha256-INh9ZWgkU9nRAoQI8L5vVRVqx5cywkWxt7e98ltHlXM=";
+      hash = "sha256-2AuD+qbIhvHPCkZQtcd4nOSm2cVGhW46/uPwik4kunc=";
       name = "arm_cortex-a7_neon-vfpv4-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/telephony/";
     sourceInfo = {
-      hash = "sha256-oBQng5YV4MZt04OLldFPaXJFHTR5V7GOXy3p6lFrxwY=";
+      hash = "sha256-AoLfEn+ZoQz/M0UD7vgm4f47DxiOJWg+0AimIWTMkqo=";
       name = "arm_cortex-a7_neon-vfpv4-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/arm_cortex-a7_neon-vfpv4/telephony/packages.adb";
     };

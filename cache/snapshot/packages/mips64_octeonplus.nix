@@ -1,14 +1,14 @@
 # snapshot package feeds for mips64_octeonplus
 {
   sha256sums = {
-    hash = "sha256-vpfXbqzV8rV2Bt2f0izg5nXa4Za+FVygQBTuC3wScG0=";
+    hash = "sha256-TzctRvKTsPmOJJbmz+fUb0Bdxi3+HQWfH4qJOhBfxto=";
     name = "mips64_octeonplus-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/base/";
     sourceInfo = {
-      hash = "sha256-xTAHwbts+mF0vFp2a2sByCWD2pY/6cqj+C1U9kSS6TU=";
+      hash = "sha256-jbevhBMQ/j4GrzpS8NeYkODhe6B7IIuqv7F1qK+FU6A=";
       name = "mips64_octeonplus-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/luci/";
     sourceInfo = {
-      hash = "sha256-nBk2kAaVXh8Evm7L1kMnRJ5Z2Sk3xlzuCs3LXMboFm8=";
+      hash = "sha256-/PyAyz16LKJibgBKSCa0M+RW/6D3+ozE5WRpZIctIYY=";
       name = "mips64_octeonplus-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/packages/";
     sourceInfo = {
-      hash = "sha256-KjSr1qJ0YtEh+LtUSASUBMmSDumiU7EM7IuHvL0g8NE=";
+      hash = "sha256-qn1YAa/sP+zSKlBtbpYf8faX4MF/isFYFAnK8a8IpFI=";
       name = "mips64_octeonplus-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/routing/";
     sourceInfo = {
-      hash = "sha256-vXgC7Zhw2tYUfiWlEF5ivSykl4rRd4Gnn5N8mRDC92g=";
+      hash = "sha256-FVGYCj0MQLt/WNxrHkJmCoXTI1FmvCpdAtlRO4yEusY=";
       name = "mips64_octeonplus-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/telephony/";
     sourceInfo = {
-      hash = "sha256-54B+TnUqGOp18lc/NNrMZzSknYfE2vSPjg6xqAp2IWE=";
+      hash = "sha256-b5M3EZsr0f1XUlVvCYxZ2LD5ToYx90ffY5iO6i1NoMA=";
       name = "mips64_octeonplus-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips64_octeonplus/telephony/packages.adb";
     };
