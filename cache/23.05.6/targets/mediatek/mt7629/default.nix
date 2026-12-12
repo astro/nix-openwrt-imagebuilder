@@ -75,7 +75,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/releases/23.05.6/targets/mediatek/mt7629/packages/";
     sourceInfo = {
-      errcode = 1;
+      hash = "sha256-0EpPNoG+qN8RSA2bYO7mnHUHJrBQA3WRWDJZvUZfCtQ=";
       name = "mediatek_mt7629-Packages";
       url = "https://downloads.openwrt.org/releases/23.05.6/targets/mediatek/mt7629/packages/Packages";
     };

@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for riscv64_riscv64
 {
   sha256sums = {
-    hash = "sha256-20lq7Vez9qSVHEfM1o+3S+S+NhfZgipUZNRp9a79oO4=";
+    hash = "sha256-ZpUS+iXUAgrjgjqNA4TpOQKVlH5/mjlUWME7aO55SyA=";
     name = "riscv64_riscv64-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/base/";
     sourceInfo = {
-      hash = "sha256-xwUxYtAO7QrAq5RSQHxEAbWet0iyMRgWN8uV/CKXsVc=";
+      hash = "sha256-V/senAY7NSWhsyjM2ucTL3rTKJPicZ4eF0fUPN1cNPI=";
       name = "riscv64_riscv64-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/base/Packages";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/luci/";
     sourceInfo = {
-      hash = "sha256-NupmXsPth07mz9s+C7PzimKNDeSFuv3Ma+A/TuLxYKw=";
+      hash = "sha256-13H0O/vo/enck8m3ImMnsbwcyS10snMSIo94hju4p0Y=";
       name = "riscv64_riscv64-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/packages/";
     sourceInfo = {
-      hash = "sha256-EXnp20UPc6oBJgjmVA+KeIfessggeSS0Va29o+Hpfo8=";
+      hash = "sha256-EE8XfSlEf+0T5+QZIIyPXi1VW2dGRnWM8PjQVFu3eLc=";
       name = "riscv64_riscv64-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/routing/";
     sourceInfo = {
-      hash = "sha256-1UFXeBUQXj2W9+5AXrldxcffr3G/cCoNWttUysg3sBc=";
+      hash = "sha256-6KYbgkPxEUe880olEUHTXsYu+c7OxPOpJHsp0+ZS/pY=";
       name = "riscv64_riscv64-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/telephony/";
     sourceInfo = {
-      hash = "sha256-BNVXftivDZZ79fGt1GCkfclS/QaBzRt+rFs99uMKdkg=";
+      hash = "sha256-0IHddr+5efZW/SsAwa0v0JzM9IyMFYLFRZ+dvFI1dM8=";
       name = "riscv64_riscv64-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/telephony/Packages";
     };

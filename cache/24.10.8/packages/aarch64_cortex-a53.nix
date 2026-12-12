@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for aarch64_cortex-a53
 {
   sha256sums = {
-    hash = "sha256-vHf2kci/Klo3x9hChOVFHosMDV5LKXvlWg+PSwZrdXE=";
+    hash = "sha256-zZbxJtQJdC4AKCsG6vWsMPg4fYKWCTlSbgla3zImqro=";
     name = "aarch64_cortex-a53-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a53/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a53/base/";
     sourceInfo = {
-      hash = "sha256-a4616oNbmNmXBN3RpzKRn+3eMp2ZDvs51WystCH2u8I=";
+      hash = "sha256-LoPEwjt9BqlwaRNsC+tO13lh4J9CWOU/Enqehk3899o=";
       name = "aarch64_cortex-a53-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a53/base/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a53/packages/";
     sourceInfo = {
-      hash = "sha256-+KUOPgbgQTiqHCAu+b8bbvU3foV41SO9FfEmiTz0CiY=";
+      hash = "sha256-c0YTJbTtzyttSbqLx4Spyas5e6mV3Jonm5DYQBu3jIU=";
       name = "aarch64_cortex-a53-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a53/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a53/routing/";
     sourceInfo = {
-      hash = "sha256-W4S4bAtskYi8yN1tqn6p+86fi39GXeEe7lIlaOmrPj4=";
+      hash = "sha256-tdr6hRDtg/6JtbTF9Bs19IaWaRoQBeqh1wICrqaW1WE=";
       name = "aarch64_cortex-a53-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a53/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a53/telephony/";
     sourceInfo = {
-      hash = "sha256-KZu3THlbsA0oYsiXE0/h3Cdqr5spA2v32VcB1ylc/RY=";
+      hash = "sha256-NefccQJ91qLIHr59bDWb39yZHSUESX6L5+FGL1iF1p0=";
       name = "aarch64_cortex-a53-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/aarch64_cortex-a53/telephony/Packages";
     };

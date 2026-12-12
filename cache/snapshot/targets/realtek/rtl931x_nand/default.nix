@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl931x_nand/";
   sha256sums = {
-    hash = "sha256-VzRLjrLmW/xO8n3W1FdRb0ff0NdaWymjbMKh6XahQlQ=";
+    hash = "sha256-bj27v11Vg1wd8fmDBjd69Q7TUbxi8epZau46KLZKz04=";
     name = "realtek_rtl931x_nand-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl931x_nand/sha256sums";
   };
   imagebuilder = {
-    sha256 = "a393938905c0593a64162988b00f427487b4a02edcda2a3748e76316a3ee9d8b";
+    sha256 = "246bdb5b641e88d39aca7de89e3ed8c5e4f948cc211c0ddafe2000070d61c64a";
     filename = "openwrt-imagebuilder-realtek-rtl931x_nand.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-PTNJPGTsWghIjTDgL2gwoRBg/KrDtOnKvLuyU8rpXTU=";
+    hash = "sha256-Ayr4VAljj8qSg/iB8WXE9sSiDgPT2azZyaqRXwLnxAM=";
     name = "realtek_rtl931x_nand-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl931x_nand/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "mips_24kc";
     linux_kernel = {
       release = "1";
-      vermagic = "a7b34b0d3da034dee7bdf9085a0c9a78";
+      vermagic = "0f80b88b4bff3dd0aa6f8f8916ced7d3";
       version = "6.18.66";
     };
     default_packages = [
@@ -45,19 +45,19 @@
       "urandom-seed"
       "urngd"
     ];
-    kmods_target = "6.18.66-1-a7b34b0d3da034dee7bdf9085a0c9a78";
+    kmods_target = "6.18.66-1-0f80b88b4bff3dd0aa6f8f8916ced7d3";
     profiles = {
       linksys_lgs352c = {
         device_packages = [ "kmod-hwmon-lm63" ];
       };
     };
   };
-  kmods."6.18.66-1-a7b34b0d3da034dee7bdf9085a0c9a78" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl931x_nand/kmods/6.18.66-1-a7b34b0d3da034dee7bdf9085a0c9a78/";
+  kmods."6.18.66-1-0f80b88b4bff3dd0aa6f8f8916ced7d3" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl931x_nand/kmods/6.18.66-1-0f80b88b4bff3dd0aa6f8f8916ced7d3/";
     sourceInfo = {
-      hash = "sha256-IA2bXfbGC7Fud3jkERS1ZO7c3P/P1NKR03UXa90dV9I=";
+      hash = "sha256-41sHBU7WCe73eUDR4CVlRFTXNH8jEh3s5FtgPrPVYUI=";
       name = "kmods-realtek_rtl931x_nand-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl931x_nand/kmods/6.18.66-1-a7b34b0d3da034dee7bdf9085a0c9a78/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl931x_nand/kmods/6.18.66-1-0f80b88b4bff3dd0aa6f8f8916ced7d3/packages.adb";
     };
     packages =
       let
@@ -68,7 +68,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl931x_nand/packages/";
     sourceInfo = {
-      hash = "sha256-/JVz3OuRI0HXqr4O08kY0CSow/uTVQTWNrFiEj69dZA=";
+      hash = "sha256-CsQg+aoPAawEguwrqIWmoQDAokgp2nQkgdYgjtUGuY4=";
       name = "realtek_rtl931x_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl931x_nand/packages/packages.adb";
     };

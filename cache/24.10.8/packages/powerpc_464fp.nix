@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for powerpc_464fp
 {
   sha256sums = {
-    hash = "sha256-eRB6Vm1VsfkKFWCOc18h0N/8jYEiKCmUtBxlWSzWgbc=";
+    hash = "sha256-rMfxjQUIBIMHw8OVQO4wPHb7qu7Mg5UPqsxb2G9mDPQ=";
     name = "powerpc_464fp-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/packages/";
     sourceInfo = {
-      hash = "sha256-HxU5HUNhK7Ke4ICUuC/DXsw6bhoPGcdjuh5+te8goBs=";
+      hash = "sha256-zHHyA138nQmlAXmYZzzdmeRkqxzFsgDTh/txaYFeLMg=";
       name = "powerpc_464fp-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/routing/";
     sourceInfo = {
-      hash = "sha256-oZV6O7amrHOtQCVV06C8sK1UTJvVgm/yFY8EZI1OBLY=";
+      hash = "sha256-eRUjc/FnFMfxaznKd6e7u+9McjPEeLPPM3vmqaU8uOQ=";
       name = "powerpc_464fp-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/telephony/";
     sourceInfo = {
-      hash = "sha256-kOEK5l6qQyLehNxKmpcbOVLN12APLW/dmgdub7IqltI=";
+      hash = "sha256-RCHPhf3sjHkWHXLlHHBpY0SfRdh7codfp3m92E/ksjM=";
       name = "powerpc_464fp-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/telephony/Packages";
     };

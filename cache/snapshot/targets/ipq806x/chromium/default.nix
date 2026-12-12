@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/";
   sha256sums = {
-    hash = "sha256-rWtGF8rPN7BqWiAO3lUmOV28X4XO46HcVlsoNnFfpbM=";
+    hash = "sha256-XRQ6rDeVzr72zDo6DraFoaU4XGo5nbG3QV8c/2fHiW0=";
     name = "ipq806x_chromium-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/sha256sums";
   };
   imagebuilder = {
-    sha256 = "57a0aa1bffc71333d860b0c82af066505581c0c010fc1d71113c3634b8a9770f";
+    sha256 = "62f3e2b0b8dbdb431844224913a67ed93f2436cca2563983fa5e454306e7f9a5";
     filename = "openwrt-imagebuilder-ipq806x-chromium.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-v4ZJZFd+X7wwruvjHDMkg6BT3ySjLkoRfO5zptFHYtE=";
+    hash = "sha256-R44TiVcHPEL/sa2kM2s5rO9Dmif/RNnieMJzuflo6Hc=";
     name = "ipq806x_chromium-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/profiles.json";
   };
@@ -105,7 +105,7 @@
   kmods."6.18.66-1-88ea1d765e580c37a09149375e310d2a" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/kmods/6.18.66-1-88ea1d765e580c37a09149375e310d2a/";
     sourceInfo = {
-      hash = "sha256-cqj+eg/tt964sxthhZ2GvGBC7gZggsHjbrFtqxGNHsg=";
+      hash = "sha256-BmQNiRDo4jleejnOrdC4MlUZzbe0h+8QT+XNG8Slzgw=";
       name = "kmods-ipq806x_chromium-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/kmods/6.18.66-1-88ea1d765e580c37a09149375e310d2a/packages.adb";
     };
@@ -118,7 +118,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/packages/";
     sourceInfo = {
-      hash = "sha256-EjTevRm1OoPaxZaBlY5O2WTccZPgnbuMB4ykXGPrEvA=";
+      hash = "sha256-430VcN9jZ9uOLseNf/rGWe0ql5z8v4acghDjyH5IDts=";
       name = "ipq806x_chromium-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/packages/packages.adb";
     };

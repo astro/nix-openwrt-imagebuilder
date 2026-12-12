@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for mipsel_mips32
 {
   sha256sums = {
-    hash = "sha256-SJJDRxjOQ6WxqEnAGlinNAfErSRJ6cGPL/TpaFWZ8BY=";
+    hash = "sha256-rySceKzmY6vazDMlh9u/ZkRwuHJntOyTE6kAq/3o6g8=";
     name = "mipsel_mips32-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/base/";
     sourceInfo = {
-      hash = "sha256-DaWPk3O+rVl7JW+5l2363r+gVX8+af9xzXpBEvJ78Fw=";
+      hash = "sha256-8vNTBO7C4kLaiYpa3gkR0fGGtIDV5yz3XahkIvHD1Bk=";
       name = "mipsel_mips32-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/base/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/packages/";
     sourceInfo = {
-      hash = "sha256-CYAbUwffWdLeikjM2RQnceNu9RXVtCCGBXqT7m6rH4w=";
+      hash = "sha256-umvXspoBpy/Llsag+k+aLXxYIn/EoKNXiKy1wowUbcM=";
       name = "mipsel_mips32-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/routing/";
     sourceInfo = {
-      hash = "sha256-daQeAL3xsdDl6dQOCjpUPYxT5HKpl5f6H8rp71frNJ0=";
+      hash = "sha256-SJN4qF/FrKpQwP/MnJ8l+ebWWyQFbgxBoVnrqEzkNrw=";
       name = "mipsel_mips32-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/telephony/";
     sourceInfo = {
-      hash = "sha256-mdM8/e6XFDkVzvGL354Pri1LXQ62kMPXE5z4HQygOtU=";
+      hash = "sha256-748aTE26Bu2ZfuAjWJzesYf/2Zmrblnz8ATt9ybUslI=";
       name = "mipsel_mips32-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/telephony/Packages";
     };
