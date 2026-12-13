@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/";
   sha256sums = {
-    hash = "sha256-5UvWjtSQX535jLzsSnBLrezT4kEBAtIRik3IKd6aU8E=";
+    hash = "sha256-xDnA6eunI7gMLzRFgwA4x3FwcU0/hYV8lgnzm69yKOk=";
     name = "realtek_rtl838x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "4565a9a040a7c09cc155619caf883a898c7eb2b4a154e296407af39a9fec5ae5";
+    sha256 = "0cabc6e98482c09d4d6dbe61eeb84fb618a6ace4ec4b68a536df4a89d5213ea9";
     filename = "openwrt-imagebuilder-realtek-rtl838x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-KQ8PZln3TzvQMjqmQzdSUQl3KwlBGAy6KbR/Adgkwa4=";
+    hash = "sha256-4scayWiBin8wGvPqfD/it5v8ntgU0zHSw/tN89m7RxM=";
     name = "realtek_rtl838x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "mips_24kc";
     linux_kernel = {
       release = "1";
-      vermagic = "61ac5768cd05a7d49b297c38de244520";
+      vermagic = "542a66f3e7912614cffbf4d34ba51026";
       version = "6.18.67";
     };
     default_packages = [
@@ -45,7 +45,7 @@
       "urandom-seed"
       "urngd"
     ];
-    kmods_target = "6.18.67-1-61ac5768cd05a7d49b297c38de244520";
+    kmods_target = "6.18.67-1-542a66f3e7912614cffbf4d34ba51026";
     profiles = {
       allnet_all-sg8208m = {
         device_packages = [ ];
@@ -226,12 +226,12 @@
       };
     };
   };
-  kmods."6.18.67-1-61ac5768cd05a7d49b297c38de244520" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/kmods/6.18.67-1-61ac5768cd05a7d49b297c38de244520/";
+  kmods."6.18.67-1-542a66f3e7912614cffbf4d34ba51026" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/kmods/6.18.67-1-542a66f3e7912614cffbf4d34ba51026/";
     sourceInfo = {
-      hash = "sha256-OoxU6K7EViKxvB/OsBEAu7bduFRGLLpzNUotv3Jyz2g=";
+      hash = "sha256-mUDNsba9XSidXqkkW0+mqw/wsroF2L1Lk0Gv3qhHJrY=";
       name = "kmods-realtek_rtl838x-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/kmods/6.18.67-1-61ac5768cd05a7d49b297c38de244520/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/kmods/6.18.67-1-542a66f3e7912614cffbf4d34ba51026/packages.adb";
     };
     packages =
       let
@@ -242,7 +242,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/packages/";
     sourceInfo = {
-      hash = "sha256-s3Nl97UqL1AfRhi9W6dktaR++bravtu0tH/apDxlAKw=";
+      hash = "sha256-vqVAmqacEnNx6OjrsUxwRvyPod74uKDwqjrR4Pr8M38=";
       name = "realtek_rtl838x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl838x/packages/packages.adb";
     };

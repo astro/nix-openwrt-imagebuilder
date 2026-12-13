@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/";
   sha256sums = {
-    hash = "sha256-LpEJIAuElB1wSfW+yW/s3rByrN4BbT4qD85tjhv82IM=";
+    hash = "sha256-poo3hcR5sMxmeDu9hiUpThNaG5Y7IkirWAHgl7SE2Jk=";
     name = "ipq806x_chromium-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/sha256sums";
   };
   imagebuilder = {
-    sha256 = "652ee42788a4384e76cf1134f2058e3aec666ad07ece9e7e6f25fa33cf4981b0";
+    sha256 = "b2e59ed080e885fda5bde2bc5636903515d90d1bf4831e4852c861f7b2100a7a";
     filename = "openwrt-imagebuilder-ipq806x-chromium.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-6DG6AvYOxmlbBJSVtoo3omL9Ml3qTPHe+zDAZU13oe0=";
+    hash = "sha256-VjSDjUecPX09vjuxvOwKWIxYNgzrYpOli2+6ySLClSM=";
     name = "ipq806x_chromium-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "arm_cortex-a15_neon-vfpv4";
     linux_kernel = {
       release = "1";
-      vermagic = "88ea1d765e580c37a09149375e310d2a";
+      vermagic = "b6feacdfa60e04cf818e687f92724425";
       version = "6.18.67";
     };
     default_packages = [
@@ -62,7 +62,7 @@
       "ustp"
       "wpad-basic-mbedtls"
     ];
-    kmods_target = "6.18.67-1-88ea1d765e580c37a09149375e310d2a";
+    kmods_target = "6.18.67-1-b6feacdfa60e04cf818e687f92724425";
     profiles = {
       asus_onhub = {
         device_packages = [
@@ -102,12 +102,12 @@
       };
     };
   };
-  kmods."6.18.67-1-88ea1d765e580c37a09149375e310d2a" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/kmods/6.18.67-1-88ea1d765e580c37a09149375e310d2a/";
+  kmods."6.18.67-1-b6feacdfa60e04cf818e687f92724425" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/kmods/6.18.67-1-b6feacdfa60e04cf818e687f92724425/";
     sourceInfo = {
-      hash = "sha256-sOJYHmH0MlGl7KoRjOCPiT8/fJ9ZvotA5rjN3hnKLv0=";
+      hash = "sha256-FbrlaE3bA8lYx2wKYMDuyoSWmvDy1KiwnkQ+UE3F/3w=";
       name = "kmods-ipq806x_chromium-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/kmods/6.18.67-1-88ea1d765e580c37a09149375e310d2a/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/kmods/6.18.67-1-b6feacdfa60e04cf818e687f92724425/packages.adb";
     };
     packages =
       let
@@ -118,7 +118,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/packages/";
     sourceInfo = {
-      hash = "sha256-eKEU5oe+RjxJxIvn/IBRUFIhJYzCG/fzx8ffvpxzqWU=";
+      hash = "sha256-nrXl9TtZg7MNyQsfJ6SlMN+5f8otfjRSi6PUyxc14+U=";
       name = "ipq806x_chromium-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/chromium/packages/packages.adb";
     };

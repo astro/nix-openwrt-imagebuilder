@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/";
   sha256sums = {
-    hash = "sha256-+gXFYFU1gjLkmSECT8YX7/Sxc64HBO5IuUGW1jOriP4=";
+    hash = "sha256-kbRDRRMFnkNMiOWx+KUCQ1y0CvNBvbpULcdbPz3NUzM=";
     name = "qualcommbe_ipq95xx-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/sha256sums";
   };
   imagebuilder = {
-    sha256 = "4cdabaa83ddc49d6a1ff372389a5821e5a118b7b0ff3c74620eb71044f84a003";
+    sha256 = "4385049ad66c6a853076a1e3fc6306750ac593db1d1cc80009a61aefe69fef55";
     filename = "openwrt-imagebuilder-qualcommbe-ipq95xx.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-WswFqps7oXaLBI6H1lHkpNt2ymxTxLrKELipMlc0Y98=";
+    hash = "sha256-x00GGJIeS5QCvAUA4BPDbR/+e2UBlfVOiwlWKj9iQQo=";
     name = "qualcommbe_ipq95xx-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "aarch64_cortex-a53";
     linux_kernel = {
       release = "1";
-      vermagic = "f9bdbb61802434822901bee46f9ee318";
+      vermagic = "efaad8e7884f1704b7593eb35fd1892f";
       version = "6.18.67";
     };
     default_packages = [
@@ -60,7 +60,7 @@
       "ustp"
       "wpad-basic-mbedtls"
     ];
-    kmods_target = "6.18.67-1-f9bdbb61802434822901bee46f9ee318";
+    kmods_target = "6.18.67-1-efaad8e7884f1704b7593eb35fd1892f";
     profiles = {
       "8devices_kiwi-dvk" = {
         device_packages = [
@@ -102,12 +102,12 @@
       };
     };
   };
-  kmods."6.18.67-1-f9bdbb61802434822901bee46f9ee318" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/kmods/6.18.67-1-f9bdbb61802434822901bee46f9ee318/";
+  kmods."6.18.67-1-efaad8e7884f1704b7593eb35fd1892f" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/kmods/6.18.67-1-efaad8e7884f1704b7593eb35fd1892f/";
     sourceInfo = {
-      hash = "sha256-QziF2LiK614BMU3j+kss8SZIXA8+9XDePNI3ct3FSsM=";
+      hash = "sha256-N87N3nXaZpeCF0fysYqd06ZomlgW9EUER4rWGYfClyQ=";
       name = "kmods-qualcommbe_ipq95xx-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/kmods/6.18.67-1-f9bdbb61802434822901bee46f9ee318/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/kmods/6.18.67-1-efaad8e7884f1704b7593eb35fd1892f/packages.adb";
     };
     packages =
       let
@@ -118,7 +118,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/packages/";
     sourceInfo = {
-      hash = "sha256-06FTRAGynfhtEc9/IBNQ3zYF/xGSHiwnss3d4DizIXA=";
+      hash = "sha256-tHJeEWb6n4xVyzbn7o48ycwp/ZxG5pVnLAYCaiY6bgw=";
       name = "qualcommbe_ipq95xx-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/packages/packages.adb";
     };

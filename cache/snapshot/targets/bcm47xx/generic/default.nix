@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/";
   sha256sums = {
-    hash = "sha256-7iTWdxKqdGru5i32xCGpVvHt5z7wq1MMFGhg5maKWr0=";
+    hash = "sha256-3JdQPGFkBRsz6rrade2ISy7r/6lZAHHOt3oN/HePU8o=";
     name = "bcm47xx_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "432e7ac8284cc343e457b99b0b8072c7cc7dfae7e4fc5fd23ab8d50b5f5cff1f";
+    sha256 = "251105633ce2f3d3e43e4034eddb8badc49429aea87052e953514fbdb74adc0b";
     filename = "openwrt-imagebuilder-bcm47xx-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-k+mWVc/LJBiQym5Cce3I4crVAEWS+BSp5u2erNpS/F8=";
+    hash = "sha256-peXfUcnRfqcnpGE/CGmwZlGhVgzxM4sHk8TdSsPArSw=";
     name = "bcm47xx_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "mipsel_mips32";
     linux_kernel = {
       release = "1";
-      vermagic = "a62fa80007a73aab3c1cc50c4ffc926d";
+      vermagic = "1b291f5221bc54c13733597a0931792e";
       version = "6.18.67";
     };
     default_packages = [
@@ -55,7 +55,7 @@
       "ustp"
       "wpad-basic-mbedtls"
     ];
-    kmods_target = "6.18.67-1-a62fa80007a73aab3c1cc50c4ffc926d";
+    kmods_target = "6.18.67-1-1b291f5221bc54c13733597a0931792e";
     profiles = {
       linksys_e3000-v1 = {
         device_packages = [
@@ -90,12 +90,12 @@
       };
     };
   };
-  kmods."6.18.67-1-a62fa80007a73aab3c1cc50c4ffc926d" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/kmods/6.18.67-1-a62fa80007a73aab3c1cc50c4ffc926d/";
+  kmods."6.18.67-1-1b291f5221bc54c13733597a0931792e" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/kmods/6.18.67-1-1b291f5221bc54c13733597a0931792e/";
     sourceInfo = {
-      hash = "sha256-OzHykCUTMGqOjaA9S/B+mK7xYkKAhbeAanuAFOn7B30=";
+      hash = "sha256-rf0ppIcpkM2DemfXf4rUSTIe0T0nLpl9kvPKFffCAvM=";
       name = "kmods-bcm47xx_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/kmods/6.18.67-1-a62fa80007a73aab3c1cc50c4ffc926d/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/kmods/6.18.67-1-1b291f5221bc54c13733597a0931792e/packages.adb";
     };
     packages =
       let
@@ -106,7 +106,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/packages/";
     sourceInfo = {
-      hash = "sha256-lS346o5bIOlAEC9hxIdzKmmAhKvWwRVt8i8DbowfmXI=";
+      hash = "sha256-/vk8tdyDliyHtSFNdroUMQj6hXEsHEosqipqstFOJNQ=";
       name = "bcm47xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/generic/packages/packages.adb";
     };

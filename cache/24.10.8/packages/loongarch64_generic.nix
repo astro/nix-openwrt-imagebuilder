@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for loongarch64_generic
 {
   sha256sums = {
-    hash = "sha256-GpJRJUAO3S37uP6+Yx5FV0DySX2ScCjru5wyNfUxs3w=";
+    hash = "sha256-iz9Xn1bf8e31opv/mo3wMZSkX3BRT7LYygfUTxm8S3Y=";
     name = "loongarch64_generic-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/loongarch64_generic/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/loongarch64_generic/packages/";
     sourceInfo = {
-      hash = "sha256-inavnUx3Af2ILpgahPXtQeBdriSkKiGajnGQRkR+ICg=";
+      hash = "sha256-jGV/NqrIhluQ4CvS3C+z39urtbMToZJG/DnvUC5j8O4=";
       name = "loongarch64_generic-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/loongarch64_generic/packages/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/loongarch64_generic/telephony/";
     sourceInfo = {
-      hash = "sha256-s8tNtt3LsU64uLBN1A668JgeLk1ojZ5CqvnWV6dkyJc=";
+      hash = "sha256-//52xNDgm/k4XfIuUzPOeRR3B8CH7Sacm1V8zOFa47I=";
       name = "loongarch64_generic-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/loongarch64_generic/telephony/Packages";
     };

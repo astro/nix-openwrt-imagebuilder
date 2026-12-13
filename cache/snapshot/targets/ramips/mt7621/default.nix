@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7621/";
   sha256sums = {
-    hash = "sha256-Hh8SzBJIfe/Cxn4nen14thmiaQy/a987OQUBQ9mhyZ4=";
+    hash = "sha256-/30Asrg/AUn00QWFEuscCFY7pUj1oVO+VlSwgPAi7xw=";
     name = "ramips_mt7621-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7621/sha256sums";
   };
   imagebuilder = {
-    sha256 = "5b3e1c49017e443355db73d46dff86499a4a608bfd7e941d65cc24dd54c538c2";
+    sha256 = "7623a9c6c13cd558a21ce4ef6a92f4f5adde2a147af6c9a5f7928ed85fd7672c";
     filename = "openwrt-imagebuilder-ramips-mt7621.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-GAs0Dhl0lwqUpHjdv7zzudgfWDMGN0suYRJZ4vBhwM4=";
+    hash = "sha256-WACqz39MfZcqybO+eREyYa0s2kkFTK0L28gGING80cY=";
     name = "ramips_mt7621-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7621/profiles.json";
   };
@@ -2231,7 +2231,7 @@
   kmods."6.18.67-1-588397b0de1649c25a772362920e248a" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7621/kmods/6.18.67-1-588397b0de1649c25a772362920e248a/";
     sourceInfo = {
-      hash = "sha256-zDahxY5IsNVjhtSA4Oq6dsXBqaE4R8OwzMS7egwwdbM=";
+      hash = "sha256-fOxGO6NhfDRJOP7DSZ3FS3OwFCmfxiYM+gWqBamvZHg=";
       name = "kmods-ramips_mt7621-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7621/kmods/6.18.67-1-588397b0de1649c25a772362920e248a/packages.adb";
     };
@@ -2244,7 +2244,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7621/packages/";
     sourceInfo = {
-      hash = "sha256-Zh+36xRLfsB1eAfZmmPoIaWFaLijcGlnZLUJSw/EIhU=";
+      hash = "sha256-S+XbQka+Txzg+jQfkC5FpThUJNyPSqZkzUGLf8ushws=";
       name = "ramips_mt7621-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/mt7621/packages/packages.adb";
     };

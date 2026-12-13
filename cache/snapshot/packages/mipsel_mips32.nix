@@ -1,14 +1,14 @@
 # snapshot package feeds for mipsel_mips32
 {
   sha256sums = {
-    hash = "sha256-hMA4Ji/i6+tdT8w1PzeGbxCbY8r4b2YNkaeVTYR5B6U=";
+    hash = "sha256-XBjhubvrF6z5/wrwlfBhTZa/aK5rliFwY16x5nc+32I=";
     name = "mipsel_mips32-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/base/";
     sourceInfo = {
-      hash = "sha256-2Gsn0qUtdeYS3TBKk9n3Q50CdrBBdz+XH8cQHuqI5Zw=";
+      hash = "sha256-/Yebi5p0IVnRcUclfFfC6hstaHKFMOTRe7J4AD8bfKs=";
       name = "mipsel_mips32-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/luci/";
     sourceInfo = {
-      hash = "sha256-u2OJXwn+HZeYrZ50nFyhd13oKQLRACQWB8PzTkAwxhQ=";
+      hash = "sha256-P4qRr5kBDTxVR9kzz6LRaMBZDALyiA3lmXyMgWLN/eE=";
       name = "mipsel_mips32-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/packages/";
     sourceInfo = {
-      hash = "sha256-CAqdGEs+IAJfg5E7QeSQ+rCefmyo9Y9+oPjLLIBh0L4=";
+      hash = "sha256-3D/J54QGewo2Ty8TSkkuIOdhd2fczQCUdUJjjfVUdbQ=";
       name = "mipsel_mips32-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/routing/";
     sourceInfo = {
-      hash = "sha256-qhjCD5EYT5fnKFiHIhf/NO1Zzag/Gea0mCpJpDHndK0=";
+      hash = "sha256-yVr5oP6azq0l/+0G7afJiuSV+ifyK85SVLcLlIpPqV4=";
       name = "mipsel_mips32-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/telephony/";
     sourceInfo = {
-      hash = "sha256-d14S4A/CXQQVE8inlISZ+bjedfrqoRzACRrhIeZJN+Q=";
+      hash = "sha256-ji1naQY7BJunTIV4i0Ibefc5ArHYqMGpZ7VzDosodOU=";
       name = "mipsel_mips32-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mipsel_mips32/telephony/packages.adb";
     };
