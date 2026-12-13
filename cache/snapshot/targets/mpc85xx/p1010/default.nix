@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/";
   sha256sums = {
-    hash = "sha256-bImigtFr30BE/nl+ofti55KLp5SQC2nb8ZXrABiwZa0=";
+    hash = "sha256-SkPXBaiQyaTOWFk7WKJxjtxQpOGjrgJCkTfNQhd46B0=";
     name = "mpc85xx_p1010-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/sha256sums";
   };
   imagebuilder = {
-    sha256 = "81947924b2aedde417d07728c8675034299dc2e9401c2c416c62c9369e22c103";
+    sha256 = "ea1fc2bb50bfc3ed621d80ac4be78a391be50ec80982d21fc509d1b147a22c2e";
     filename = "openwrt-imagebuilder-mpc85xx-p1010.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-cs34x5pkw7BbOhohwwwUBheHeA13g4bnOoQ6eu2yvBM=";
+    hash = "sha256-v7wEJLqqTHxI7m89jKVAZ0LOpG97vGjL4aPaHpsN1p4=";
     name = "mpc85xx_p1010-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/profiles.json";
   };
@@ -20,7 +20,7 @@
     linux_kernel = {
       release = "1";
       vermagic = "9a06890beaed5c50147aa256f7d87ab1";
-      version = "6.18.66";
+      version = "6.18.67";
     };
     default_packages = [
       "apk-mbedtls"
@@ -56,7 +56,7 @@
       "ustp"
       "wpad-basic-mbedtls"
     ];
-    kmods_target = "6.18.66-1-9a06890beaed5c50147aa256f7d87ab1";
+    kmods_target = "6.18.67-1-9a06890beaed5c50147aa256f7d87ab1";
     profiles = {
       aerohive_br200-wp = {
         device_packages = [ "kmod-dsa-qca8k" ];
@@ -89,12 +89,12 @@
       };
     };
   };
-  kmods."6.18.66-1-9a06890beaed5c50147aa256f7d87ab1" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/kmods/6.18.66-1-9a06890beaed5c50147aa256f7d87ab1/";
+  kmods."6.18.67-1-9a06890beaed5c50147aa256f7d87ab1" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/kmods/6.18.67-1-9a06890beaed5c50147aa256f7d87ab1/";
     sourceInfo = {
-      hash = "sha256-9ZZiIt0GVgpPBewZVM2RSvylCHq3ugjDEQBEcJkE6jc=";
+      hash = "sha256-inTTzDfiqSANWD0nJE0s6Yb2RBwJvAGwJBVxxjOP35s=";
       name = "kmods-mpc85xx_p1010-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/kmods/6.18.66-1-9a06890beaed5c50147aa256f7d87ab1/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/kmods/6.18.67-1-9a06890beaed5c50147aa256f7d87ab1/packages.adb";
     };
     packages =
       let
@@ -105,7 +105,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/packages/";
     sourceInfo = {
-      hash = "sha256-p9Reso9ccxj506lAumEBw3dGEd2ZuLLaV+8GJ703iKM=";
+      hash = "sha256-qQpEJwRlvxahVSMdFLRLm3LBzlIha4jGaCjJFvOg55Y=";
       name = "mpc85xx_p1010-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/packages/packages.adb";
     };

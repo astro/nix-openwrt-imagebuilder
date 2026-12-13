@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/sifiveu/generic/";
   sha256sums = {
-    hash = "sha256-PwFgjhd12ujKjNVlF4tfTNsN+oY3s8fwquUP2UAjWcI=";
+    hash = "sha256-ZFXW886ObQsNjIqI5aO2m5OASmJuHMlUZnk79EX4Mw4=";
     name = "sifiveu_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/sifiveu/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "ce4661b2e462fafac847b858279a4a6865a3d719af159ca8becc61e3f828447a";
+    sha256 = "f5774332d644da8ab13c5587aa313e4f115c0330a6ec58e1cd20c905c65df572";
     filename = "openwrt-imagebuilder-sifiveu-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-yvc313wyiClhsxEhuT9+DVNk6XKrIZXmDiQaLf0cnMY=";
+    hash = "sha256-pb8ROdPIKytLn9ZX1HlbIw+Fv0ip9VEqHoTFuBp+HcU=";
     name = "sifiveu_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/sifiveu/generic/profiles.json";
   };
@@ -20,7 +20,7 @@
     linux_kernel = {
       release = "1";
       vermagic = "0dfb7089fadb75bcfe041a709535fe8c";
-      version = "6.18.66";
+      version = "6.18.67";
     };
     default_packages = [
       "apk-mbedtls"
@@ -50,7 +50,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.66-1-0dfb7089fadb75bcfe041a709535fe8c";
+    kmods_target = "6.18.67-1-0dfb7089fadb75bcfe041a709535fe8c";
     profiles = {
       sifive_unleashed = {
         device_packages = [ ];
@@ -63,12 +63,12 @@
       };
     };
   };
-  kmods."6.18.66-1-0dfb7089fadb75bcfe041a709535fe8c" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/sifiveu/generic/kmods/6.18.66-1-0dfb7089fadb75bcfe041a709535fe8c/";
+  kmods."6.18.67-1-0dfb7089fadb75bcfe041a709535fe8c" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/sifiveu/generic/kmods/6.18.67-1-0dfb7089fadb75bcfe041a709535fe8c/";
     sourceInfo = {
-      hash = "sha256-lsUmYfi4CWFAtFwNzsGK5dyzt64bJ5k2nKIYDockL0I=";
+      hash = "sha256-vGhw4YZSHv6BUIEBAqKZr3mp16KnOi0OVp7ivssixA0=";
       name = "kmods-sifiveu_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/sifiveu/generic/kmods/6.18.66-1-0dfb7089fadb75bcfe041a709535fe8c/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/sifiveu/generic/kmods/6.18.67-1-0dfb7089fadb75bcfe041a709535fe8c/packages.adb";
     };
     packages =
       let
@@ -79,7 +79,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/sifiveu/generic/packages/";
     sourceInfo = {
-      hash = "sha256-pu7ktGperObqymGfChpQ9ThgL2vbtgLVgHFzv9kUmMo=";
+      hash = "sha256-NvAmdjkwmTJt2zluA7P2jR6o8CskXqzyBqtXQjay3p8=";
       name = "sifiveu_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/sifiveu/generic/packages/packages.adb";
     };

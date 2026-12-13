@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/d1/generic/";
   sha256sums = {
-    hash = "sha256-55jfKNbvsktcdMa3FWoGQm81tKtFsOevqQa5YPon/I4=";
+    hash = "sha256-oP1T6HOvg57kJLJzt2I1fMYbPBKFhtgTYUnz1DUJjnE=";
     name = "d1_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/d1/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "86213df279b1c617afd732417c3d0bb260b42e1380ba058fee355da16f88048f";
+    sha256 = "4b1eb9661b6b37d90bf2f60414b1a44ed280e4837d3be45da0921b25e0630701";
     filename = "openwrt-imagebuilder-d1-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-uns7fNeVJfNqTWCOa5nAqRXJjKZlNejiSxaeSikWzrs=";
+    hash = "sha256-sYr0nVxvDR4ZcTdyyJM87HGS3kEFNw3nvkHn5G5ClVw=";
     name = "d1_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/d1/generic/profiles.json";
   };
@@ -20,7 +20,7 @@
     linux_kernel = {
       release = "1";
       vermagic = "a347ab81dd26262e862e438372fa7a76";
-      version = "6.18.66";
+      version = "6.18.67";
     };
     default_packages = [
       "apk-mbedtls"
@@ -52,7 +52,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.66-1-a347ab81dd26262e862e438372fa7a76";
+    kmods_target = "6.18.67-1-a347ab81dd26262e862e438372fa7a76";
     profiles = {
       "100ask_dongshan-nezha-stu" = {
         device_packages = [ ];
@@ -74,12 +74,12 @@
       };
     };
   };
-  kmods."6.18.66-1-a347ab81dd26262e862e438372fa7a76" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/d1/generic/kmods/6.18.66-1-a347ab81dd26262e862e438372fa7a76/";
+  kmods."6.18.67-1-a347ab81dd26262e862e438372fa7a76" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/d1/generic/kmods/6.18.67-1-a347ab81dd26262e862e438372fa7a76/";
     sourceInfo = {
-      hash = "sha256-iqhxioSNm6avNvO8BEy2+kTZtLgKLpdIMhYMzesgVWU=";
+      hash = "sha256-OysXY6FjPcFEbOIubtHksUkJjX1TESeniVtYev8wBUs=";
       name = "kmods-d1_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/d1/generic/kmods/6.18.66-1-a347ab81dd26262e862e438372fa7a76/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/d1/generic/kmods/6.18.67-1-a347ab81dd26262e862e438372fa7a76/packages.adb";
     };
     packages =
       let
@@ -90,7 +90,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/d1/generic/packages/";
     sourceInfo = {
-      hash = "sha256-9tMobbeYuPJcxcoN5TODlvdmdJVu2L6ZvEfZo718Trk=";
+      hash = "sha256-K+VKW2zQi1wQuFjuZCNUfVoYlKz82gC2Wx/nFEsAznI=";
       name = "d1_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/d1/generic/packages/packages.adb";
     };

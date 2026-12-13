@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa7/";
   sha256sums = {
-    hash = "sha256-JDX5stugkVJMU5x1SPkaq4KyrddCdkM7peex1ttaqoc=";
+    hash = "sha256-OvtW5diMsTlktVnN+L/9IleqtXaS3Csn1oD4yd18T74=";
     name = "imx_cortexa7-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa7/sha256sums";
   };
   imagebuilder = {
-    sha256 = "8618797a8e9b6c87cf909101a74f6a829f96d090d7860333e1dedfedcb28288e";
+    sha256 = "0bde7ee0a00bd69b3cf26a64c79f6dc10ea63a5e6c7a8a64a2d46d88e1a6ef8e";
     filename = "openwrt-imagebuilder-imx-cortexa7.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-U27Dy/Vmr71gZTb5uXRtH0ydZE7YAbQmIKWJJa0/vYc=";
+    hash = "sha256-pZy1wqDNf4cIjC0pYBaXiPRZ1wKLPeYkk+1llARCDlM=";
     name = "imx_cortexa7-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa7/profiles.json";
   };
@@ -20,7 +20,7 @@
     linux_kernel = {
       release = "1";
       vermagic = "61fa8d800c743988d78b1954c2f993b1";
-      version = "6.18.66";
+      version = "6.18.67";
     };
     default_packages = [
       "apk-mbedtls"
@@ -54,7 +54,7 @@
       "ustp"
       "video-support"
     ];
-    kmods_target = "6.18.66-1-61fa8d800c743988d78b1954c2f993b1";
+    kmods_target = "6.18.67-1-61fa8d800c743988d78b1954c2f993b1";
     profiles = {
       technexion_imx7d-pico-pi = {
         device_packages = [
@@ -76,12 +76,12 @@
       };
     };
   };
-  kmods."6.18.66-1-61fa8d800c743988d78b1954c2f993b1" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa7/kmods/6.18.66-1-61fa8d800c743988d78b1954c2f993b1/";
+  kmods."6.18.67-1-61fa8d800c743988d78b1954c2f993b1" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa7/kmods/6.18.67-1-61fa8d800c743988d78b1954c2f993b1/";
     sourceInfo = {
-      hash = "sha256-RhxGPdOlYVo4NZ7LAsvehSanAWguDcpWOs4j0M7828Y=";
+      hash = "sha256-Cs+lVO7MJldrO3B70nhlzpr/xPjTnSQr57xPDrZx+sA=";
       name = "kmods-imx_cortexa7-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa7/kmods/6.18.66-1-61fa8d800c743988d78b1954c2f993b1/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa7/kmods/6.18.67-1-61fa8d800c743988d78b1954c2f993b1/packages.adb";
     };
     packages =
       let
@@ -92,7 +92,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa7/packages/";
     sourceInfo = {
-      hash = "sha256-5DY4fybVd10IYmgYB4ZgVmznI1Wi+AqOJiaU43W/yg4=";
+      hash = "sha256-1+zndx5TfOP1nidpbmBLkj0VEen2bMeNLdy62W/T8pA=";
       name = "imx_cortexa7-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa7/packages/packages.adb";
     };

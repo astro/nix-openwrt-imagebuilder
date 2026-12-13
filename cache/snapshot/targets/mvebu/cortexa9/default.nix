@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa9/";
   sha256sums = {
-    hash = "sha256-uIFrBqIZzxnWEyZUrZ00cAVO9a2wZlwhCofFN+fb65k=";
+    hash = "sha256-Oq1saPOfVoAYdAJgwVUS4Rpz5yhigBwFTJJmi89Ww6U=";
     name = "mvebu_cortexa9-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa9/sha256sums";
   };
   imagebuilder = {
-    sha256 = "4359fb0dd84ab59170c0792ecb9280d6fabb36440b4c7abc27a808d0c8a08ae1";
+    sha256 = "345235b07cd3eb1e2a89c3ab4ebc28628fa9af99810c72130b79acf68dc09c52";
     filename = "openwrt-imagebuilder-mvebu-cortexa9.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-sMWvjmRsA9auNFt5+hbOJtFNjJu6xVjndK9Bghy6/d8=";
+    hash = "sha256-Hpf1CMaRQPeIoQuz+dMcnsAB9Btnc0jMPYKxd/0iaXk=";
     name = "mvebu_cortexa9-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa9/profiles.json";
   };
@@ -20,7 +20,7 @@
     linux_kernel = {
       release = "1";
       vermagic = "ce2fc0172e16b2e3e9848631712226a3";
-      version = "6.18.66";
+      version = "6.18.67";
     };
     default_packages = [
       "apk-mbedtls"
@@ -52,7 +52,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.66-1-ce2fc0172e16b2e3e9848631712226a3";
+    kmods_target = "6.18.67-1-ce2fc0172e16b2e3e9848631712226a3";
     profiles = {
       buffalo_ls220de = {
         device_packages = [
@@ -350,12 +350,12 @@
       };
     };
   };
-  kmods."6.18.66-1-ce2fc0172e16b2e3e9848631712226a3" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa9/kmods/6.18.66-1-ce2fc0172e16b2e3e9848631712226a3/";
+  kmods."6.18.67-1-ce2fc0172e16b2e3e9848631712226a3" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa9/kmods/6.18.67-1-ce2fc0172e16b2e3e9848631712226a3/";
     sourceInfo = {
-      hash = "sha256-mnmWV0AMbx1W2M9QAMo6cGBC86Mvcan9loyLmwIPxto=";
+      hash = "sha256-R7aRhDQNwtZtay+D1rI6eY9grXHMgp4HI5yUhjC3Ttc=";
       name = "kmods-mvebu_cortexa9-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa9/kmods/6.18.66-1-ce2fc0172e16b2e3e9848631712226a3/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa9/kmods/6.18.67-1-ce2fc0172e16b2e3e9848631712226a3/packages.adb";
     };
     packages =
       let
@@ -366,7 +366,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa9/packages/";
     sourceInfo = {
-      hash = "sha256-oi6KJ0GgikuQe6Wmz8brJ0mhwJKSZD5PImrepJK6uL0=";
+      hash = "sha256-hbI90HUyqya8AHDI9OVc9V92Bk94aBHVTjbN7CQzOc4=";
       name = "mvebu_cortexa9-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa9/packages/packages.adb";
     };
