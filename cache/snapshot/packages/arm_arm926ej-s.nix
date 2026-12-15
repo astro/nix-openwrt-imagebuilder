@@ -1,14 +1,14 @@
 # snapshot package feeds for arm_arm926ej-s
 {
   sha256sums = {
-    hash = "sha256-wMdpfUDaqorW1Ywt+DN/5/2L5vRJp9vJxnJ0GkxI+ag=";
+    hash = "sha256-7XRiSNpbgP3XlBWKNbA/faPBbpLwdXkBOidHvzI0Jok=";
     name = "arm_arm926ej-s-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/base/";
     sourceInfo = {
-      hash = "sha256-cgFT7Ao/SvBnCmShBp8O6LKzjF3h3OvD9uWQC6VI82Q=";
+      hash = "sha256-uB73qW0DJhmyobXlTnTrNPMqX+6g3id7PoR7ZI8ZOKc=";
       name = "arm_arm926ej-s-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/luci/";
     sourceInfo = {
-      hash = "sha256-bTMe9dBfaLoUoeUeY/tC7XrLjOFdEAz17wewbq4AZ2Y=";
+      hash = "sha256-8yqo2OmS7zfVVmnyQFtyeiDmjmy+2DOvjtzvdWUrzqA=";
       name = "arm_arm926ej-s-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/packages/";
     sourceInfo = {
-      hash = "sha256-2kZv0Zb6OBRVB4xCpN/RMXtAjTA4N5TwMuUxaAiLnIE=";
+      hash = "sha256-r3TMDMPJNAIArKn/vc9p6kGdtf8sclgLFtfxiWZxT4I=";
       name = "arm_arm926ej-s-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/routing/";
     sourceInfo = {
-      hash = "sha256-R+aC2Mz1L9S59MLX9PoVLPRLhHlijO7u5+QR699fiN8=";
+      hash = "sha256-U+DT9PeqKbyKzefeQCfoJUArBlgUU5DTH8mkaq/gVCk=";
       name = "arm_arm926ej-s-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/telephony/";
     sourceInfo = {
-      hash = "sha256-NZhPaFyko/QhS0mYB3b+KEGn9JAPlWUyn6ehOoHKog8=";
+      hash = "sha256-CQTTjxSJBcmbtHOeEPjLCb4qWQUD4VHwyCh2D3x+ua4=";
       name = "arm_arm926ej-s-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/arm_arm926ej-s/telephony/packages.adb";
     };

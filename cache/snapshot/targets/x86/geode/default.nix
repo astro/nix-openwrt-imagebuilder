@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/geode/";
   sha256sums = {
-    hash = "sha256-b+u6Dvr++cYEMPnFqolH5hlekrPmeg1c97lI0173lyI=";
+    hash = "sha256-fgQ4JGF8APhCE25c/ECioZaw3Z44HeH71X8Y11CJ02Y=";
     name = "x86_geode-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/geode/sha256sums";
   };
   imagebuilder = {
-    sha256 = "cad6f12e863bc7e6f62b679bae1d47fc6bd39693df8dc7ef2670a97a0ff7f9f5";
+    sha256 = "148401f9a8791718bc49e1d85b0082e400c35c43828ae66ed2172d1ac6d882bc";
     filename = "openwrt-imagebuilder-x86-geode.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-XzrdFzcc19UYV05YNpjLNi0sGmPZwSUSGuw42hmQ/js=";
+    hash = "sha256-lQyI5eR7q+dkMUWoGo4sk70WszVhs8+wS57ik7ccRJw=";
     name = "x86_geode-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/geode/profiles.json";
   };
@@ -90,7 +90,7 @@
   kmods."6.18.67-1-d10febf3710f11211a288d04df781215" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/geode/kmods/6.18.67-1-d10febf3710f11211a288d04df781215/";
     sourceInfo = {
-      hash = "sha256-+aH/xPZeDaYdhYR4aOW/qTe4jIhz7WVQBrD7AQYHiGA=";
+      hash = "sha256-cDSqRYJa86e0xpFbU/6hW0xU7ga8jTMuFTyqpxeG72w=";
       name = "kmods-x86_geode-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/x86/geode/kmods/6.18.67-1-d10febf3710f11211a288d04df781215/packages.adb";
     };
@@ -103,7 +103,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/geode/packages/";
     sourceInfo = {
-      hash = "sha256-WlaG3VqFlXk1e3iALvIHUJP9EsITyiRFOo2cCw2sGdc=";
+      hash = "sha256-SLqBsaF4h+WtgvGY7tKdQWnznBEf+fUrNj8bfrwgNjc=";
       name = "x86_geode-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/x86/geode/packages/packages.adb";
     };

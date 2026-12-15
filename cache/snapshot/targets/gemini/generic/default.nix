@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/";
   sha256sums = {
-    hash = "sha256-29t442NIK42INivS4R/rmi1U4bmtmkSfo4/4temh3xE=";
+    hash = "sha256-P1PxnkBjW6HOMsRxJftph8/MFbpYdUj17ymuj82g3Rk=";
     name = "gemini_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "6072f289a6f9c36371b8c3ecec3359a07475afc2d298b9c20fca1058e5dabf3e";
+    sha256 = "2fe2a80983cbfeb081c89b73854bdc1f52698cd9390588ca63fab533429c8e96";
     filename = "openwrt-imagebuilder-gemini-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-8w1DllLyXSrnpve+N58DpmEUsERbs/mFruFdXQMjbjI=";
+    hash = "sha256-ebh6kpdnovLQaibtEZTT5nff+R5t1WRsDvtGKRPyJAc=";
     name = "gemini_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/profiles.json";
   };
@@ -256,7 +256,7 @@
   kmods."6.18.67-1-ba9d717a71162ac6d52f67367dba3c07" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/kmods/6.18.67-1-ba9d717a71162ac6d52f67367dba3c07/";
     sourceInfo = {
-      hash = "sha256-Q3PwiBf2rhyQiyNdQC5w3vjyWMW9wiixaBM7cGgJPbs=";
+      hash = "sha256-Z5CbO60sgYrwvbyRYcBHixnXJyFo0ivffPX+E9hx8/I=";
       name = "kmods-gemini_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/kmods/6.18.67-1-ba9d717a71162ac6d52f67367dba3c07/packages.adb";
     };
@@ -269,7 +269,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/packages/";
     sourceInfo = {
-      hash = "sha256-/SYBetnwVLh0dy5H1Zmxm6Qk1O85W9w0q8cyXZnTgyE=";
+      hash = "sha256-z1KAqm/p1TBnWOe5uAO5U+se+ruCVcufzo/w8uA5Yeg=";
       name = "gemini_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/gemini/generic/packages/packages.adb";
     };

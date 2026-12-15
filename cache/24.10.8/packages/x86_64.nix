@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for x86_64
 {
   sha256sums = {
-    hash = "sha256-V9Fc687eCfo0cA+HPOAesKsiEFqvFg/I2s2hshflfn4=";
+    hash = "sha256-q600AK8I7cTznRe59tDwCItskNqtrNxso+dRqAp2MAc=";
     name = "x86_64-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/packages/";
     sourceInfo = {
-      hash = "sha256-1RRRDpMpE3cKmOxy0E0gMhmFrIB+NQTa88znTcLTl3o=";
+      hash = "sha256-7VvZ4BuZEJIjG0EeqPq7k724ulV4kKCHv4KWOY2X2mU=";
       name = "x86_64-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/routing/";
     sourceInfo = {
-      hash = "sha256-B5WrEeSrqAnJBZcGqU8zChYiha9TgMcvi/r1WZz+wn4=";
+      hash = "sha256-xFN500ytGm42avxrokp4gS0GQpKzWnmTQkzCwpoXVsY=";
       name = "x86_64-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/telephony/";
     sourceInfo = {
-      hash = "sha256-P390l04V24cv+FzjUr2JVcIgOgLtJnmX4Uql+49a2/c=";
+      hash = "sha256-q0tnKydaFY+e42h26DXPzDVRGD7gAHuN+EE6TMTBBMM=";
       name = "x86_64-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/telephony/Packages";
     };

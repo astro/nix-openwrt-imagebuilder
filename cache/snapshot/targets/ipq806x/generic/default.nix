@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq806x/generic/";
   sha256sums = {
-    hash = "sha256-Qr/66UoiZueBsp+gOOHaUurtnrZiNZR8NIM3wW2o15E=";
+    hash = "sha256-GZ8T9z4GBggETvYEymkJ9Wgxh9oD7u6QSN1pfel2PrY=";
     name = "ipq806x_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "e76e9432181b9c659bb85b535589e559705d65f3e2534f77bf64467ed4753bd9";
+    sha256 = "2441772c5bdf24ca205ff2850542da016a0ad8e3468f243f98b43684779122b7";
     filename = "openwrt-imagebuilder-ipq806x-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-cV0pOwXKGcnVMiys17DTbaqJ+NntYHilVWGEfZTTJxg=";
+    hash = "sha256-JQBpviBk1X9PXinCqc5r6GJSyNK1cuxrdC0dR8KaOJU=";
     name = "ipq806x_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/generic/profiles.json";
   };
@@ -250,7 +250,7 @@
   kmods."6.18.67-1-f579e210810977ada2e25b926c2aa921" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq806x/generic/kmods/6.18.67-1-f579e210810977ada2e25b926c2aa921/";
     sourceInfo = {
-      hash = "sha256-mjL4oK+j2rbUX61YggtTtzSTitzEE5Z926jLKFwW3Js=";
+      hash = "sha256-TAP02ukZDxJokdqftPgrO14y3i6KjLswp3ZnQV1YZgA=";
       name = "kmods-ipq806x_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/generic/kmods/6.18.67-1-f579e210810977ada2e25b926c2aa921/packages.adb";
     };
@@ -263,7 +263,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq806x/generic/packages/";
     sourceInfo = {
-      hash = "sha256-KDCJDOuuGR3zB0j7X+qY/qe6Rd5gJTjWYMUc2FRfZjo=";
+      hash = "sha256-MrFLaIQ5IfzS/FqEIHhqAkCiZdtVGGAeveebSz3/9so=";
       name = "ipq806x_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ipq806x/generic/packages/packages.adb";
     };

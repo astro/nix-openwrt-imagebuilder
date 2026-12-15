@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/generic/";
   sha256sums = {
-    hash = "sha256-MQFPfwU/WUAx4i54Jt6jQBt1XLtfpUAV97yowmI0nCw=";
+    hash = "sha256-TtTTXH9esfDYEYRRADJRPMccgkYVk043XeEJRvZpOXM=";
     name = "ipq40xx_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "a90ba3dc03529dd86c6b271f4800bb66ddfff1ba072cf3f16230d7096f28f8df";
+    sha256 = "8894dcd2557287f26cb4595ab9fb7a7c64edbf5810a0a0ac3126abe205df26fe";
     filename = "openwrt-imagebuilder-ipq40xx-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-2DzvGQ+5raYVVrcAy8RMHhAwzEcum9U8yM2UqBTYATQ=";
+    hash = "sha256-5/L0ZIEw6wz2qlpg3S+sOxT2qDGOlOf/bWk9wBqmRJE=";
     name = "ipq40xx_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/generic/profiles.json";
   };
@@ -347,6 +347,7 @@
           "kmod-usb-net"
           "kmod-usb-net-cdc-ether"
           "-ath10k-firmware-qca9887-ct"
+          "ipq-wifi-meraki_z3"
         ];
       };
       mobipromo_cm520-79f = {
@@ -603,7 +604,7 @@
   kmods."6.18.67-1-683a39621d6fbfd6874c61c41b74194d" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/generic/kmods/6.18.67-1-683a39621d6fbfd6874c61c41b74194d/";
     sourceInfo = {
-      hash = "sha256-wl8PGuRuBPJKKuVpYcUlrcr3UVONTANzsbGQaQGbS2Y=";
+      hash = "sha256-6e9jX6SoXJdVYmJswFksE8D5wYINQIKSZwKXvk05bHQ=";
       name = "kmods-ipq40xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/generic/kmods/6.18.67-1-683a39621d6fbfd6874c61c41b74194d/packages.adb";
     };
@@ -616,7 +617,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/generic/packages/";
     sourceInfo = {
-      hash = "sha256-5l60Un2FL7BgTYhsg9rEJrBmpoVKONwOEfFdeDcpq7s=";
+      hash = "sha256-df2sCZUvHDFy+dOFRi2MuGONliUHaph26/weQMHxFBg=";
       name = "ipq40xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ipq40xx/generic/packages/packages.adb";
     };
