@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for mips64_octeonplus
 {
   sha256sums = {
-    hash = "sha256-e6QtetfDsUKuUo3g3NwRAbxDB+Yc/Oo5pum09MQLn3I=";
+    hash = "sha256-EJpxTZD57MdVPWPU3L7FtlMBjqgh6lMtZ1GV/Xo5jMQ=";
     name = "mips64_octeonplus-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips64_octeonplus/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips64_octeonplus/base/";
     sourceInfo = {
-      hash = "sha256-wky2yharvdfXwevlsSK29ZrUpGW3Ps21a7jijY5TnFs=";
+      hash = "sha256-SSx/e6aQz6m1x1rC1hIHRMnBtmU/arxgHyI5cMWCUPI=";
       name = "mips64_octeonplus-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips64_octeonplus/base/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips64_octeonplus/packages/";
     sourceInfo = {
-      hash = "sha256-H6z3sPd5086mvfRIHrfK6M3aCUIpMEXMfKn6mak/TNk=";
+      hash = "sha256-FBzcLCPqO41Q0JrFbs/zMWfuGntY+UkR13mc8LyZhMo=";
       name = "mips64_octeonplus-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips64_octeonplus/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips64_octeonplus/routing/";
     sourceInfo = {
-      hash = "sha256-XqFR4PXIs7flCDP1MV7wDyKJuW9mZEl+34K/eGp4Th8=";
+      hash = "sha256-m/votVxxpKLU9vuPagTzxSKFiNxVntL5ZvG7DJ8jPyc=";
       name = "mips64_octeonplus-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips64_octeonplus/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips64_octeonplus/telephony/";
     sourceInfo = {
-      hash = "sha256-3VmbZYsMQmXmzzqPZEXiGGt+F6SZdHcczpmASVGv2SI=";
+      hash = "sha256-ffSBwfCNIAP8QeSUFVkhVhwXbjbCQD1ma/qha5iD+LU=";
       name = "mips64_octeonplus-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips64_octeonplus/telephony/Packages";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/pistachio/generic/";
   sha256sums = {
-    hash = "sha256-Mhm3JCfJgmHz6HtFr9v9gyPo+pFU+3SWag+Fiy2APUc=";
+    hash = "sha256-GKDf81Db2cSUrfvl/ZvRkIkvpz1biqeJIx7wNYPJHP0=";
     name = "pistachio_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/pistachio/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "295454f43848e56eebd81939359aa807f44aadf3f688f9b26d4adfa285ab5c77";
+    sha256 = "d2e99753059b7a1a895cfb4dc9f5d64833724f3d3cf12df8120262bbc85e2c89";
     filename = "openwrt-imagebuilder-pistachio-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-jvCo/cWcCoAZWQ2lLV9fdWesdHi84R82cYdEsYvg3vE=";
+    hash = "sha256-hmkFqrBlH23bPj2+c0dgYFN/SaW0dVLHJjvU/BJWJ9Y=";
     name = "pistachio_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/pistachio/generic/profiles.json";
   };
@@ -65,7 +65,7 @@
   kmods."6.18.67-1-28734e9930deee09f9c34160016336fb" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/pistachio/generic/kmods/6.18.67-1-28734e9930deee09f9c34160016336fb/";
     sourceInfo = {
-      hash = "sha256-kjuEJXzr7IgSgE+3SIP/4TAUm0wBJvp14U05NAjF4+g=";
+      hash = "sha256-pp+b37hIzqujNETbtbpnJk/tirbepho2nyDx7DXgS2Y=";
       name = "kmods-pistachio_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/pistachio/generic/kmods/6.18.67-1-28734e9930deee09f9c34160016336fb/packages.adb";
     };
@@ -78,7 +78,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/pistachio/generic/packages/";
     sourceInfo = {
-      hash = "sha256-0/d84s0o6Y4CYljND1pWD1KvO2XBhdVEjG1Ts+PIBYc=";
+      hash = "sha256-WOGZtNwcQWG8IltJJsuw4o1fW/K7BtbsWmfB4zaXA60=";
       name = "pistachio_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/pistachio/generic/packages/packages.adb";
     };

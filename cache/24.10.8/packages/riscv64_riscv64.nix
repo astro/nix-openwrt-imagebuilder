@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for riscv64_riscv64
 {
   sha256sums = {
-    hash = "sha256-2cqU279gST+5Os35pRAL6joQcjVT9H7FGBs8iEX/vAg=";
+    hash = "sha256-DWZU12/QEnB8JSNxHB0nk5vNPHXIkAHL96be89v5EEA=";
     name = "riscv64_riscv64-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/base/";
     sourceInfo = {
-      hash = "sha256-V/senAY7NSWhsyjM2ucTL3rTKJPicZ4eF0fUPN1cNPI=";
+      hash = "sha256-yFt8eoKNNqhQYypd64WKAdQKssMtzI0UFkPJAyAP5Vs=";
       name = "riscv64_riscv64-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/base/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/packages/";
     sourceInfo = {
-      hash = "sha256-TITnejylCXcp+tnJfVMsU7X+R2p3Bp4p7k+KJ2OJUGY=";
+      hash = "sha256-WmCv/6AWftTkop/G3u4nK24txTbUtB+Uk6OsRxJ/2s8=";
       name = "riscv64_riscv64-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/routing/";
     sourceInfo = {
-      hash = "sha256-6KYbgkPxEUe880olEUHTXsYu+c7OxPOpJHsp0+ZS/pY=";
+      hash = "sha256-p306XJbOruR+FPNb0jS4ECrIiX52daOb3r32I9Zp8Kw=";
       name = "riscv64_riscv64-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/telephony/";
     sourceInfo = {
-      hash = "sha256-W/SkMfOj/vI9Pvf1ulhT71UmUoq6b1Z3EVj0wBzye58=";
+      hash = "sha256-NsppMMVdYjOxfytGGdRrs2SaB1NTqzUS3Ec/aUeO+Ls=";
       name = "riscv64_riscv64-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/riscv64_riscv64/telephony/Packages";
     };

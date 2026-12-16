@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/";
   sha256sums = {
-    hash = "sha256-DjgqK1zlg4YXnOIuiSbr6J/ffr2Ek4vINjC24AJci68=";
+    hash = "sha256-lo2svzzEuOjfBrnr0+qIPWUqt4Sl4QuMTkzeWCwGxeQ=";
     name = "ath79_mikrotik-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/sha256sums";
   };
   imagebuilder = {
-    sha256 = "2ea025b1b58223369b90c0d495431cb9097c4cadf0329f2a19ad15bdd6fd0571";
+    sha256 = "49938b8bee7becbf3df6d2ca5c516a629ecf3fb293665b8a23e25b8ad10a3fdb";
     filename = "openwrt-imagebuilder-ath79-mikrotik.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-2jIGxFdH7xLir9PmCDMYd5uezhkui18c5ZBgIfCLmWQ=";
+    hash = "sha256-eCfr+EGkO2Cp9BObsUNr2pZlitHdpohbP4y4BLu3sRg=";
     name = "ath79_mikrotik-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/profiles.json";
   };
@@ -218,7 +218,7 @@
   kmods."6.18.67-1-a48bf771dd895beafb54820eda3eb025" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/kmods/6.18.67-1-a48bf771dd895beafb54820eda3eb025/";
     sourceInfo = {
-      hash = "sha256-MKO+2hEAkF2QXEl9ckFIvgfuh8JJJqObxHyExNYSpI8=";
+      hash = "sha256-tsrv/qboCigy5OSIkxkhfXHXHLGfRdKRIWTaP54cbXc=";
       name = "kmods-ath79_mikrotik-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/kmods/6.18.67-1-a48bf771dd895beafb54820eda3eb025/packages.adb";
     };
@@ -231,7 +231,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/packages/";
     sourceInfo = {
-      hash = "sha256-xkY4Ub7M3RZ3JC0qWFgDz/YG6cNlUiPK7khcj+Q8JP8=";
+      hash = "sha256-odYBxEbVisgd+9aq5DvYzQoVJtsrHSVOHHipyClLsys=";
       name = "ath79_mikrotik-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/mikrotik/packages/packages.adb";
     };

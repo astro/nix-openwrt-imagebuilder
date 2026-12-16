@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/octeon/generic/";
   sha256sums = {
-    hash = "sha256-E6K/2AqKGtepsfOTZhHT5GJ6CsxJikn9WxipSSB11VM=";
+    hash = "sha256-YULHpRYMCVnhDo1020FjGtlMQNgxr2lyCLGo4YqFMLw=";
     name = "octeon_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/octeon/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "4ba5140e3efe78379b6244ef403e17afd3ec21d5166742dca14aa98087bac124";
+    sha256 = "095a2d45cf3565966b9509ba7e3f248f9eec317e74e426cd6ee8f690d156bcca";
     filename = "openwrt-imagebuilder-octeon-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-Wcmsh5mXsMDUN8gtgkUESU1rOw2omC2U9iwJkL/wnhk=";
+    hash = "sha256-UjyScfXgc5dpDqOR7ALkB5XULfArx7rV/UQ0NE6DXeE=";
     name = "octeon_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/octeon/generic/profiles.json";
   };
@@ -113,7 +113,7 @@
   kmods."6.18.67-1-44edfe4b8128919f01ee61986beaedfa" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/octeon/generic/kmods/6.18.67-1-44edfe4b8128919f01ee61986beaedfa/";
     sourceInfo = {
-      hash = "sha256-DqAsce7r21IuNMdCPZs0frvJridWTVwPMDJRTnFYDEg=";
+      hash = "sha256-28a+E12eJijVqS7mLf/YoJbz58vLwUF+qWjl8UvB328=";
       name = "kmods-octeon_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/octeon/generic/kmods/6.18.67-1-44edfe4b8128919f01ee61986beaedfa/packages.adb";
     };
@@ -126,7 +126,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/octeon/generic/packages/";
     sourceInfo = {
-      hash = "sha256-UMzq8kVWL4V+cadIKZrplwZcX+52wPzNN2gVG4FwgDA=";
+      hash = "sha256-geOm+spmNIpJcH4HKeMJLHeJ8ngXc7CRjNPwBivG6uI=";
       name = "octeon_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/octeon/generic/packages/packages.adb";
     };

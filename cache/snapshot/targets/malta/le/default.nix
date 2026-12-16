@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/malta/le/";
   sha256sums = {
-    hash = "sha256-QeJBb87COD44E+re220ayMHFp/9sZfcQUqDM3LIqRtc=";
+    hash = "sha256-uEiRPA+NrQcqyf+1VHb8HQth+FLpFC5Co4E5h25YzcE=";
     name = "malta_le-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/malta/le/sha256sums";
   };
   imagebuilder = {
-    sha256 = "9a32b20bf3dcbafb9b009c989d2b132da81a2ec01bb6a40e50ee8589ac752ff0";
+    sha256 = "77fa3be1c1a8adab12e9c9754a9a7937f9fc71b6e2f1d400bf894f3c6f1d1b72";
     filename = "openwrt-imagebuilder-malta-le.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-z9QhESC4r2uY4lgzb8SJGKjAaLYDfVDhx/gKYwqi+bE=";
+    hash = "sha256-jEJBTKnAVwW0D8eaOgb9Wa6EV4h2d6UqT1VJvA7m0Uc=";
     name = "malta_le-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/malta/le/profiles.json";
   };
@@ -64,7 +64,7 @@
   kmods."6.18.67-1-b67603563c84a80f47dcf4b6b5255fb3" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/malta/le/kmods/6.18.67-1-b67603563c84a80f47dcf4b6b5255fb3/";
     sourceInfo = {
-      hash = "sha256-VhLaBaGfzObQSU4eQjIhRUgDUDLy1cs4CfmAsVYgn9U=";
+      hash = "sha256-JEjGw73P7CTBQU1IgXyfPGSEiF6CLYB6q7M1EVEnLdg=";
       name = "kmods-malta_le-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/malta/le/kmods/6.18.67-1-b67603563c84a80f47dcf4b6b5255fb3/packages.adb";
     };
@@ -77,7 +77,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/malta/le/packages/";
     sourceInfo = {
-      hash = "sha256-e3to+pkHYKYv6Ni2OSIenAldWFdEWY5nWAomt+qGvjU=";
+      hash = "sha256-qmvfcJy36e39U5ywlrQttFQncipeL7YmPNqHi8Qjjqo=";
       name = "malta_le-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/malta/le/packages/packages.adb";
     };
