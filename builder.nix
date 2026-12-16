@@ -91,6 +91,12 @@ stdenv.mkDerivation ({
 
     substituteInPlace Makefile \
       --replace-quiet '	$(APK) add' '	-$(APK) add'
+
+    # Fix parsing ABI when package has multiple tags and apk returns them in a single line.
+    # https://github.com/openwrt/openwrt/commit/2781973f34246c3ec4a06977e5f974c200c397b4
+    substituteInPlace Makefile \
+      --replace-quiet "grep openwrt:abiversion | awk -F= '{print \$\$2; exit}'" \
+      "grep -o 'openwrt:abiversion=[^[:space:]]*' | head -n1 | cut -d= -f2"
   '';
 
   configurePhase =
