@@ -1,14 +1,14 @@
 # snapshot package feeds for mips64_mips64r2
 {
   sha256sums = {
-    hash = "sha256-EWE+wPtuGX64m8gphog85OmtqNhQrhfEn+t14so63KM=";
+    hash = "sha256-kOhgDK53/Okik+b/zqpks4Z1Prvj7nIU2HibUEh7pqY=";
     name = "mips64_mips64r2-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/base/";
     sourceInfo = {
-      hash = "sha256-QcR15fCe6XvLCq4+OPom4bLVqT0GTE+luuhJt+ghocI=";
+      hash = "sha256-IVzPQxCa1E1eRdEV0KSZAn1qnZD4dCR7nEOatKcmUGI=";
       name = "mips64_mips64r2-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/luci/";
     sourceInfo = {
-      hash = "sha256-rHv9z/sgqQB/jmMFTYfa58SAyC/szyEjd+t+xW5qD5M=";
+      hash = "sha256-O35cBrbYS09KQDH1GIizhWzKVsXIB8oveCSTom0/0vY=";
       name = "mips64_mips64r2-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/packages/";
     sourceInfo = {
-      hash = "sha256-AEVsObNMfZCD3IVbxNr8Oo1K5JXNWAfgw2kqdLsOqTI=";
+      hash = "sha256-GVCxK/USDkOZais2bvjoc4/Ez3X1XLSlDLUopI5nWkI=";
       name = "mips64_mips64r2-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/routing/";
     sourceInfo = {
-      hash = "sha256-I0w4xuctBe9rao1xbWuwdLwMaXb10jiFNr6E/wbeHYE=";
+      hash = "sha256-Vhjq7fsGCr9k+IgXPHM0/9K2MTe/nVfos2Lx5L5x7LE=";
       name = "mips64_mips64r2-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/telephony/";
     sourceInfo = {
-      hash = "sha256-eEetUc7C+b6uqCsODb0EmTokH8tHzTLAGu3kLNHqW1w=";
+      hash = "sha256-bQDHBNfriwJ5hrZa5p4iXqL+P8O0iEwuiYaVAhigvqg=";
       name = "mips64_mips64r2-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips64_mips64r2/telephony/packages.adb";
     };

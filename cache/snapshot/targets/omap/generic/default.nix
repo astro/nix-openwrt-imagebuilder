@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/omap/generic/";
   sha256sums = {
-    hash = "sha256-PVUfgUwc2sQIMHufPgzxUnCHvPIFrbOX8IDB6kMjjE0=";
+    hash = "sha256-C/XQK8GzHREXhX37VDIHftqV5DOC7MVF/hCwC9SL3HI=";
     name = "omap_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/omap/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "5561e51b5d1b074461e03a2347d6f3317da6b4757aad9b5854cd367f398c22af";
+    sha256 = "10d5645cd2bd2ea8fd0c7e09eb808d101b408831ccc131be278e70c14306ec6a";
     filename = "openwrt-imagebuilder-omap-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-YXN7OY5lXSjI7vU1dOzqjuj5FZZvHsmwwFRBdicxOyo=";
+    hash = "sha256-gJ8bNn3hbWk8/gKvwynkolAx4ngJxh6mohfLgLr7SbQ=";
     name = "omap_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/omap/generic/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "arm_cortex-a8_vfpv3";
     linux_kernel = {
       release = "1";
-      vermagic = "db9325e21dc982cbc0417dae7397f6f2";
+      vermagic = "fcdc4b6faf7182ad253226e8e5e98eb8";
       version = "6.18.67";
     };
     default_packages = [
@@ -52,7 +52,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.67-1-db9325e21dc982cbc0417dae7397f6f2";
+    kmods_target = "6.18.67-1-fcdc4b6faf7182ad253226e8e5e98eb8";
     profiles = {
       ti_am335x-bone-black = {
         device_packages = [ ];
@@ -77,12 +77,12 @@
       };
     };
   };
-  kmods."6.18.67-1-db9325e21dc982cbc0417dae7397f6f2" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/omap/generic/kmods/6.18.67-1-db9325e21dc982cbc0417dae7397f6f2/";
+  kmods."6.18.67-1-fcdc4b6faf7182ad253226e8e5e98eb8" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/omap/generic/kmods/6.18.67-1-fcdc4b6faf7182ad253226e8e5e98eb8/";
     sourceInfo = {
-      hash = "sha256-SlXcd5ChOUzvaU9bAat/07z6qzQyZTiT1ckGbl0JPkA=";
+      hash = "sha256-wXCL3dRWK+UYJ+Kz+5ovPc8jYufRQMm8Bs4hnuXAcwE=";
       name = "kmods-omap_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/omap/generic/kmods/6.18.67-1-db9325e21dc982cbc0417dae7397f6f2/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/omap/generic/kmods/6.18.67-1-fcdc4b6faf7182ad253226e8e5e98eb8/packages.adb";
     };
     packages =
       let
@@ -93,7 +93,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/omap/generic/packages/";
     sourceInfo = {
-      hash = "sha256-9GEeOClKNJsl/owgCe0bQAK3HsrPcDV0wVP2kjTDykk=";
+      hash = "sha256-bxhDt7Qn4b+sZJwU0rMTqBSOGvadPTwnh3g9bsVna/Y=";
       name = "omap_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/omap/generic/packages/packages.adb";
     };

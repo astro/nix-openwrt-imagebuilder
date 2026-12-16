@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/arm926ejs/";
   sha256sums = {
-    hash = "sha256-jSQQTdVtqj3j7Ev/V7IIYXPxySbS4JPwpJcsn0H01cE=";
+    hash = "sha256-Pt35bksFFZBIKDpDU0QQEfucIIjMSaKEZ+oJp+AkUxY=";
     name = "sunxi_arm926ejs-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/sunxi/arm926ejs/sha256sums";
   };
   imagebuilder = {
-    sha256 = "c6cf8752177af2b534cd37f5b9be3b01ec3b6785543715a76d92341460060d35";
+    sha256 = "81904d0a400a5f0e47909a0bc0a9be677603aeee24b811025fbd5ce7a2f0d527";
     filename = "openwrt-imagebuilder-sunxi-arm926ejs.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-/X6PzZf7PQaPKvb8rgohWjd6bSjALx8v5gvlrbwoacs=";
+    hash = "sha256-B013GasHeeLRiHzhh49ZhNGkAroNfdtuOFg2y+us5qI=";
     name = "sunxi_arm926ejs-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/sunxi/arm926ejs/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "arm_arm926ej-s";
     linux_kernel = {
       release = "1";
-      vermagic = "a9868cfb81c7131cc9a2deccf642c7d6";
+      vermagic = "6b0a98241b7633e82a064b9542387c63";
       version = "6.18.67";
     };
     default_packages = [
@@ -53,7 +53,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.67-1-a9868cfb81c7131cc9a2deccf642c7d6";
+    kmods_target = "6.18.67-1-6b0a98241b7633e82a064b9542387c63";
     profiles = {
       licheepi_licheepi-nano = {
         device_packages = [ "kmod-rtc-sunxi" ];
@@ -63,12 +63,12 @@
       };
     };
   };
-  kmods."6.18.67-1-a9868cfb81c7131cc9a2deccf642c7d6" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/arm926ejs/kmods/6.18.67-1-a9868cfb81c7131cc9a2deccf642c7d6/";
+  kmods."6.18.67-1-6b0a98241b7633e82a064b9542387c63" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/arm926ejs/kmods/6.18.67-1-6b0a98241b7633e82a064b9542387c63/";
     sourceInfo = {
-      hash = "sha256-kaknesPVE5quB/w+LEJisnciSfCaoWRPEu3xlCUReMw=";
+      hash = "sha256-WP1dEUlcI6fZf4KaKd/5WmI1Ezg23yu2ho3WQg7djpQ=";
       name = "kmods-sunxi_arm926ejs-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/sunxi/arm926ejs/kmods/6.18.67-1-a9868cfb81c7131cc9a2deccf642c7d6/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/sunxi/arm926ejs/kmods/6.18.67-1-6b0a98241b7633e82a064b9542387c63/packages.adb";
     };
     packages =
       let
@@ -79,7 +79,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/arm926ejs/packages/";
     sourceInfo = {
-      hash = "sha256-wCap6a19eF/zG0EroJGuH3NIs8Py3NBQvkWV3nxKabA=";
+      hash = "sha256-ubrq/C5X07mOIJuixshrk3JcWCn23oO3FbG8KPIsju0=";
       name = "sunxi_arm926ejs-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/sunxi/arm926ejs/packages/packages.adb";
     };

@@ -1,14 +1,14 @@
 # 25.12.6 package feeds for arm_cortex-a9
 {
   sha256sums = {
-    hash = "sha256-E48PbV7+wSQEy73ujpPOdPgLa7EvTtHsUT0TqKyji2g=";
+    hash = "sha256-csEyOZCLvnLFTYyYIpu5YA3yYtwPuI5wJLa6Ugh8VcI=";
     name = "arm_cortex-a9-sha256sums";
     url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/base/";
     sourceInfo = {
-      hash = "sha256-4ACppRBknan4HI08FBeByTxddow5hyeqKf/h9zBrzp4=";
+      hash = "sha256-BpCRQllvkccJVLIf3y1QktUVFZcXWckYawp1tzhsl6Y=";
       name = "arm_cortex-a9-base-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/luci/";
     sourceInfo = {
-      hash = "sha256-G8kRdvseJyC//ZuzYbX1VoMpHeIb6fGwSTuGyP1eEKs=";
+      hash = "sha256-9MPVo4svx75CU/Rr3RpELD1Cd9riwjH+Z7AYyTQvDMU=";
       name = "arm_cortex-a9-luci-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/packages/";
     sourceInfo = {
-      hash = "sha256-aFo5OdeaHp+eYowg/cvix+pOpUHjFJvF9X135yIpmhU=";
+      hash = "sha256-5NeoQt4P4R3E8RG/pLrm3bj6M+mUxMKvd8yUUJ5DVsI=";
       name = "arm_cortex-a9-packages-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/routing/";
     sourceInfo = {
-      hash = "sha256-hN1E2rTt75Lz8/Qo3/ptYEmHibVsdVmBsmb04Kb7748=";
+      hash = "sha256-n0HCygSAewAUlrxB21oojo5niMnD7oSccLGx3VPJSKc=";
       name = "arm_cortex-a9-routing-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/telephony/";
     sourceInfo = {
-      hash = "sha256-9L4VfKy9tNrPpxyxfDZpgU234mCzEBIev43ByS0hjvY=";
+      hash = "sha256-8CLgyiWruO3u+UUN+lo8CLuAOko8BkkPchcbpZT5KCE=";
       name = "arm_cortex-a9-telephony-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/arm_cortex-a9/telephony/packages.adb";
     };

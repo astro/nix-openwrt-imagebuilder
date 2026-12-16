@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/";
   sha256sums = {
-    hash = "sha256-cBvOVGkPA8D2h4mLaC7gJb/Ny5Nek1/nSdGOPJTFLfU=";
+    hash = "sha256-ISk5JjB4EnsDlS+e22EYsTZVL+ZJe+eT8jrkfe6s30o=";
     name = "layerscape_armv8_64b-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/sha256sums";
   };
   imagebuilder = {
-    sha256 = "14c7886fcab7f0aa3990df0309158c46bb70020dec25e880880983974f9bb861";
+    sha256 = "0e20c2ad807736648147dd70dd008a42f1c219debc2cf5468a383cc635317674";
     filename = "openwrt-imagebuilder-layerscape-armv8_64b.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-jHvOtDr6ysuBmqUVVU1439FRrQNnLCWhdzoJb2fPVLI=";
+    hash = "sha256-bxF1E1FSg9RXyhmObOgC+/BDm9wJfSrDl2pX1BQunU4=";
     name = "layerscape_armv8_64b-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "aarch64_generic";
     linux_kernel = {
       release = "1";
-      vermagic = "275894153e99082a5c2e52cd11a11a71";
+      vermagic = "f344f2cb6258064522a7a550efc4f821";
       version = "6.18.67";
     };
     default_packages = [
@@ -55,7 +55,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.67-1-275894153e99082a5c2e52cd11a11a71";
+    kmods_target = "6.18.67-1-f344f2cb6258064522a7a550efc4f821";
     profiles = {
       fsl_ls1012a-frdm = {
         device_packages = [
@@ -173,12 +173,12 @@
       };
     };
   };
-  kmods."6.18.67-1-275894153e99082a5c2e52cd11a11a71" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/kmods/6.18.67-1-275894153e99082a5c2e52cd11a11a71/";
+  kmods."6.18.67-1-f344f2cb6258064522a7a550efc4f821" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/kmods/6.18.67-1-f344f2cb6258064522a7a550efc4f821/";
     sourceInfo = {
-      hash = "sha256-iIcFNUqytCHV4UG6hKBnduMtBZlczxcaqhXQO+/mjwg=";
+      hash = "sha256-aHDwHf538QE1m/FuMvOdVRdDqxWwsfv/BXjJK4U4oNA=";
       name = "kmods-layerscape_armv8_64b-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/kmods/6.18.67-1-275894153e99082a5c2e52cd11a11a71/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/kmods/6.18.67-1-f344f2cb6258064522a7a550efc4f821/packages.adb";
     };
     packages =
       let
@@ -189,7 +189,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/packages/";
     sourceInfo = {
-      hash = "sha256-TwsK97FBA3pbBK0aK13zxpzMhefWVsBwApEJdr9PDv4=";
+      hash = "sha256-VG3UjotQLUVOX3aRJnOKGvKwotqKw7l7n83Av5jgHuc=";
       name = "layerscape_armv8_64b-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/layerscape/armv8_64b/packages/packages.adb";
     };
