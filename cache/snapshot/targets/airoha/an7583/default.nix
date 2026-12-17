@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/airoha/an7583/";
   sha256sums = {
-    hash = "sha256-Aw3ZcJwf7PQYhtIPXhZ8lEkExi9GpfmOkIj+52ypzog=";
+    hash = "sha256-CPQnkQaIX56+ONvcFi561Cw9YT/sBl9tBcFbF4i2C8g=";
     name = "airoha_an7583-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/airoha/an7583/sha256sums";
   };
   imagebuilder = {
-    sha256 = "ea4258047bd7364336169ab0166b663b0d527ea2590e34a2bf6c9281ec0b7d05";
+    sha256 = "928dd53b253829b668bcc979da4f6da1e27dcfe8b558a70086cac42daa2e8cd6";
     filename = "openwrt-imagebuilder-airoha-an7583.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-Ozpvz2aNnFXeKV/oMquhpb4YEsv4Qq03IkvkxCRQ12c=";
+    hash = "sha256-Xxlio8FVJzF2A11TajQ96fl1mI1VyDKLulUO0za1QRY=";
     name = "airoha_an7583-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/airoha/an7583/profiles.json";
   };
@@ -86,7 +86,7 @@
   kmods."6.18.67-1-4a17e5665c09960be8c4d223f89bc0e8" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/airoha/an7583/kmods/6.18.67-1-4a17e5665c09960be8c4d223f89bc0e8/";
     sourceInfo = {
-      hash = "sha256-vPI2Z8C2PqK77ITtMoLCCTJmivhGx0iIMuSCXg9R2do=";
+      hash = "sha256-KzWp3xUqcMa0MkbZpGXtmVSw3SG1ZkAr1p/3z13jjxk=";
       name = "kmods-airoha_an7583-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/airoha/an7583/kmods/6.18.67-1-4a17e5665c09960be8c4d223f89bc0e8/packages.adb";
     };
@@ -99,7 +99,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/airoha/an7583/packages/";
     sourceInfo = {
-      hash = "sha256-uMbRTX1Wd52GJ3qC94fjcM0hG2NCesRUXzABqekq8Ro=";
+      hash = "sha256-BmD1qF9SU0DTesu0By9felgvi0uJzk4XziTYDjvfcps=";
       name = "airoha_an7583-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/airoha/an7583/packages/packages.adb";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/";
   sha256sums = {
-    hash = "sha256-1N93hirndiwF+u7qkaFTakdtr/coDANYvDgdZwKy71k=";
+    hash = "sha256-iI7tomv2foVqWsDJaVETxAogvm1Vq8pUOZ5TnZHu8Mg=";
     name = "qoriq_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "0849e1935bd91f40fe1d727b8aeea0315b93bde1e8423210b815c5fdd9a47535";
+    sha256 = "f211358cd8ad2cb1ce45903022ec9045f660b373f2bbacc5bb6e67665514e9c4";
     filename = "openwrt-imagebuilder-qoriq-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-3bPOzMAol4BnGHdFmVRk49t2vD4Z6dENfk61HsaQ5qI=";
+    hash = "sha256-rUj+zp5Rjn0oFcZv4K1ODNRFKF0yZAn3BND/vL++9uc=";
     name = "qoriq_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/profiles.json";
   };
@@ -20,7 +20,7 @@
     linux_kernel = {
       release = "1";
       vermagic = "605bc3f01f7fd1be19e079b0f169f5b7";
-      version = "6.18.67";
+      version = "6.18.68";
     };
     default_packages = [
       "apk-mbedtls"
@@ -53,7 +53,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.67-1-605bc3f01f7fd1be19e079b0f169f5b7";
+    kmods_target = "6.18.68-1-605bc3f01f7fd1be19e079b0f169f5b7";
     profiles = {
       fsl_T4240RDB = {
         device_packages = [
@@ -78,12 +78,12 @@
       };
     };
   };
-  kmods."6.18.67-1-605bc3f01f7fd1be19e079b0f169f5b7" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/kmods/6.18.67-1-605bc3f01f7fd1be19e079b0f169f5b7/";
+  kmods."6.18.68-1-605bc3f01f7fd1be19e079b0f169f5b7" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/kmods/6.18.68-1-605bc3f01f7fd1be19e079b0f169f5b7/";
     sourceInfo = {
-      hash = "sha256-rJfrajblUG8LnPJbxlYLPELovuBMLnB6kWZt/OTsM54=";
+      hash = "sha256-u6x8E6y5MuhMf8G5BqGwLpzOMrT7z9+XqaaP4sRKM/k=";
       name = "kmods-qoriq_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/kmods/6.18.67-1-605bc3f01f7fd1be19e079b0f169f5b7/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/kmods/6.18.68-1-605bc3f01f7fd1be19e079b0f169f5b7/packages.adb";
     };
     packages =
       let
@@ -94,7 +94,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/packages/";
     sourceInfo = {
-      hash = "sha256-717rUVOLmBCKA8TmDpspEEcU87LUfaX0PuZDgaZRG54=";
+      hash = "sha256-jcQ51qAvFYIxICixCsfpXpoz5tjv5QisLZBCqGd6VWE=";
       name = "qoriq_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/qoriq/generic/packages/packages.adb";
     };

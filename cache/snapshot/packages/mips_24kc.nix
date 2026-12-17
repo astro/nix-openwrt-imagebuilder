@@ -1,14 +1,14 @@
 # snapshot package feeds for mips_24kc
 {
   sha256sums = {
-    hash = "sha256-JXyFN+RJNPB/AZQFLR7j2+EhHLarb3okqLb9LM13VcI=";
+    hash = "sha256-bUMNMuwRmA+IjHgngcVIbjsG3jVHpPS61QXAG8E3JcA=";
     name = "mips_24kc-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/base/";
     sourceInfo = {
-      hash = "sha256-Ln1l8ijcujh3GwNwrHoQVmjCZ8z/4hWmPqsdLrp5gFc=";
+      hash = "sha256-Jda3TpI83VWhpoz1r3GhOd+lTdzXEwxE7TayB9OFH2w=";
       name = "mips_24kc-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/luci/";
     sourceInfo = {
-      hash = "sha256-GOsUfG1oU1K2+9cKqWkzf+OrS86Zo0G2hY+i+ZfR1pU=";
+      hash = "sha256-gshRk++oksp+9UkMvdXF7EWz91vUpX2vKTxP91sviEI=";
       name = "mips_24kc-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/packages/";
     sourceInfo = {
-      hash = "sha256-65LQKfkmPv8tUWDbSO/f+vlFA1u3m6YFXBIW57cbE+4=";
+      hash = "sha256-cCQunmn1dYdP6XZ6R0R4fhJAiw/tyZWKjFkeBO2QwHw=";
       name = "mips_24kc-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/routing/";
     sourceInfo = {
-      hash = "sha256-bQR5h5QFsWhmsRDwSBkcrACucJ+2kAdCyLtpIoPZw2k=";
+      hash = "sha256-pTBoyLbY1ib/IaXnNXgkqWeQQWQsHCHjfoaDnOR6gCw=";
       name = "mips_24kc-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/telephony/";
     sourceInfo = {
-      hash = "sha256-LelI66M32oR43jx6vAdRPXtpmGQgqIpUcnaUF5pFfgw=";
+      hash = "sha256-YFIWOWnOfwR8y4q4t3A1pqEqNugWaVvaZCdpETRpt7s=";
       name = "mips_24kc-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/telephony/packages.adb";
     };

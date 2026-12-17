@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/";
   sha256sums = {
-    hash = "sha256-p+te12ddEQonbNJB+LWWkVcCLTa6u/gj2mT1sb9pL98=";
+    hash = "sha256-nIKZoeVTqSJoluld2vmca7lv+6+aTb6NCJvcJYHQnls=";
     name = "at91_sama5-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/sha256sums";
   };
   imagebuilder = {
-    sha256 = "6ae77c7a52fb9ea9a7e23730d624dabddc817cf061857d77bb6062234fe7a9dd";
+    sha256 = "4bcb7e3b16a9178eade95d7be43804a8e76f0c958df7cb2bfc3fc04159d34b74";
     filename = "openwrt-imagebuilder-at91-sama5.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-eEgvjTMSLG/mmOk6dbfeO5xeM1fDA79GcZuVKdlo8oI=";
+    hash = "sha256-etvqfWGa8Xrz3Sctpnkd25VrnsWsZNXatLpcVDbnP6U=";
     name = "at91_sama5-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/profiles.json";
   };
@@ -20,7 +20,7 @@
     linux_kernel = {
       release = "1";
       vermagic = "24039ed0e05e2413e99b9e8cdcae4bff";
-      version = "6.18.67";
+      version = "6.18.68";
     };
     default_packages = [
       "apk-mbedtls"
@@ -54,7 +54,7 @@
       "ustp"
       "video-support"
     ];
-    kmods_target = "6.18.67-1-24039ed0e05e2413e99b9e8cdcae4bff";
+    kmods_target = "6.18.68-1-24039ed0e05e2413e99b9e8cdcae4bff";
     profiles = {
       microchip_sama5d2-icp = {
         device_packages = [ ];
@@ -79,12 +79,12 @@
       };
     };
   };
-  kmods."6.18.67-1-24039ed0e05e2413e99b9e8cdcae4bff" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/kmods/6.18.67-1-24039ed0e05e2413e99b9e8cdcae4bff/";
+  kmods."6.18.68-1-24039ed0e05e2413e99b9e8cdcae4bff" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/kmods/6.18.68-1-24039ed0e05e2413e99b9e8cdcae4bff/";
     sourceInfo = {
-      hash = "sha256-rG0SgKIt2irp36JBHL59h/Z0tgteNvM1PywA8aYDTzY=";
+      hash = "sha256-oPS3ymHERY7r8x08KyhF4OWzpL5qsNa2Dxo735Ao3Nw=";
       name = "kmods-at91_sama5-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/kmods/6.18.67-1-24039ed0e05e2413e99b9e8cdcae4bff/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/kmods/6.18.68-1-24039ed0e05e2413e99b9e8cdcae4bff/packages.adb";
     };
     packages =
       let
@@ -95,7 +95,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/packages/";
     sourceInfo = {
-      hash = "sha256-+7OBOwHZySQnbvGCNyxiqIFOr0jrUW0soHdG+tHFC4o=";
+      hash = "sha256-CQSjnMQ+V1sfxnwH0T3+XsTiyUe4U2VXEcShzlefSEM=";
       name = "at91_sama5-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/at91/sama5/packages/packages.adb";
     };

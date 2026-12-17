@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for powerpc_464fp
 {
   sha256sums = {
-    hash = "sha256-FrFlwkUPfT+uYlgVt/qaiASdE3PH0t9BwWLZBbQxTHU=";
+    hash = "sha256-GlDF9e8347YpHLr1e3/HfJPU39u+3deyO3L0fg9dhq4=";
     name = "powerpc_464fp-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/base/";
     sourceInfo = {
-      hash = "sha256-qNxMZHYavC/Pzp6ccF96RHR4BNoYKrxSXoV4u4bn34U=";
+      hash = "sha256-I99JOMZlnUz9Qm9SM1IClz5mb1DCJ9wtJfVU4KfjQWM=";
       name = "powerpc_464fp-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/base/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/packages/";
     sourceInfo = {
-      hash = "sha256-/KUc9+nBJFecVAJhq3mGIyWvcKUoFQGO9KGG9Pq/D10=";
+      hash = "sha256-JAp0J9w5dvu2jZj0O0tlgDVzvQlctVn0AWO1gwsJ+dQ=";
       name = "powerpc_464fp-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/routing/";
     sourceInfo = {
-      hash = "sha256-iG4rZZdtx5rp30Tl7NhilwcLt2uTlPmAg9y/NX0uPdw=";
+      hash = "sha256-3mYKlGd4C5TydYxxfg7UcbG5eJfYy5ynUF8c1HoOXLg=";
       name = "powerpc_464fp-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/telephony/";
     sourceInfo = {
-      hash = "sha256-fIM+aBEnPMk5ynmZENVHlz3RyOUS+NU5mcFNah60/NM=";
+      hash = "sha256-K/u1TZeTLiIYezPBdHtTF0JwlyqtbI73761YDDhN+ds=";
       name = "powerpc_464fp-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_464fp/telephony/Packages";
     };

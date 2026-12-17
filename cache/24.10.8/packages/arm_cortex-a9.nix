@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for arm_cortex-a9
 {
   sha256sums = {
-    hash = "sha256-a+r8rZIGR/NxUcIklKGGKnQH3EkZJNayy8XSzGAH1D8=";
+    hash = "sha256-pGoKG7U0uts1nxjKmoNb4oxk/HDE2VYBMmLH5W760M0=";
     name = "arm_cortex-a9-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a9/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a9/base/";
     sourceInfo = {
-      hash = "sha256-0u393gfUgfjjFQij4CBKYTN/pqjnDwiTsZnXytRQyqQ=";
+      hash = "sha256-FaDRyNm7Cg2XvushQ3yc3LIBp3PxxTRskRWPA9PUxDA=";
       name = "arm_cortex-a9-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a9/base/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a9/packages/";
     sourceInfo = {
-      hash = "sha256-FG6B5Sb7nPVFO4UFdGG+v869lLDcuzZCm8suOCVl0iw=";
+      hash = "sha256-9U6pxOitpaqvyjoIJowroOuiybthE840oNHBAD/cGZg=";
       name = "arm_cortex-a9-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a9/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a9/routing/";
     sourceInfo = {
-      hash = "sha256-UVFwsMDiVnmX96DSipO86/I3h2khrol9DWEBzdf0W0w=";
+      hash = "sha256-aaTX8uLEMTX7uFICCElDMDt7IvTYTGblPWNbvj+JIoc=";
       name = "arm_cortex-a9-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a9/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a9/telephony/";
     sourceInfo = {
-      hash = "sha256-8rkbuHzvun8Z5XqOR9f6PEWMtO+yKEPIGqm0FdVTBNk=";
+      hash = "sha256-9duri4p1VZ8yz4ZzOTKHAGRKfeNSQHEwAKsog6RM+/s=";
       name = "arm_cortex-a9-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a9/telephony/Packages";
     };

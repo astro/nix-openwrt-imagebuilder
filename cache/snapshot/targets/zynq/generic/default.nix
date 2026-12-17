@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/";
   sha256sums = {
-    hash = "sha256-26A+cLffiu9HWjqN8jXaShtQlCMWBC5uCjc3CQFnqr8=";
+    hash = "sha256-KkaMFdLeA8oENRu47EkmSbrteJtEqjVbmq9IVEO2aQY=";
     name = "zynq_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "19248fac530933f4f74c6f806fa289afc54abe26d8c546bdc07d98beeff93215";
+    sha256 = "a40256b4a05cf6fd8eb292aaf3aa80c1fbb59d1cba9cbc3889f4da0cb2324765";
     filename = "openwrt-imagebuilder-zynq-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-H1qU9MdkJ1fC+1Wt3PxQTb39bYH566GdklkdvxU4i1c=";
+    hash = "sha256-7cKxjHFyjxt914hjLaD+IGArtX1HP8oco2xEc+KFVEc=";
     name = "zynq_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/profiles.json";
   };
@@ -20,7 +20,7 @@
     linux_kernel = {
       release = "1";
       vermagic = "24e30520fed1f4e265e3d1e8aec848dd";
-      version = "6.18.67";
+      version = "6.18.68";
     };
     default_packages = [
       "apk-mbedtls"
@@ -54,7 +54,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.67-1-24e30520fed1f4e265e3d1e8aec848dd";
+    kmods_target = "6.18.68-1-24e30520fed1f4e265e3d1e8aec848dd";
     profiles = {
       avnet_zynq-zed = {
         device_packages = [ ];
@@ -76,12 +76,12 @@
       };
     };
   };
-  kmods."6.18.67-1-24e30520fed1f4e265e3d1e8aec848dd" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/kmods/6.18.67-1-24e30520fed1f4e265e3d1e8aec848dd/";
+  kmods."6.18.68-1-24e30520fed1f4e265e3d1e8aec848dd" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/kmods/6.18.68-1-24e30520fed1f4e265e3d1e8aec848dd/";
     sourceInfo = {
-      hash = "sha256-bhKrEh89YwmvdzgW9j//al1O6oUExUjLfIAn4aeizsg=";
+      hash = "sha256-1BvtOMg4xsemZ7TkOeSPc7LbopqEykXznjyyV87uyfM=";
       name = "kmods-zynq_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/kmods/6.18.67-1-24e30520fed1f4e265e3d1e8aec848dd/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/kmods/6.18.68-1-24e30520fed1f4e265e3d1e8aec848dd/packages.adb";
     };
     packages =
       let
@@ -92,7 +92,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/packages/";
     sourceInfo = {
-      hash = "sha256-tQaRWM2sW9biBSQ0m5lIxX3jnnmeINGju1xzPsOzAJg=";
+      hash = "sha256-vhMhC/SteRAykD88mjOhoCBdRnAMSRTfsi1A8Ez06fU=";
       name = "zynq_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/zynq/generic/packages/packages.adb";
     };

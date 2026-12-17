@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/";
   sha256sums = {
-    hash = "sha256-dO7Lxc/kchZUBc4is3vnx2gGXL27iWuaJ1pqWY/vu20=";
+    hash = "sha256-XyaW7L1tOVGkWzKlJfeD7sBoIUetF9fdelzi2R5LEtQ=";
     name = "armsr_armv8-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/sha256sums";
   };
   imagebuilder = {
-    sha256 = "ca713dc5c4189bad682808b208337aa26124d7ef819f04f126d5cc0b7d0172a8";
+    sha256 = "b662a0c2674d3d597730f0e082b11d900e2f7d25a556a80579405606e09d69a4";
     filename = "openwrt-imagebuilder-armsr-armv8.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-yZi6UQLcQJfaFmrEbpZspUwJ0jaBPolJ4EV2J2YouwY=";
+    hash = "sha256-66u7OI7utd4CbfIfGzTUjtNEdkeYfOkVyTJHwoZ7PmU=";
     name = "armsr_armv8-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/profiles.json";
   };
@@ -20,7 +20,7 @@
     linux_kernel = {
       release = "1";
       vermagic = "119ac1faff925eb84ce82e4c31b9b9f6";
-      version = "6.18.67";
+      version = "6.18.68";
     };
     default_packages = [
       "apk-mbedtls"
@@ -54,7 +54,7 @@
       "ustp"
       "video-support"
     ];
-    kmods_target = "6.18.67-1-119ac1faff925eb84ce82e4c31b9b9f6";
+    kmods_target = "6.18.68-1-119ac1faff925eb84ce82e4c31b9b9f6";
     profiles = {
       generic = {
         device_packages = [
@@ -91,12 +91,12 @@
       };
     };
   };
-  kmods."6.18.67-1-119ac1faff925eb84ce82e4c31b9b9f6" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/kmods/6.18.67-1-119ac1faff925eb84ce82e4c31b9b9f6/";
+  kmods."6.18.68-1-119ac1faff925eb84ce82e4c31b9b9f6" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/kmods/6.18.68-1-119ac1faff925eb84ce82e4c31b9b9f6/";
     sourceInfo = {
-      hash = "sha256-F75hlNa13bgB/zC9aBE32ipStjiv3RoNi/MjMU3X3A0=";
+      hash = "sha256-xnvAchekJtk3qd8OMWiPVmwMnBAeX49tL8Nq4hWzhRE=";
       name = "kmods-armsr_armv8-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/kmods/6.18.67-1-119ac1faff925eb84ce82e4c31b9b9f6/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/kmods/6.18.68-1-119ac1faff925eb84ce82e4c31b9b9f6/packages.adb";
     };
     packages =
       let
@@ -107,7 +107,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/packages/";
     sourceInfo = {
-      hash = "sha256-QzAVYAAZxLTzi+zYIc//D/MMrMMGjeG8NyPAsrpLzHg=";
+      hash = "sha256-UtRIh4+7Di+ljNt55SssjDHhv9pbjrHeCXw9mgGU6pE=";
       name = "armsr_armv8-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv8/packages/packages.adb";
     };
