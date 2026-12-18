@@ -1,14 +1,14 @@
 # 25.12.6 package feeds for powerpc64_e5500
 {
   sha256sums = {
-    hash = "sha256-tEBTDPjHi2qmcb7jKMIqzds+8ey4Oxp+jrB1rNda3Wg=";
+    hash = "sha256-vUvg+Qs5BRqRvZLOt74LsrDp06OcdFrkROlw1FOaBYY=";
     name = "powerpc64_e5500-sha256sums";
     url = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/base/";
     sourceInfo = {
-      hash = "sha256-PpAXfvt46TZ7Bhq2TNuyAbMOjhx5OuO3xGb4KM+fDzo=";
+      hash = "sha256-Q/9Dgvl41xu5PrrMoPsTZruL+n0ESwM5/9esHxQnRl8=";
       name = "powerpc64_e5500-base-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/luci/";
     sourceInfo = {
-      hash = "sha256-Uu/LH/B8vnFCPqp2vutn35WhrvAOCDj1sI2kXFazQ7M=";
+      hash = "sha256-6xwZoVK66Lsc3sgB7CsjKlOopzkm8ofPsi4+IxKHnmk=";
       name = "powerpc64_e5500-luci-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/packages/";
     sourceInfo = {
-      hash = "sha256-LqE0i1x6GWa4zY4FWxXPA04KN73xo0bipsZIINJiSwc=";
+      hash = "sha256-fmx/la91+czAsZFbStC4WSvImJnkFX/sV7LfS6OiEOw=";
       name = "powerpc64_e5500-packages-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/routing/";
     sourceInfo = {
-      hash = "sha256-/P2Dtl/yHj6HEsj7OdnvprRZS3F6HRoaE//sjQhg8Io=";
+      hash = "sha256-1R6O0Y1056nThMl6gW4bVGZClILL+tZ+HyBbZ12tSLM=";
       name = "powerpc64_e5500-routing-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/telephony/";
     sourceInfo = {
-      hash = "sha256-zxdgjfVCaZ7an8/Ec+43wueGfabOTYVfaJ56dY9xoUI=";
+      hash = "sha256-GcSROgcvtC251nHew1obelEy1wzgQ+qxw8dNtSPLBFc=";
       name = "powerpc64_e5500-telephony-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/powerpc64_e5500/telephony/packages.adb";
     };

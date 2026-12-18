@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/";
   sha256sums = {
-    hash = "sha256-S8rUNwcEd5Uoqy0+Lf8CYaljuwJvJuOjm1GH+4N+ANA=";
+    hash = "sha256-55aY36T7werN79eYFzfevSjAxnbaNH2vltgTJP3M/qk=";
     name = "bcm53xx_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "b7fdad57f7fe8e4de6572e1909fbc690f8f45cc72b39c34f1b8181fc7d8fb5a6";
+    sha256 = "ce0d86a3eb0958ab4d5a59dea87ad0eb0c1d29b6114d0c209bcae39a6b0fc667";
     filename = "openwrt-imagebuilder-bcm53xx-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-RnZYbVTdT4H9mUVWmRpXRHqTwiDLRguvPsbVK7N93R0=";
+    hash = "sha256-5+/PdfxsxTrFbrMj54Yh8FH6GF5E/j03kAuzh2KPyIw=";
     name = "bcm53xx_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "arm_cortex-a9";
     linux_kernel = {
       release = "1";
-      vermagic = "490a01b90e2823994d806972ecd26d58";
+      vermagic = "a5ce860f9a6096656cd9706bacf2ebfd";
       version = "6.18.68";
     };
     default_packages = [
@@ -55,7 +55,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.68-1-490a01b90e2823994d806972ecd26d58";
+    kmods_target = "6.18.68-1-a5ce860f9a6096656cd9706bacf2ebfd";
     profiles = {
       asus_rt-ac3100 = {
         device_packages = [
@@ -518,12 +518,12 @@
       };
     };
   };
-  kmods."6.18.68-1-490a01b90e2823994d806972ecd26d58" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/kmods/6.18.68-1-490a01b90e2823994d806972ecd26d58/";
+  kmods."6.18.68-1-a5ce860f9a6096656cd9706bacf2ebfd" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/kmods/6.18.68-1-a5ce860f9a6096656cd9706bacf2ebfd/";
     sourceInfo = {
-      hash = "sha256-2QQrgL/D4nL1jocJXOEHNl2uWlIgDu8VdedX8jNE7k0=";
+      hash = "sha256-ErDc8cGb0g8J5T4m7FP2Ge4b+fb/1jbWSX0VigP2420=";
       name = "kmods-bcm53xx_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/kmods/6.18.68-1-490a01b90e2823994d806972ecd26d58/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/kmods/6.18.68-1-a5ce860f9a6096656cd9706bacf2ebfd/packages.adb";
     };
     packages =
       let
@@ -534,7 +534,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/packages/";
     sourceInfo = {
-      hash = "sha256-kiaQutBAnc+KNtKtncoDWEJ3hK8ry49yNcfeL3/9HXQ=";
+      hash = "sha256-cfj3HWO6FLHuDgFg7hSV6cox5Oy9dNg8GDteL5H/Los=";
       name = "bcm53xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm53xx/generic/packages/packages.adb";
     };

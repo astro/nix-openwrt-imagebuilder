@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x_nand/";
   sha256sums = {
-    hash = "sha256-JajAoeVDTbUmDgxTG1E6a10EyLgm+X6xhx5nPzxhj0U=";
+    hash = "sha256-du7moFV7qroM4LHjUuElsBc8NAFk/H6x2TryZ35VEOo=";
     name = "realtek_rtl930x_nand-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x_nand/sha256sums";
   };
   imagebuilder = {
-    sha256 = "7ed284fe23f9a6523a17b078d4a1be1ccc3b487f7a81865a0f1009c8dad31b84";
+    sha256 = "4589ca628856f45bc1f930c91b05ff7ee8c70fefbafd28aedb9fba1613652dda";
     filename = "openwrt-imagebuilder-realtek-rtl930x_nand.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-sdDRm1l8WnXnvKLocQ9gxh541ldZaEtzBoFVLuMzapE=";
+    hash = "sha256-ild+ULTNCsrKg29WdWiy2zTtUxA+LXnaNA5pzICkvyM=";
     name = "realtek_rtl930x_nand-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x_nand/profiles.json";
   };
@@ -61,7 +61,7 @@
   kmods."6.18.68-1-bc55b764bca8da02bc8010aab9655f56" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x_nand/kmods/6.18.68-1-bc55b764bca8da02bc8010aab9655f56/";
     sourceInfo = {
-      hash = "sha256-KOp5JmuJ/ILAZmD9S8jmNHFFZuxT906+xeYWwGUD++0=";
+      hash = "sha256-f34I4a7jOrUCz1iZZr6qX/lwJdFyyqvo9d+soh0yr0U=";
       name = "kmods-realtek_rtl930x_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x_nand/kmods/6.18.68-1-bc55b764bca8da02bc8010aab9655f56/packages.adb";
     };
@@ -74,7 +74,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x_nand/packages/";
     sourceInfo = {
-      hash = "sha256-Gfypwluv587Dah2Yb4NqVle29QXa0EbnnU4wX+aLg3A=";
+      hash = "sha256-Gqirku8OVQIIj581xMPh1K+XCCIVMUkXNijL9n3rtOQ=";
       name = "realtek_rtl930x_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x_nand/packages/packages.adb";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/tiny/";
   sha256sums = {
-    hash = "sha256-fpFVB7DwyNxeMR3dOsLQ6RiwFdNU44L8PGWf1BzfrY8=";
+    hash = "sha256-vYYS5Q5Hr5kpwaDGiDBiuSqnUo4WnnNDrSwzQ8ANh58=";
     name = "ath79_tiny-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/tiny/sha256sums";
   };
   imagebuilder = {
-    sha256 = "c4dbf823a613932c9f55704e0b8c8ce096b1113561cb2a7ca20845d96884d3b1";
+    sha256 = "be5fb81b8a9cab2854211e2fe74ce21b27b0774521b92e41552a7424bd228bf8";
     filename = "openwrt-imagebuilder-ath79-tiny.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-dsQYuNeuMnd2+YuLNERDcmBZSwLwwl0nkN58iB/oHG0=";
+    hash = "sha256-FC4lDTi/8SzZ1w6JSKXG1Pp73jO9fMMksdsojiearg4=";
     name = "ath79_tiny-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/tiny/profiles.json";
   };
@@ -153,7 +153,7 @@
   kmods."6.18.68-1-7a6b3cce263f3144c731acf35893c57a" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/tiny/kmods/6.18.68-1-7a6b3cce263f3144c731acf35893c57a/";
     sourceInfo = {
-      hash = "sha256-iHuVDIHOPB5SrWP81vGHQqjE4ixVd4kD45BqbtXQYTA=";
+      hash = "sha256-Apc7NgGlDo+D78rtLwxkIb3kof6XbwoKEYrFV1shLmY=";
       name = "kmods-ath79_tiny-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/tiny/kmods/6.18.68-1-7a6b3cce263f3144c731acf35893c57a/packages.adb";
     };
@@ -166,7 +166,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/tiny/packages/";
     sourceInfo = {
-      hash = "sha256-qYCm1O9/sj079lLaglbGBSl+3VotRCLIreJEdHSbYCU=";
+      hash = "sha256-x3RrEJ3YY8NXmhsXSA/eDCnZIZeCW7IePOtcz4SgUYM=";
       name = "ath79_tiny-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/tiny/packages/packages.adb";
     };

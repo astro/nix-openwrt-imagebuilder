@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/generic/";
   sha256sums = {
-    hash = "sha256-EKBC3u9gQ1nwBWVNm5xcS0Z9U1FayNLQTJOgH4ChejI=";
+    hash = "sha256-WymC+ch3PqSlx+lAbXbSTYR8doa7WAYQX6DR433L9KI=";
     name = "ath79_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "52c57bc835d81a1a30234e211752b19c468dd7ef3d512a07fc1efed15ed32a06";
+    sha256 = "94c25bdd3041eaf8cee2b9adfbf11352a8b5ff7021e7fede0dbe041fc724c8e6";
     filename = "openwrt-imagebuilder-ath79-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-RtGAkjHaEcyhFI3riF4z0KjVldk7t3NMeTI2BJKVgQ8=";
+    hash = "sha256-TPnfU/8gMZCDhpBMFGTW1a/L8966w09p96TN3blRaoU=";
     name = "ath79_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/generic/profiles.json";
   };
@@ -2122,6 +2122,12 @@
       ubnt_unifi-ap-lr = {
         device_packages = [ "kmod-usb2" ];
       };
+      ubnt_unifi-ap-lr-v2 = {
+        device_packages = [
+          "kmod-usb2"
+          "-kmod-usb2"
+        ];
+      };
       ubnt_unifiac-lite = {
         device_packages = [
           "kmod-ath10k-ct"
@@ -2269,7 +2275,7 @@
   kmods."6.18.68-1-99a7e3c1337b82ff295fb919a7a0c1d0" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/generic/kmods/6.18.68-1-99a7e3c1337b82ff295fb919a7a0c1d0/";
     sourceInfo = {
-      hash = "sha256-yRhRTXxytaeeQOMUMIZglshV46XS7U4y18lO6fOZ8Rg=";
+      hash = "sha256-DTcgE5taL49f67EAYqGpy1CjluK0EmyTujKcQDPIHCg=";
       name = "kmods-ath79_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/generic/kmods/6.18.68-1-99a7e3c1337b82ff295fb919a7a0c1d0/packages.adb";
     };
@@ -2282,7 +2288,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/generic/packages/";
     sourceInfo = {
-      hash = "sha256-SVsZ+5/OvQRVWlbfPSHRRUmZjsXSfywY8EK8l5v+iZM=";
+      hash = "sha256-RfjRvh1mOnw55FVUCSnm9Osw5/xfbfuQOS5pTKlqxik=";
       name = "ath79_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/generic/packages/packages.adb";
     };
