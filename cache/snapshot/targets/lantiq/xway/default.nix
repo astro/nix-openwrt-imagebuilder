@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/";
   sha256sums = {
-    hash = "sha256-dz37UC+belyT/egVQDijbaBrac5dTyQ+08DQ/hMwUm0=";
+    hash = "sha256-GRI6JV14TTTW8Zxvbu6tHFLfBBwZQDLEqwCazhAFA+E=";
     name = "lantiq_xway-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/sha256sums";
   };
   imagebuilder = {
-    sha256 = "c7f3b3fa5ec460341462fb473cdbf420e52d87399780ab4cd1a69f8038822905";
+    sha256 = "8c75f5b5ee5972ce6a90805e10116a06d0e8c9dc93dbb9dc4f3593c3743fb4c0";
     filename = "openwrt-imagebuilder-lantiq-xway.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-C143eEj3d/RY00fmAF4Cc0nTYxSwbd71E7/e3YVr3Mo=";
+    hash = "sha256-KNZc4v9yeZBlubXb/JC8yiKc/3B4kRUz+ZFVoOz/VWo=";
     name = "lantiq_xway-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/profiles.json";
   };
@@ -291,7 +291,7 @@
   kmods."6.18.68-1-929663a972d1cc858a746f6210981d81" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/kmods/6.18.68-1-929663a972d1cc858a746f6210981d81/";
     sourceInfo = {
-      hash = "sha256-1F+IjYoZMz0DtU1S2moQ4NwbZE2E9aQ55sqoMMtFdUo=";
+      hash = "sha256-gJ1h1CRIm5h2WPzw66qutZzguJ83C155pyNnJWesZos=";
       name = "kmods-lantiq_xway-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/kmods/6.18.68-1-929663a972d1cc858a746f6210981d81/packages.adb";
     };
@@ -304,7 +304,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/packages/";
     sourceInfo = {
-      hash = "sha256-NR6CiBRMcABwsC24qf+P32li+QvE7XRpkcukgcCYpqE=";
+      hash = "sha256-/rx+DGxBWIZChN3+cAFnDqFGRB7wQYrKSnLBE3kzM0M=";
       name = "lantiq_xway-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xway/packages/packages.adb";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl839x/";
   sha256sums = {
-    hash = "sha256-oNcVQ358hie2XazuXWWvfB2q2keBJ8NQJWTY/mFwZ9g=";
+    hash = "sha256-PZoUMCPaD91qoCUidbwCE1XNRpnzSBkbVCmv+kC8BdE=";
     name = "realtek_rtl839x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl839x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "fd560653e986c85b9f5ad132baa3a099118662b72f193f3c0da899e341253626";
+    sha256 = "9f709c5bbbcbe196aed3e6cfa5a6cbeacc8f01cd81f004dad0ddf349b1f3f3c1";
     filename = "openwrt-imagebuilder-realtek-rtl839x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-M4TL/Djt1dpHr5xwAEZWQ1OVdFiXaICOvcoG9ZSVqy4=";
+    hash = "sha256-YZdrl/Z2KQpP9mS2qVAlr+iwY6qRPwrWF9YPmn+L4PY=";
     name = "realtek_rtl839x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl839x/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "mips_24kc";
     linux_kernel = {
       release = "1";
-      vermagic = "9211d657996ac4b3b13b2f0c13980cc3";
+      vermagic = "05fe8f6f690dd34fb7aaf4ab2debdfb0";
       version = "6.18.68";
     };
     default_packages = [
@@ -45,7 +45,7 @@
       "urandom-seed"
       "urngd"
     ];
-    kmods_target = "6.18.68-1-9211d657996ac4b3b13b2f0c13980cc3";
+    kmods_target = "6.18.68-1-05fe8f6f690dd34fb7aaf4ab2debdfb0";
     profiles = {
       d-link_dgs-1210-52 = {
         device_packages = [ ];
@@ -117,12 +117,12 @@
       };
     };
   };
-  kmods."6.18.68-1-9211d657996ac4b3b13b2f0c13980cc3" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl839x/kmods/6.18.68-1-9211d657996ac4b3b13b2f0c13980cc3/";
+  kmods."6.18.68-1-05fe8f6f690dd34fb7aaf4ab2debdfb0" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl839x/kmods/6.18.68-1-05fe8f6f690dd34fb7aaf4ab2debdfb0/";
     sourceInfo = {
-      hash = "sha256-EsJ62/YzPMvZyKndckIGNAzacym8emKOTExYn2Ek7oU=";
+      hash = "sha256-CaqNMBCC4QSODxCa1l6KLB6IQEhAHMgXLL2ymsq8lvA=";
       name = "kmods-realtek_rtl839x-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl839x/kmods/6.18.68-1-9211d657996ac4b3b13b2f0c13980cc3/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl839x/kmods/6.18.68-1-05fe8f6f690dd34fb7aaf4ab2debdfb0/packages.adb";
     };
     packages =
       let
@@ -133,7 +133,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl839x/packages/";
     sourceInfo = {
-      hash = "sha256-RKGc/0hvFtiVapiFGlU3gGMVJ0Xz+Kz9BjNz/e7Drbc=";
+      hash = "sha256-QUxBYufDqQWNYO8hw1eTJSptMrxp46eGFBmCmfFSXaU=";
       name = "realtek_rtl839x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl839x/packages/packages.adb";
     };

@@ -1,14 +1,14 @@
 # 24.10.8 package feeds for x86_64
 {
   sha256sums = {
-    hash = "sha256-QHADIT3R13nvv5tBCB4W5YY1kfTU9tNpiH3X3O7Vj6A=";
+    hash = "sha256-Wh73qHLcEif6WgcwdGVJ3XrIiMbZbnV0dR5TVxAbmTw=";
     name = "x86_64-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/base/";
     sourceInfo = {
-      hash = "sha256-Nh9+EUhvBr1MrEWuzkPcDOyLLwNlGIQwlfl9yKRn9mI=";
+      hash = "sha256-NnjOmyr60vP1q+aWoNPacnEH/HgFIiFcGI+VQYwg0L4=";
       name = "x86_64-base-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/base/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/packages/";
     sourceInfo = {
-      hash = "sha256-FmVaNaDFYd3myjoAu6QMnkXuu648tzS7IMJNwFx2XwI=";
+      hash = "sha256-ZXc1JZgezRHMnblyzA59tYilu3qpY2V7d8AQQWz3n64=";
       name = "x86_64-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/routing/";
     sourceInfo = {
-      hash = "sha256-epaWaQJWevryIEtHlmVrUzApD0/+G1jt7AhBbcf6oDI=";
+      hash = "sha256-Kw/xdypA0yQDwaEZEzZFJ+s/uGNAHXgH+60nE+MyPVU=";
       name = "x86_64-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/telephony/";
     sourceInfo = {
-      hash = "sha256-thE5+slNBPRdHKJyYzvSraJ5dElnHR8XQFrhEVgF/0g=";
+      hash = "sha256-F4R7+U1WsFYvgY+rDIm2mYCAN2RoWWO98yOInwFYtNE=";
       name = "x86_64-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/telephony/Packages";
     };

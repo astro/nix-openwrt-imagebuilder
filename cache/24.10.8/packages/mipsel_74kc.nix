@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for mipsel_74kc
 {
   sha256sums = {
-    hash = "sha256-sVdk8UTwFIU9eQ+QVZIV+XzaI+s9S6SivEDtQnLpvi4=";
+    hash = "sha256-wgXoA0T75T+HvdrydnQTKBtdPzfCPZkLCTLmasHQrM4=";
     name = "mipsel_74kc-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_74kc/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_74kc/packages/";
     sourceInfo = {
-      hash = "sha256-DJNp0CYE8xwrXOhRImxcAg9H7q8hyvZcDaq/OYz7r/g=";
+      hash = "sha256-zcX9QRtTH9JuZNx2FtZpIV3e4tljMwE9pPXOFWexx/Q=";
       name = "mipsel_74kc-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_74kc/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_74kc/routing/";
     sourceInfo = {
-      hash = "sha256-6TeDU8DkQE2+XBrykSrZmDYw+wEGqhjznQEF7Yhe2jo=";
+      hash = "sha256-LlBcDlBS3LElSfnuZh9nzvZVjzoS2aqZZ95KcRjtdFo=";
       name = "mipsel_74kc-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_74kc/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_74kc/telephony/";
     sourceInfo = {
-      hash = "sha256-rq4bna1KclyxnvsR3tuo9M+djSvmjPmlybKRK1hU4ek=";
+      hash = "sha256-++BtZD6owNXOUqIIBtwh0xdtXJGv3ALhFEe6VA8u5Tc=";
       name = "mipsel_74kc-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_74kc/telephony/Packages";
     };
