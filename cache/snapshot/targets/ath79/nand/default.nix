@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/";
   sha256sums = {
-    hash = "sha256-FqBprUDzPajpP+jxGiVftQv+hzio0599BgNe79Jg04w=";
+    hash = "sha256-LAzgIGMta1qaK1txYlp9X2ekGjZcNDFoEt2tLM0hFLk=";
     name = "ath79_nand-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/sha256sums";
   };
   imagebuilder = {
-    sha256 = "4fa0a8c600abcdb747d09c27d6e9cfcbecf5ee11df8560b51b675b75f571bb08";
+    sha256 = "8be9b4c5fecae282f6ef613097c8bdc38174445f1983b004506385914b342b03";
     filename = "openwrt-imagebuilder-ath79-nand.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-+QCuDbz5n3dCSt5pFHuui80pn8P32T7bFEgo6xyTdi4=";
+    hash = "sha256-fWpOuepJuJa0Ps5owUFLgsqbZWl5kfrF5kHpYg+O05Q=";
     name = "ath79_nand-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/profiles.json";
   };
@@ -184,6 +184,9 @@
           "-uboot-envtools"
         ];
       };
+      motorola_ncap-500 = {
+        device_packages = [ ];
+      };
       netgear_pgzng1 = {
         device_packages = [
           "kmod-usb2"
@@ -328,7 +331,7 @@
   kmods."6.18.68-1-852f4baff930b9104006b5a8cff2b4ec" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/kmods/6.18.68-1-852f4baff930b9104006b5a8cff2b4ec/";
     sourceInfo = {
-      hash = "sha256-UE7voqvc3dgOSEMODFG+EJXoGgx6ocwLV3AO8BuPKOw=";
+      hash = "sha256-B2h5o4rg1KLQcYbIO06BS+0AgRKopB+DsOCU62GVcto=";
       name = "kmods-ath79_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/kmods/6.18.68-1-852f4baff930b9104006b5a8cff2b4ec/packages.adb";
     };
@@ -341,7 +344,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/packages/";
     sourceInfo = {
-      hash = "sha256-U4RO2pyBtSEVsA+DBDBq7ptW3el780l++9oUEFwA1WA=";
+      hash = "sha256-itchHyoFn0QVXw5KcFjdUaA/6YPL/7Tj8n0gXbFM5W0=";
       name = "ath79_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/packages/packages.adb";
     };

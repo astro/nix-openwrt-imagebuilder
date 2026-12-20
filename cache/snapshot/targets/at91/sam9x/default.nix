@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/";
   sha256sums = {
-    hash = "sha256-/mPb7USac3qtUCpGGMrziVmiMCb6WtKfSxrNow8ONLs=";
+    hash = "sha256-4TYZa1WNU0bzu0MvK9xfsM1ikPEH01kcUwtCq1I7YkM=";
     name = "at91_sam9x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "467c825b723f49475c4b994f8e0cd5ed21cc1407bdbe7148d8d0c9be98b1583d";
+    sha256 = "c1bcc519de866dee8b954b26055f076776dfdab980d43ee6fec8af552879be54";
     filename = "openwrt-imagebuilder-at91-sam9x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-oo4m3FDmn2aJ1Ur9XysYsu0CdePU1jDgPOA7I5bHO7I=";
+    hash = "sha256-CSR2shOvGTAvfvpQXpzYIswmd1gz9VzjhDkx9ofT+e8=";
     name = "at91_sam9x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/profiles.json";
   };
@@ -129,7 +129,7 @@
   kmods."6.18.68-1-2d90fab45ea8725accada040c9aae580" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/kmods/6.18.68-1-2d90fab45ea8725accada040c9aae580/";
     sourceInfo = {
-      hash = "sha256-arUzI5y0NNx7LBK7kdvO9iuTeFpEuEHD/X43HhBSkLY=";
+      hash = "sha256-DQjxU9pICoYuvWRCsxDMlAbZFIIrvgnt2AdFelM0TGU=";
       name = "kmods-at91_sam9x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/kmods/6.18.68-1-2d90fab45ea8725accada040c9aae580/packages.adb";
     };
@@ -142,7 +142,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/packages/";
     sourceInfo = {
-      hash = "sha256-B7RoL5j8t4U4YJoacqNX0CGg7r/8cXTdYrUpzZezBC4=";
+      hash = "sha256-Ii0Kuepsnc/lERe41CQ7byCk9PZjdW2Dw+t3y7bHJlg=";
       name = "at91_sam9x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/at91/sam9x/packages/packages.adb";
     };

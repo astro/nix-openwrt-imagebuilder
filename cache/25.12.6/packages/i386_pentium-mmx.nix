@@ -1,14 +1,14 @@
 # 25.12.6 package feeds for i386_pentium-mmx
 {
   sha256sums = {
-    hash = "sha256-B/m40sLMNMW2jPaCsu4FeV+3LHPeikOVrab1y79Egyc=";
+    hash = "sha256-Xk2b/zHyuKY+As7xkhc9G0xKC8IVYPRxtV0o1E6CSDE=";
     name = "i386_pentium-mmx-sha256sums";
     url = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/base/";
     sourceInfo = {
-      hash = "sha256-9FaVHsl602tVG3fh1jA9M+yGaKrgiHR2S3KRISmxSpo=";
+      hash = "sha256-20S8ddDg7wJfFkrBcjoiOunyD0IVi1/x/XDmautjVz0=";
       name = "i386_pentium-mmx-base-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/luci/";
     sourceInfo = {
-      hash = "sha256-HozMzaI7oSDoX6UonO1qx9pZNabTtCwfQgdAYHRaRF8=";
+      hash = "sha256-txtXAn0ZHpWEGdx0s13ueIMQ73U8/MD3h0Xfuh8BpxA=";
       name = "i386_pentium-mmx-luci-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/packages/";
     sourceInfo = {
-      hash = "sha256-RN9qk2sQCfeQS5H/24P2v59FAiqmFGzfiEbztphn6XI=";
+      hash = "sha256-5mpG7Nu+7FY9sKGbrYMrA0QUTT3X/XanbiSqk41PyRQ=";
       name = "i386_pentium-mmx-packages-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/routing/";
     sourceInfo = {
-      hash = "sha256-X3s5YYA99pqXcEIyuPQmvrZ/BRmYCRUCDb7873hfHSU=";
+      hash = "sha256-S30wD8hYb+SGiRTX84UgoYt9BzSqAWSZpyNCVXKRPKY=";
       name = "i386_pentium-mmx-routing-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/telephony/";
     sourceInfo = {
-      hash = "sha256-+B7d7e6PKBKNq22rLb+vy6PGMhRx1l6sAmEbqJYLYbc=";
+      hash = "sha256-fjUej6zJPQB0KlfiBmvj4AyRIbMuvoZIB0QLxwxpdwY=";
       name = "i386_pentium-mmx-telephony-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.6/packages/i386_pentium-mmx/telephony/packages.adb";
     };

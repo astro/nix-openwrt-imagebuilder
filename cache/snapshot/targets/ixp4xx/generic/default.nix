@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/";
   sha256sums = {
-    hash = "sha256-lR7wBB5l9Vtw15/I6S1vHyLETReAAlDV/5ANsZb4WOs=";
+    hash = "sha256-9ng4LZXDnBTUqMrxiip7TvosPw1oC61w7ypv2Uzeyuo=";
     name = "ixp4xx_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "0350d4d611e860b111d81fdd1eadf0c224f23bafa532fd6f8bc0fbef827c3961";
+    sha256 = "d85a0ec52abdd2129ab5bd16b852fc7edeef4eaeffc01d15171ec9ac86f6de9f";
     filename = "openwrt-imagebuilder-ixp4xx-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-ClmrQOyf+ASR+xwZeWjk+ME9mB/ZTyajm4GD3IcokpQ=";
+    hash = "sha256-+s7vJrSvQE0anMPN+fNIgHeHBDJfczpBa6+3McveKsw=";
     name = "ixp4xx_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "armeb_xscale";
     linux_kernel = {
       release = "1";
-      vermagic = "c085e43270d2cbcfb3214b284eb9da8d";
+      vermagic = "8d73403b1f8630692c3aa92b02b451fd";
       version = "6.18.68";
     };
     default_packages = [
@@ -54,7 +54,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.68-1-c085e43270d2cbcfb3214b284eb9da8d";
+    kmods_target = "6.18.68-1-8d73403b1f8630692c3aa92b02b451fd";
     profiles = {
       dlink_dsm_g600_a = {
         device_packages = [
@@ -99,12 +99,12 @@
       };
     };
   };
-  kmods."6.18.68-1-c085e43270d2cbcfb3214b284eb9da8d" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/kmods/6.18.68-1-c085e43270d2cbcfb3214b284eb9da8d/";
+  kmods."6.18.68-1-8d73403b1f8630692c3aa92b02b451fd" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/kmods/6.18.68-1-8d73403b1f8630692c3aa92b02b451fd/";
     sourceInfo = {
-      hash = "sha256-4hE7GZ8a5N9xdudRSowMfwiigauP9ScqBuLA/M4Sg6Y=";
+      hash = "sha256-13FcAxfP78vJjxEf3wKtsKTFh+Xd0YkJeUaLSUPUZFw=";
       name = "kmods-ixp4xx_generic-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/kmods/6.18.68-1-c085e43270d2cbcfb3214b284eb9da8d/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/kmods/6.18.68-1-8d73403b1f8630692c3aa92b02b451fd/packages.adb";
     };
     packages =
       let
@@ -115,7 +115,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/packages/";
     sourceInfo = {
-      hash = "sha256-vCmLEUPAgaDT88Msj3RCONZ55M6GoOZexI2Yq//TxLY=";
+      hash = "sha256-pbA147YbreQFwFnKzaqG/XdMn+P/HcFSEJLPq1RnfW8=";
       name = "ixp4xx_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ixp4xx/generic/packages/packages.adb";
     };

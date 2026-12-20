@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for arm_xscale
 {
   sha256sums = {
-    hash = "sha256-Dwz2GsQVNztzzTezUbRrZdRWYO4GxI7LPwxWlYHJGkE=";
+    hash = "sha256-TjAYwNjL0I4dPmvy+wlllbH8BBOfiTKPwuZhquESy3I=";
     name = "arm_xscale-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_xscale/sha256sums";
   };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_xscale/luci/";
     sourceInfo = {
-      hash = "sha256-rmkv8IlND15bCuyGlAkkwLue9A5JxiXJIvZMSBmJVt4=";
+      hash = "sha256-EMzMxIkG09GQZ5zcnwi3O4OCBds/a9zGPfyizcE5j5Y=";
       name = "arm_xscale-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_xscale/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_xscale/packages/";
     sourceInfo = {
-      hash = "sha256-SBKIICCx3Pf1n1DN/AyGg4CEyK6rdS4JGg5LQ7kLwrY=";
+      hash = "sha256-o0wDaPrmJk7YgmNARo1w+8aIiu9KdeDr5Cqh4hv0QXw=";
       name = "arm_xscale-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_xscale/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_xscale/routing/";
     sourceInfo = {
-      hash = "sha256-1TYPcW75BiVAQyAKeXffSh8JKk9vvfK0uX57Imb6Osg=";
+      hash = "sha256-5QV6fbyNMDBhpJPwG51Ef6MM+Z36tEPNxG0m/erIYDw=";
       name = "arm_xscale-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_xscale/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_xscale/telephony/";
     sourceInfo = {
-      hash = "sha256-6A1PwF5+mUcwymMExGVGFhsQYzUBqgG3a2QBUaB22Rw=";
+      hash = "sha256-J645jssLUxOx7VN+hfEnQ4z5yg+eI1ju91Wzq1x6wG0=";
       name = "arm_xscale-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_xscale/telephony/Packages";
     };

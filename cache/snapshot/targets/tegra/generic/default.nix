@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/";
   sha256sums = {
-    hash = "sha256-R/rHofqYkzDjSbD0aS3yOg6kxfwn1OndcYC+cm3yG0k=";
+    hash = "sha256-OviovDEL2gBH2FCCfOYpZG9jwFlQaIz+VugHJDJOioQ=";
     name = "tegra_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "f505f9ee8d373897d3a68c1a030d83d71a49f603cc0ddade6a36a234c8a13bfb";
+    sha256 = "89a6749ec549fa5771ede575477c78f2e86c7df4d57d027ed3a519d0a83a380d";
     filename = "openwrt-imagebuilder-tegra-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-/nidDD495Fy0BApp1C5qtpq8KzCPpu3tLXIxqcv2ghA=";
+    hash = "sha256-XbSWqd2NJ2xI99jFH7Zer8aT6zQSk5BP5iHxpJsc5qY=";
     name = "tegra_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/profiles.json";
   };
@@ -71,7 +71,7 @@
   kmods."6.18.68-1-1d8827c9575dcf469b72ca07c6ac6037" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/kmods/6.18.68-1-1d8827c9575dcf469b72ca07c6ac6037/";
     sourceInfo = {
-      hash = "sha256-Zmmb3EIsuly1cW67aUtT5w1sNyAowX5PfiQldz3Rwc4=";
+      hash = "sha256-oRfnHfBmyH0JyiplP+xbS0w0cABD2ZejZ6RxaF8cb8Q=";
       name = "kmods-tegra_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/kmods/6.18.68-1-1d8827c9575dcf469b72ca07c6ac6037/packages.adb";
     };
@@ -84,7 +84,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/packages/";
     sourceInfo = {
-      hash = "sha256-3lE94ixRdWttlNaqU+0DQsJaj4PYkfLWVXsuTz1+bNM=";
+      hash = "sha256-uAzX1e+c7N74x87P79RYiCnoMAS58eshDhqipv3+yAA=";
       name = "tegra_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/tegra/generic/packages/packages.adb";
     };

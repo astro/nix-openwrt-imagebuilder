@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/";
   sha256sums = {
-    hash = "sha256-SyAbdUrsa9H4V7IvtjeABh7EHiaI2rKm8lawwtXllWU=";
+    hash = "sha256-snlpgooSBD/rOyqQhWVseGyBX4Hx9hQ8My7hcBTDae0=";
     name = "mpc85xx_p1010-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/sha256sums";
   };
   imagebuilder = {
-    sha256 = "4fb1c6873651ad317cb87d07b2e793baaf4e47ae18dc431981242e13efd8e033";
+    sha256 = "62057a846b912d52f852dbb4c919914fc78fc861b75e4c1dac453377f9ad6a11";
     filename = "openwrt-imagebuilder-mpc85xx-p1010.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-JPrYoN+LO5lz9t0TWC40HjQiGEr0OQxVShdH5Q10IQY=";
+    hash = "sha256-tKciyQfRHWgpMOCePtIIkLxGg70GJ3fYJVEOBLDWOBI=";
     name = "mpc85xx_p1010-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "powerpc_8548";
     linux_kernel = {
       release = "1";
-      vermagic = "452b6ea8a78f9159c016db57d2e7f1f5";
+      vermagic = "be40f903b954f7325316586fd80c8e89";
       version = "6.18.68";
     };
     default_packages = [
@@ -31,7 +31,6 @@
       "firewall4"
       "fstools"
       "kmod-ath9k"
-      "kmod-crypto-hw-talitos"
       "kmod-gpio-button-hotplug"
       "kmod-leds-gpio"
       "kmod-nft-offload"
@@ -56,21 +55,31 @@
       "ustp"
       "wpad-basic-mbedtls"
     ];
-    kmods_target = "6.18.68-1-452b6ea8a78f9159c016db57d2e7f1f5";
+    kmods_target = "6.18.68-1-be40f903b954f7325316586fd80c8e89";
     profiles = {
       aerohive_br200-wp = {
-        device_packages = [ "kmod-dsa-qca8k" ];
+        device_packages = [
+          "kmod-dsa-qca8k"
+          "kmod-crypto-hw-talitos"
+        ];
       };
       enterasys_ws-ap3715i = {
-        device_packages = [ "kmod-phy-at803x" ];
+        device_packages = [
+          "kmod-phy-at803x"
+          "kmod-crypto-hw-caam"
+        ];
       };
       sophos_red-15w-rev1 = {
-        device_packages = [ "kmod-phy-realtek" ];
+        device_packages = [
+          "kmod-phy-realtek"
+          "kmod-crypto-hw-caam"
+        ];
       };
       tplink_tl-wdr4900-v1 = {
         device_packages = [
           "kmod-usb-ledtrig-usbport"
           "kmod-dsa-qca8k"
+          "kmod-crypto-aes-ppc-spe"
         ];
       };
       watchguard_firebox-t10 = {
@@ -78,6 +87,7 @@
           "kmod-rtc-s35390a"
           "kmod-eeprom-at24"
           "kmod-phy-at803x"
+          "kmod-crypto-hw-caam"
         ];
       };
       watchguard_firebox-t15 = {
@@ -85,6 +95,7 @@
           "kmod-rtc-s35390a"
           "kmod-eeprom-at24"
           "kmod-phy-at803x"
+          "kmod-crypto-hw-caam"
         ];
       };
       watchguard_firebox-t30 = {
@@ -98,16 +109,17 @@
           "kmod-loop"
           "kmod-rtc-s35390a"
           "kmod-usb-storage"
+          "kmod-crypto-hw-talitos"
         ];
       };
     };
   };
-  kmods."6.18.68-1-452b6ea8a78f9159c016db57d2e7f1f5" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/kmods/6.18.68-1-452b6ea8a78f9159c016db57d2e7f1f5/";
+  kmods."6.18.68-1-be40f903b954f7325316586fd80c8e89" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/kmods/6.18.68-1-be40f903b954f7325316586fd80c8e89/";
     sourceInfo = {
-      hash = "sha256-tddobV/g94yqY9NBE8hK0/0APmNUnvYdIhSjEw5q+xY=";
+      hash = "sha256-mrau6Qg7+3jVNptdiXd7/vwI5Y4uOFzwGMjUbOOquPE=";
       name = "kmods-mpc85xx_p1010-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/kmods/6.18.68-1-452b6ea8a78f9159c016db57d2e7f1f5/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/kmods/6.18.68-1-be40f903b954f7325316586fd80c8e89/packages.adb";
     };
     packages =
       let
@@ -118,7 +130,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/packages/";
     sourceInfo = {
-      hash = "sha256-vxe7g/5mlVYePy175SYh18Xc07MQZzOq8SbfPc14XAE=";
+      hash = "sha256-SNvikX7yhpzN0SKwgSSkcQpR3ha9fKbHi7rVd6b9RYA=";
       name = "mpc85xx_p1010-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1010/packages/packages.adb";
     };
