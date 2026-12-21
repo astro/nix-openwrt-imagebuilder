@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa72/";
   sha256sums = {
-    hash = "sha256-J4ZmFTVYT3b5ClGpW9QAIosAdr/Yq7XC/HsBE0jZaRM=";
+    hash = "sha256-cPr4FhPqSwGkJrTwPebcDxawvL5J7RsTxmLbvCSV+TY=";
     name = "mvebu_cortexa72-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa72/sha256sums";
   };
   imagebuilder = {
-    sha256 = "c4d4616401b5ecffaee7292e278a651f8def0f86935c9d1ab6c365101e85367e";
+    sha256 = "4d756a536fb8f61c9c50ceb60a9df46be714d657436474e16c1daa0d69272945";
     filename = "openwrt-imagebuilder-mvebu-cortexa72.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-e+lWfbqQsqkbEuYM7VFmhUWdYwi0Gf6Lo381KFWNkPw=";
+    hash = "sha256-FTqQ+MoCvAtzKisAdwK4z8o1zwSgI47PKF+hAHwBlnk=";
     name = "mvebu_cortexa72-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa72/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "aarch64_cortex-a72";
     linux_kernel = {
       release = "1";
-      vermagic = "f296a1c294eada7f09533cd75aecd714";
+      vermagic = "d400aede059ce5e3b74d996210846598";
       version = "6.18.68";
     };
     default_packages = [
@@ -55,7 +55,7 @@
       "urngd"
       "ustp"
     ];
-    kmods_target = "6.18.68-1-f296a1c294eada7f09533cd75aecd714";
+    kmods_target = "6.18.68-1-d400aede059ce5e3b74d996210846598";
     profiles = {
       checkpoint_v-80 = {
         device_packages = [
@@ -120,12 +120,12 @@
       };
     };
   };
-  kmods."6.18.68-1-f296a1c294eada7f09533cd75aecd714" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa72/kmods/6.18.68-1-f296a1c294eada7f09533cd75aecd714/";
+  kmods."6.18.68-1-d400aede059ce5e3b74d996210846598" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa72/kmods/6.18.68-1-d400aede059ce5e3b74d996210846598/";
     sourceInfo = {
-      hash = "sha256-zNy0YxYthyLEwmRZtkgTZGkZeSPbf1vidG2fLkno744=";
+      hash = "sha256-cpTZKH8EMZkOl6Mg8U+oL3mhT965rHsBuhqWn/rgyGw=";
       name = "kmods-mvebu_cortexa72-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa72/kmods/6.18.68-1-f296a1c294eada7f09533cd75aecd714/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa72/kmods/6.18.68-1-d400aede059ce5e3b74d996210846598/packages.adb";
     };
     packages =
       let
@@ -136,7 +136,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa72/packages/";
     sourceInfo = {
-      hash = "sha256-/L+VKb1vFqXjZ0HOOSWs4ljEO88x0MGy5knAJnL5pN8=";
+      hash = "sha256-4O28/No2pJpM6ZILaqvwg93B07rlPhYkAvEJtoW0h+w=";
       name = "mvebu_cortexa72-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mvebu/cortexa72/packages/packages.adb";
     };

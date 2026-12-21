@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/";
   sha256sums = {
-    hash = "sha256-/+NLAJEGWKIEFx9LnpPauxGzLEuw0FBVxXQN4p2Y+P8=";
+    hash = "sha256-TKnt7MGdlTq5wNRXfV+BOua+Upvh3Tgp3wcqbWwqv6k=";
     name = "qualcommbe_ipq95xx-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/sha256sums";
   };
   imagebuilder = {
-    sha256 = "84f11cd3d4de894654ff7c7117e50c94bb0eed7e2305cebf30ee2f3df918406b";
+    sha256 = "c6e75153393fa5615d9de78007d69f70f52d7269209377fafb934886e994364b";
     filename = "openwrt-imagebuilder-qualcommbe-ipq95xx.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-NnOb/90W6UnX0f1aH9qk9SOJmoyIgyu4XuyVGuvscdw=";
+    hash = "sha256-4oj3jNdbIDTPiiCU2WILb4U3wLzMV1TmWOtpnMQfiCk=";
     name = "qualcommbe_ipq95xx-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "aarch64_cortex-a53";
     linux_kernel = {
       release = "1";
-      vermagic = "3a3870aa06fad37c0717a0ac1921cefb";
+      vermagic = "164b4d576c56838e0b5f3816e0002693";
       version = "6.18.68";
     };
     default_packages = [
@@ -60,7 +60,7 @@
       "ustp"
       "wpad-basic-mbedtls"
     ];
-    kmods_target = "6.18.68-1-3a3870aa06fad37c0717a0ac1921cefb";
+    kmods_target = "6.18.68-1-164b4d576c56838e0b5f3816e0002693";
     profiles = {
       "8devices_kiwi-dvk" = {
         device_packages = [
@@ -88,6 +88,60 @@
           "rtl826x-firmware"
         ];
       };
+      jiorouter_ax6000-jidu6111 = {
+        device_packages = [
+          "kmod-ath11k-ahb"
+          "kmod-ath11k-pci"
+          "ath11k-firmware-ipq9574"
+          "ath11k-firmware-qcn9074"
+          "ipq-wifi-jiorouter_ax6000-jidu6111"
+        ];
+      };
+      jiorouter_ax6000-jidu6411 = {
+        device_packages = [
+          "kmod-ath11k-ahb"
+          "kmod-ath11k-pci"
+          "ath11k-firmware-ipq9574"
+          "ath11k-firmware-qcn9074"
+          "ipq-wifi-jiorouter_ax6000-jidu6411"
+        ];
+      };
+      jiorouter_ax6000-jidu6611 = {
+        device_packages = [
+          "kmod-ath11k-ahb"
+          "kmod-ath11k-pci"
+          "ath11k-firmware-ipq9574"
+          "ath11k-firmware-qcn9074"
+          "ipq-wifi-jiorouter_ax6000-jidu6611"
+        ];
+      };
+      jiorouter_ax6000-jidu6711 = {
+        device_packages = [
+          "kmod-ath11k-ahb"
+          "kmod-ath11k-pci"
+          "ath11k-firmware-ipq9574"
+          "ath11k-firmware-qcn9074"
+          "ipq-wifi-jiorouter_ax6000-jidu6711"
+        ];
+      };
+      jiorouter_ax6000-jidu6811 = {
+        device_packages = [
+          "kmod-ath11k-ahb"
+          "kmod-ath11k-pci"
+          "ath11k-firmware-ipq9574"
+          "ath11k-firmware-qcn9074"
+          "ipq-wifi-jiorouter_ax6000-jidu6811"
+        ];
+      };
+      jiorouter_ax6000-jidu6911 = {
+        device_packages = [
+          "kmod-ath11k-ahb"
+          "kmod-ath11k-pci"
+          "ath11k-firmware-ipq9574"
+          "ath11k-firmware-qcn9074"
+          "ipq-wifi-jiorouter_ax6000-jidu6911"
+        ];
+      };
       linksys_ln6001 = {
         device_packages = [
           "bluetooth-uart"
@@ -102,12 +156,12 @@
       };
     };
   };
-  kmods."6.18.68-1-3a3870aa06fad37c0717a0ac1921cefb" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/kmods/6.18.68-1-3a3870aa06fad37c0717a0ac1921cefb/";
+  kmods."6.18.68-1-164b4d576c56838e0b5f3816e0002693" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/kmods/6.18.68-1-164b4d576c56838e0b5f3816e0002693/";
     sourceInfo = {
-      hash = "sha256-DCT9cS8A17p4awqdCnlFIf7ld5FezpR830xQLxUOIFs=";
+      hash = "sha256-DR0vKZwJpIMNupfCU2zdmOJ/bhShqLszEKwhUnG7b2g=";
       name = "kmods-qualcommbe_ipq95xx-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/kmods/6.18.68-1-3a3870aa06fad37c0717a0ac1921cefb/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/kmods/6.18.68-1-164b4d576c56838e0b5f3816e0002693/packages.adb";
     };
     packages =
       let
@@ -118,7 +172,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/packages/";
     sourceInfo = {
-      hash = "sha256-ZV74PRUCUQj0LKTfi6eTCDiINtam4auWW84LB50uFIs=";
+      hash = "sha256-rLiyNzl/7sRfzfN0rtxwqiP0wpux7yFVDP54SCKBs98=";
       name = "qualcommbe_ipq95xx-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/qualcommbe/ipq95xx/packages/packages.adb";
     };

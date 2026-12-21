@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for powerpc_8548
 {
   sha256sums = {
-    hash = "sha256-9+0JOZeQR6wFJsPXaIWg80ubtZ0QPWJyyyE3vffewvk=";
+    hash = "sha256-ynpmFxOmqRD4bCIOVNRXhWLZNWmgl1rN7yqsxZRAbM8=";
     name = "powerpc_8548-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/sha256sums";
   };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/luci/";
     sourceInfo = {
-      hash = "sha256-wO+LY6Z5cctwngCP2Np8VbrWvPq2CDKvSr8VqChSHbo=";
+      hash = "sha256-7X8/xS7zRL/j70oUzfd27n7civsbJLVy3WXLWEsB9O8=";
       name = "powerpc_8548-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/packages/";
     sourceInfo = {
-      hash = "sha256-amrA87Z+Xo8DO6BTboiDt9oUxasQI2Qn4HQ5ld79/V8=";
+      hash = "sha256-bGwbifUHn3MLZloVm84OC2gDLXTHBWcNNL4W+eo23+U=";
       name = "powerpc_8548-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/routing/";
     sourceInfo = {
-      hash = "sha256-wIoBib7QilxEgL9us7IG8W/HL9cwRm+IX/tzDNPtbCI=";
+      hash = "sha256-/oLaAuTygc/2icsiyu6Dd27OoqUXVlxzgCwTP6JK3+U=";
       name = "powerpc_8548-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/telephony/";
     sourceInfo = {
-      hash = "sha256-hCH1Y/CE5GRxNGjOhimqgJT27iW0CQeTYkZZ2imzCkE=";
+      hash = "sha256-2c7LXHPtr2chi1yWHo124lgRvoR59AVj+kQKeYZZjl4=";
       name = "powerpc_8548-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/powerpc_8548/telephony/Packages";
     };

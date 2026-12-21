@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/";
   sha256sums = {
-    hash = "sha256-noC8adV2QEyr5gyZxngwyRFS+Ee1QhroCC8NqrctmTU=";
+    hash = "sha256-wg6ox7lBmtQxiNpxbUoQDvEm/K63KiFvgSinH35czZU=";
     name = "armsr_armv7-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/sha256sums";
   };
   imagebuilder = {
-    sha256 = "61e418038ce09c209127dc3e12156c05faa211b0475b18026fb1f6ded6fc07da";
+    sha256 = "a16e93ec33ee82f01471bc86e50efaa96fe7d17b2e94e7c7cfcdc7816e5d2c1f";
     filename = "openwrt-imagebuilder-armsr-armv7.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-NmERk3ed/X6lzDV08T6DvTCODYb+a4xvA686G864lQc=";
+    hash = "sha256-KPnJY/aqWmsVORc/ySiuES0FZCz+aQxiFQiNnaQt970=";
     name = "armsr_armv7-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "arm_cortex-a15_neon-vfpv4";
     linux_kernel = {
       release = "1";
-      vermagic = "f080552ed68b0c4522797af202d411bd";
+      vermagic = "ec6a94b38f56c15c5f30b99cee44d198";
       version = "6.18.68";
     };
     default_packages = [
@@ -54,7 +54,7 @@
       "ustp"
       "video-support"
     ];
-    kmods_target = "6.18.68-1-f080552ed68b0c4522797af202d411bd";
+    kmods_target = "6.18.68-1-ec6a94b38f56c15c5f30b99cee44d198";
     profiles = {
       generic = {
         device_packages = [
@@ -90,12 +90,12 @@
       };
     };
   };
-  kmods."6.18.68-1-f080552ed68b0c4522797af202d411bd" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/kmods/6.18.68-1-f080552ed68b0c4522797af202d411bd/";
+  kmods."6.18.68-1-ec6a94b38f56c15c5f30b99cee44d198" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/kmods/6.18.68-1-ec6a94b38f56c15c5f30b99cee44d198/";
     sourceInfo = {
-      hash = "sha256-dFd1VBJLkHNcE7PbqOFxLAgju2Ht2NMmOVRWhEUv4+M=";
+      hash = "sha256-2P0ZCrlDL7stIsYbmZc+Gto0qZ7mtgfxVpt5DsZ+Xqc=";
       name = "kmods-armsr_armv7-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/kmods/6.18.68-1-f080552ed68b0c4522797af202d411bd/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/kmods/6.18.68-1-ec6a94b38f56c15c5f30b99cee44d198/packages.adb";
     };
     packages =
       let
@@ -106,7 +106,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/packages/";
     sourceInfo = {
-      hash = "sha256-UQ+NDxRrKY8vEfgQP/1CSb8vNdytDoWg9kTUKbLKRzU=";
+      hash = "sha256-shJvxDXRm+0pZUqcJNJppwRBUJwtqEzQ3w0YQdqfzgA=";
       name = "armsr_armv7-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/armsr/armv7/packages/packages.adb";
     };

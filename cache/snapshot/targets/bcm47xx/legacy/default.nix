@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/legacy/";
   sha256sums = {
-    hash = "sha256-LzpJCDy6uSkeQvrgeOf20wqvDZX4V807PNOBDGZGnCs=";
+    hash = "sha256-DZU678LczSZw8Fok2Zt2Qx1A33+0v+wZWct4drJUick=";
     name = "bcm47xx_legacy-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/legacy/sha256sums";
   };
   imagebuilder = {
-    sha256 = "a7b92c7fc8ca216c6eb2ce11f85284b5e0c39db6aec1323b18b46f6da5a7244d";
+    sha256 = "4baddbb95aed369905dbca394f531e44f7e5af75a9bc6595661354fd22cdd1e2";
     filename = "openwrt-imagebuilder-bcm47xx-legacy.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-yiaxjqE0y2ZfF8quoRy7VDoxCbZ4Q63rgYWFJT757jE=";
+    hash = "sha256-FheTx4qz/8Pq0TWS0aqWNaeEyVKl1uDyp8sVk6n9jR4=";
     name = "bcm47xx_legacy-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/legacy/profiles.json";
   };
@@ -70,7 +70,7 @@
   kmods."6.18.68-1-0e9cb28fa8659a24940c2ec3701992ae" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/legacy/kmods/6.18.68-1-0e9cb28fa8659a24940c2ec3701992ae/";
     sourceInfo = {
-      hash = "sha256-AaKOmg5JljhGeYuAdRAJgfrz5cA0odZEhUz5IAeyjqA=";
+      hash = "sha256-ZlsjVuZ2g+eAY9toEF6P4gFJuiDvKNUb2R8hPQF5UyU=";
       name = "kmods-bcm47xx_legacy-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/legacy/kmods/6.18.68-1-0e9cb28fa8659a24940c2ec3701992ae/packages.adb";
     };
@@ -83,7 +83,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/legacy/packages/";
     sourceInfo = {
-      hash = "sha256-3mhvzh+EM3dWzVzxH8IpieWfN/zKnUOJQZNhtpWT/FU=";
+      hash = "sha256-iOztts2Riic6MBEOjyV+LwANvzIzaFxlBU9QKXKkgXc=";
       name = "bcm47xx_legacy-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm47xx/legacy/packages/packages.adb";
     };

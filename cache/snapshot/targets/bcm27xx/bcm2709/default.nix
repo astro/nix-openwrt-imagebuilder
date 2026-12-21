@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/";
   sha256sums = {
-    hash = "sha256-Z/Q0xKFsxMjhbwTXaybpKFR84p/0z4g34GpKdU+3odg=";
+    hash = "sha256-zFJWZ1hdFH0L1A+mi9gD45HUubmQBLA4XXsYJTZ0jGc=";
     name = "bcm27xx_bcm2709-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/sha256sums";
   };
   imagebuilder = {
-    sha256 = "dc945fdc2cadff95436d6e984a09b0e7ac59e099d2701f5d2d0f0b3401282292";
+    sha256 = "345eee0c456803c24981591a46a75a20cf856b6fe5c5f6401ba01e5e8c0dd9db";
     filename = "openwrt-imagebuilder-bcm27xx-bcm2709.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-EGoIfeJr2+zwylWSmJKxQqEsdzeLAqhtsW5aT6/3U+E=";
+    hash = "sha256-MxZPfIwQhweHtwqrPU+ZuZ+krntEIaReahjFq61qUIY=";
     name = "bcm27xx_bcm2709-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/profiles.json";
   };
@@ -19,7 +19,7 @@
     arch_packages = "arm_cortex-a7_neon-vfpv4";
     linux_kernel = {
       release = "1";
-      vermagic = "30ab0bacef34e28da255101f8acf9183";
+      vermagic = "39d63834247129e591a2b6a4558bec7c";
       version = "6.18.68";
     };
     default_packages = [
@@ -57,7 +57,7 @@
       "ustp"
       "video-support"
     ];
-    kmods_target = "6.18.68-1-30ab0bacef34e28da255101f8acf9183";
+    kmods_target = "6.18.68-1-39d63834247129e591a2b6a4558bec7c";
     profiles = {
       rpi-2 = {
         device_packages = [
@@ -71,12 +71,12 @@
       };
     };
   };
-  kmods."6.18.68-1-30ab0bacef34e28da255101f8acf9183" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/kmods/6.18.68-1-30ab0bacef34e28da255101f8acf9183/";
+  kmods."6.18.68-1-39d63834247129e591a2b6a4558bec7c" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/kmods/6.18.68-1-39d63834247129e591a2b6a4558bec7c/";
     sourceInfo = {
-      hash = "sha256-vEyJ70xpJCVMBkwvr8Y4vDeacbZHPuGe5jBWMF6h4WA=";
+      hash = "sha256-RTTQkvzl27+f8R4IzvNB/3+XG9EnWGg5PBAupiEVmn4=";
       name = "kmods-bcm27xx_bcm2709-packages.adb";
-      url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/kmods/6.18.68-1-30ab0bacef34e28da255101f8acf9183/packages.adb";
+      url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/kmods/6.18.68-1-39d63834247129e591a2b6a4558bec7c/packages.adb";
     };
     packages =
       let
@@ -87,7 +87,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/packages/";
     sourceInfo = {
-      hash = "sha256-Xo5+TCiUkhoit3xUYYkrWXTMYdfED57dDGvJB48ZeqY=";
+      hash = "sha256-jPj3dJlV3yrpJVil29sPJkDGUOnAGZwBUKft5iCuxVE=";
       name = "bcm27xx_bcm2709-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/packages/packages.adb";
     };

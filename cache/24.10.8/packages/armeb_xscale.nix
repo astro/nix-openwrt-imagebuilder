@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for armeb_xscale
 {
   sha256sums = {
-    hash = "sha256-6XahbvOjMdYe+I7KLAPMVIwHBoIAblwU9bzIVwVGKC4=";
+    hash = "sha256-WLOvb+n42zjYr3Ty2uahSIbNtmJ1/E9YspXpti4/bBY=";
     name = "armeb_xscale-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/packages/";
     sourceInfo = {
-      hash = "sha256-AgDbE6akhAs8yg4snzx+wl3NU4X3BxolebGqPyQksns=";
+      hash = "sha256-6ndyJuB1Vk/JJwU5oZD871xxl1jo0+4F6oMpA8n+0eQ=";
       name = "armeb_xscale-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/routing/";
     sourceInfo = {
-      hash = "sha256-hJFVfNQMXAkZKiR2162wI9wUVcNxBCoH/9eYWQOvWtw=";
+      hash = "sha256-V7D4XvhT1kjbauV9m6n/G2pA+/pvuVZJcCDFlPbEPq8=";
       name = "armeb_xscale-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/telephony/";
     sourceInfo = {
-      hash = "sha256-gJ0FIKiBRZWeEOwGBRCrEf4gznRgnqDFsikzOw4Ek/s=";
+      hash = "sha256-8JT9fXnWFjIRzf0f/eE0s5wUhG/IV9foOhnL8eje884=";
       name = "armeb_xscale-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/telephony/Packages";
     };

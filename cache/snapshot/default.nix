@@ -87,6 +87,7 @@
   targets.rockchip.armv8 = import ./targets/rockchip/armv8/default.nix;
   targets.sifiveu.generic = import ./targets/sifiveu/generic/default.nix;
   targets.siflower.sf21 = import ./targets/siflower/sf21/default.nix;
+  targets.spacemit.k1 = import ./targets/spacemit/k1/default.nix;
   targets.starfive.generic = import ./targets/starfive/generic/default.nix;
   targets.stm32.stm32mp1 = import ./targets/stm32/stm32mp1/default.nix;
   targets.sunxi.arm926ejs = import ./targets/sunxi/arm926ejs/default.nix;

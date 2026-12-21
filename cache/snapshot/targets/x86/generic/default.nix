@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/generic/";
   sha256sums = {
-    hash = "sha256-mAqJWrwXe7rw1ecHmrNXRYB/f6HagbIPu7cMp/M6AZg=";
+    hash = "sha256-9zEQ5mJ5XHK5h3oB/IoGo8Bi+FhA9umP2VcH6PWj+aA=";
     name = "x86_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "5e2582fe696a412dcbb2438dc7ce69b59c26445f3f6094e93e9424328c882be6";
+    sha256 = "dc518336431bd878d73aa3735184c83cd323b6b75cd382d9e3140c7d3651ebe5";
     filename = "openwrt-imagebuilder-x86-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-paZ+BDJk4LpGs3qbsLhrbV7lLq2C1DUqIweNtGX9WuQ=";
+    hash = "sha256-1Ewe0mZ20TI14k0W92y9BsiwGyotrINA4GQenGqn2sI=";
     name = "x86_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/x86/generic/profiles.json";
   };
@@ -81,7 +81,7 @@
   kmods."6.18.68-1-6f899f51f9e7db8bc14e168677605dd4" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/generic/kmods/6.18.68-1-6f899f51f9e7db8bc14e168677605dd4/";
     sourceInfo = {
-      hash = "sha256-2fw4KRl8hr44g24ThArLpNPi7TIW6yKMXqSxH2nWdtU=";
+      hash = "sha256-sWGfpVZv1gU5Pd+TM0tamHGX4p0DEncCTMoFevkculY=";
       name = "kmods-x86_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/x86/generic/kmods/6.18.68-1-6f899f51f9e7db8bc14e168677605dd4/packages.adb";
     };
@@ -94,7 +94,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/x86/generic/packages/";
     sourceInfo = {
-      hash = "sha256-0a1Y3IB/uvZaKYjUj0yK8z6m0Fgt0FvBQg0Byyy/18I=";
+      hash = "sha256-G57/RIZA2e0DnF5o2ILFkYd9mOXtUjbfvMI9gmaBvcE=";
       name = "x86_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/x86/generic/packages/packages.adb";
     };
