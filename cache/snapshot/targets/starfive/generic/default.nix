@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/";
   sha256sums = {
-    hash = "sha256-kKCrqaxmjHj5MmKUjhDXMmju/2hNYV1A4vzhP89iEuY=";
+    hash = "sha256-trQeuDWjUY20mvaB/Gn38ysdVOo88bUO9BA47Rtz6uw=";
     name = "starfive_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/sha256sums";
   };
   imagebuilder = {
-    sha256 = "146f72ce8227f22b6e7ea6165b2ff4733cef4f27db42daa88028b3625cd1f7c0";
+    sha256 = "dd50c4172180b406634bba9b8c321a089741123408fb71b24c18c635490ebe2e";
     filename = "openwrt-imagebuilder-starfive-generic.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-B91Tv0NJzh7zStoVW0gI6yhVfy4Z/HDzLoHuD118I0I=";
+    hash = "sha256-tlbABXGFHF72P6LRR4utd7KBQt4mt/74fx2KRrhv5E8=";
     name = "starfive_generic-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/profiles.json";
   };
@@ -58,7 +58,7 @@
         device_packages = [
           "kmod-eeprom-at24"
           "kmod-brcmfmac"
-          "cypress-firmware-43430-sdio"
+          "murata-firmware-43430-sdio"
           "wpad-basic-mbedtls"
           "kmod-leds-gpio"
         ];
@@ -81,7 +81,7 @@
   kmods."6.18.68-1-d96bc45847912f8581ca8e448578f22f" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/kmods/6.18.68-1-d96bc45847912f8581ca8e448578f22f/";
     sourceInfo = {
-      hash = "sha256-uhqzJpF51r28IUcOh4W6VOYjAM3JVQbHQbEVdOqM18o=";
+      hash = "sha256-ZUUxNw44nx67Dud+Hk7fOWClsR0s3w7fL2RkIIxflE4=";
       name = "kmods-starfive_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/kmods/6.18.68-1-d96bc45847912f8581ca8e448578f22f/packages.adb";
     };
@@ -94,7 +94,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/packages/";
     sourceInfo = {
-      hash = "sha256-4OogFfHPnLxOSqQfYkT9lFi3kNovQWDFz7N+CwfT7JY=";
+      hash = "sha256-EsbmqnF7QwX+fgM7bnvjYsTPNxsxw+MOEEfPu35SC/4=";
       name = "starfive_generic-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/starfive/generic/packages/packages.adb";
     };

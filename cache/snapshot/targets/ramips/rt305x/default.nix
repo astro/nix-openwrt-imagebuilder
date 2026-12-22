@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/";
   sha256sums = {
-    hash = "sha256-1DVHkxLy5EOiywTFmbo95mvBbqm9GN3RvDvXRgzYaZY=";
+    hash = "sha256-9Q7XFtGADGM9zEmZsGKJ6jvBbdMddDxGIvL0nm+FOyw=";
     name = "ramips_rt305x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "1be5c23b920f3db96e3550e23c79ab0f9a797224ab571dfa721389636eb7a578";
+    sha256 = "812927832492f5866128543b5e1b8f30f3723bff5a5c2049f47af9f60a9b7d93";
     filename = "openwrt-imagebuilder-ramips-rt305x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-lxhPZ5nnlhcesUuVOT+qPFI8t0EseJv7NyR3c4H1xH4=";
+    hash = "sha256-RJp0N4HezhFqgKW3FCSyXWvre1kmNA+DToV/Hs301Tg=";
     name = "ramips_rt305x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/profiles.json";
   };
@@ -114,7 +114,7 @@
   kmods."6.18.68-1-f24a3c232b96fdf7b31accb858d8e00d" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/kmods/6.18.68-1-f24a3c232b96fdf7b31accb858d8e00d/";
     sourceInfo = {
-      hash = "sha256-7AcbD7h0PnN6W2nLCpncUlEG3Bx/8cl5QEqsFjJYgDM=";
+      hash = "sha256-9GAEJ27PKRYtuifE2vPZzeE8C/cKxL7ZZCniwupLGaI=";
       name = "kmods-ramips_rt305x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/kmods/6.18.68-1-f24a3c232b96fdf7b31accb858d8e00d/packages.adb";
     };
@@ -127,7 +127,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/packages/";
     sourceInfo = {
-      hash = "sha256-FdZ4vIv/NI3BKq9ueefR4KMmdtMyOqz3vGDMaj+r1f0=";
+      hash = "sha256-vtcgkcjqDr+bAwgPNqsA/h5SJZZ8+rtfAc28KkKg0Hw=";
       name = "ramips_rt305x-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt305x/packages/packages.adb";
     };

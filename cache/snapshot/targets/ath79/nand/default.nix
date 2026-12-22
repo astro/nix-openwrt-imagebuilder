@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/";
   sha256sums = {
-    hash = "sha256-b9wHoO6ZQRL4ZrzRNW0WLbXL9KnAVwR6EVXZt/aD6tw=";
+    hash = "sha256-h5G8tPD/4obQzPIo8hma0OVr96TJivpc7Pvv4S12/QQ=";
     name = "ath79_nand-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/sha256sums";
   };
   imagebuilder = {
-    sha256 = "4aa0f3373e6320afc5ea770c79eef553af8900392c31040cd8f9b5eb41ac227a";
+    sha256 = "345ca3252b112765434802356b8a28058fed46969bc3fe81e2327d941df4b0a7";
     filename = "openwrt-imagebuilder-ath79-nand.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-1DGOWMlqHdSJ3fVYoujnrNaxj9G5Mh23IX5smJK2PN4=";
+    hash = "sha256-VvM0eletlBbeA99hDH2oQqg4t1wau07hu7GYBmivKZk=";
     name = "ath79_nand-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/profiles.json";
   };
@@ -331,7 +331,7 @@
   kmods."6.18.68-1-852f4baff930b9104006b5a8cff2b4ec" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/kmods/6.18.68-1-852f4baff930b9104006b5a8cff2b4ec/";
     sourceInfo = {
-      hash = "sha256-/Ae7iyia86YU55LH257uR12zmjq+CoEMJWAx4ezYWPc=";
+      hash = "sha256-/cVCp5Z9x38yhqYIh+L4gNvllnpIl3tDse2lfyoJPXg=";
       name = "kmods-ath79_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/kmods/6.18.68-1-852f4baff930b9104006b5a8cff2b4ec/packages.adb";
     };
@@ -344,7 +344,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/packages/";
     sourceInfo = {
-      hash = "sha256-RnBpJdh9cowuG9u38jFjE4ZXILKMlzmSzXHWivXyBv4=";
+      hash = "sha256-U+g0a9PcqB/1Tda8fBytVC2msswrA9KOUdCZC5md3gI=";
       name = "ath79_nand-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ath79/nand/packages/packages.adb";
     };

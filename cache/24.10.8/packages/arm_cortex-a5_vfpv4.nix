@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for arm_cortex-a5_vfpv4
 {
   sha256sums = {
-    hash = "sha256-BIA9HkMsoVFjgvSsY6KAmwPtc5kSdq83mO6MBNFn1AM=";
+    hash = "sha256-ysMsenpNlzytycmDErBIOy1rLwPrQfoOztb3Idc1RMs=";
     name = "arm_cortex-a5_vfpv4-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a5_vfpv4/sha256sums";
   };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a5_vfpv4/luci/";
     sourceInfo = {
-      hash = "sha256-uZ89K3ff7asoRT4KFxrYPis/BAaHkdsinO6hahJmP4g=";
+      hash = "sha256-7fQB+WwCJ8yO9V0f8wwowku8LgZicugRPnVV6rKX96s=";
       name = "arm_cortex-a5_vfpv4-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a5_vfpv4/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a5_vfpv4/packages/";
     sourceInfo = {
-      hash = "sha256-G9cWDaSR2CZj9pthWPU8+H2Yc87+qJJi0p45lXvkO5w=";
+      hash = "sha256-AYfjMMNGF0Z1XH+ICch0iWKx01u+Qh0Ezedg6T9V4Do=";
       name = "arm_cortex-a5_vfpv4-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a5_vfpv4/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a5_vfpv4/routing/";
     sourceInfo = {
-      hash = "sha256-DVz4qIOoVV5HRNZkF7ReaR6bJXuJkY3JQ+RdhPIZ434=";
+      hash = "sha256-q72d3rT+goSnixK2fhwVfuz2wzh7tjIrh/y1EJJTuCg=";
       name = "arm_cortex-a5_vfpv4-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a5_vfpv4/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a5_vfpv4/telephony/";
     sourceInfo = {
-      hash = "sha256-Lxc7S7hekvrL/jgRQpzoQRBnnaOVM5o2rhcmZA0dbnc=";
+      hash = "sha256-6JrWYH8/MN2CPyBUsRf4jFkRcXbuCuR+K7ahBnVhWlw=";
       name = "arm_cortex-a5_vfpv4-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a5_vfpv4/telephony/Packages";
     };

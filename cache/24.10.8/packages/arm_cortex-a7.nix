@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for arm_cortex-a7
 {
   sha256sums = {
-    hash = "sha256-A5F24z8janbvlo4BwoOMwM8a+zN2dAvur9WCuKamp94=";
+    hash = "sha256-hqyKnod2ytM8e47H0trgVEiYOYn95M1ohvV8biZpUao=";
     name = "arm_cortex-a7-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a7/sha256sums";
   };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a7/luci/";
     sourceInfo = {
-      hash = "sha256-5t2y7SZZqKByeuE530KFYelaNoq+y0C5br1BmtuFZHk=";
+      hash = "sha256-KujU1rNqKG//x1jokRhvdN2FjJzELPw6CUhSyBFkmkg=";
       name = "arm_cortex-a7-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a7/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a7/packages/";
     sourceInfo = {
-      hash = "sha256-AG/fI7K5Ki7kKe+extNUt27IbNm8wbuAwtgHqJTmjKg=";
+      hash = "sha256-rqd2pSFZTu5cXYjKXx8uW1Ct6aJqq0aArjENIhE+JSY=";
       name = "arm_cortex-a7-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a7/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a7/routing/";
     sourceInfo = {
-      hash = "sha256-H/wXL9fT1LFAwKqn73ipvPM8XlcBDjfMdcIeK9Zv/LA=";
+      hash = "sha256-fv/GDSkb0HkMKdAJrE18JfZK/jkKth+FHRuvmr44rsc=";
       name = "arm_cortex-a7-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a7/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a7/telephony/";
     sourceInfo = {
-      hash = "sha256-G71BFW3UHdzTmKNaylzlvzre5TdSgivBCi1JTzkhdDA=";
+      hash = "sha256-1Bn8lYJS90M1CtwafK5E4eWDdDLOkoYGqd/8R3v53us=";
       name = "arm_cortex-a7-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_cortex-a7/telephony/Packages";
     };

@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/";
   sha256sums = {
-    hash = "sha256-zFJWZ1hdFH0L1A+mi9gD45HUubmQBLA4XXsYJTZ0jGc=";
+    hash = "sha256-WEoET0JL0A/NX8w+qtPontClSvlFZRF1hDRw03Mmj+s=";
     name = "bcm27xx_bcm2709-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/sha256sums";
   };
   imagebuilder = {
-    sha256 = "345eee0c456803c24981591a46a75a20cf856b6fe5c5f6401ba01e5e8c0dd9db";
+    sha256 = "f5e56bce437af7a98c82717b16cc942306dba6de9e9a668b6094339a4b83b27e";
     filename = "openwrt-imagebuilder-bcm27xx-bcm2709.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-MxZPfIwQhweHtwqrPU+ZuZ+krntEIaReahjFq61qUIY=";
+    hash = "sha256-NvJOgwGhf/Q0ZlNaClkzgxH3q5BHWXEP2324nkqHK5Q=";
     name = "bcm27xx_bcm2709-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/profiles.json";
   };
@@ -61,7 +61,7 @@
     profiles = {
       rpi-2 = {
         device_packages = [
-          "cypress-firmware-43430-sdio"
+          "murata-firmware-43430-sdio"
           "brcmfmac-nvram-43430-sdio"
           "cypress-firmware-43455-sdio"
           "brcmfmac-nvram-43455-sdio"
@@ -74,7 +74,7 @@
   kmods."6.18.68-1-39d63834247129e591a2b6a4558bec7c" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/kmods/6.18.68-1-39d63834247129e591a2b6a4558bec7c/";
     sourceInfo = {
-      hash = "sha256-RTTQkvzl27+f8R4IzvNB/3+XG9EnWGg5PBAupiEVmn4=";
+      hash = "sha256-6lLCa7PyaCJ5XMyH9b04ER1D0hBpruOJTAj2Osd/xus=";
       name = "kmods-bcm27xx_bcm2709-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/kmods/6.18.68-1-39d63834247129e591a2b6a4558bec7c/packages.adb";
     };
@@ -87,7 +87,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/packages/";
     sourceInfo = {
-      hash = "sha256-jPj3dJlV3yrpJVil29sPJkDGUOnAGZwBUKft5iCuxVE=";
+      hash = "sha256-7yZDxpKrT2yBBBy0731CeouSyjhtDOJQAtFpEWymoZI=";
       name = "bcm27xx_bcm2709-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2709/packages/packages.adb";
     };

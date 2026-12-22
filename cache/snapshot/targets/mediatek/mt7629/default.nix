@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7629/";
   sha256sums = {
-    hash = "sha256-J8+ZDIJHpoEy3cZCckih8WDi57qRHeWc3y1S77XM/sc=";
+    hash = "sha256-nM1DvV4FXBzcCeZhrEYBzwdg677Dt161xE53uOCnJGg=";
     name = "mediatek_mt7629-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7629/sha256sums";
   };
   imagebuilder = {
-    sha256 = "02d5eb65986f5b0ef3ac3d46602bd11b25624296a2760a03f56ad6e7932175f9";
+    sha256 = "e9b6a7778ac2bdb868c6ca5197f7a58b3648b3cfdbc34ee97ba7b6c982690b04";
     filename = "openwrt-imagebuilder-mediatek-mt7629.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-eXI4PzGUxnOkl1DUT5IrmVWElQXv1GvKnBNXgLdbc7k=";
+    hash = "sha256-s3MmO1gxddlK0nTWVygKU7xxAeP8D7Mxj5E160Smjs4=";
     name = "mediatek_mt7629-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7629/profiles.json";
   };
@@ -79,7 +79,7 @@
   kmods."6.18.68-1-98e786f5cadb895540595f52d0d87440" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7629/kmods/6.18.68-1-98e786f5cadb895540595f52d0d87440/";
     sourceInfo = {
-      hash = "sha256-j+nJyG47Bhsds03Ljf50LDHUkmW41KPC7JhIu4YUgYk=";
+      hash = "sha256-9rMHGAMpep1XGfxxnPXwIj/j4wmFTfckWO1s1z2UFe4=";
       name = "kmods-mediatek_mt7629-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7629/kmods/6.18.68-1-98e786f5cadb895540595f52d0d87440/packages.adb";
     };
@@ -92,7 +92,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7629/packages/";
     sourceInfo = {
-      hash = "sha256-+F0s8PB+VzO7/mSO3QlZYS05N2Kdkw3luED/dxlidY8=";
+      hash = "sha256-lDPv+Jqsgg5ZrX4P5qemnprFHUcuDpzLhDi+y8VYJRE=";
       name = "mediatek_mt7629-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mediatek/mt7629/packages/packages.adb";
     };

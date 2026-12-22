@@ -1,14 +1,14 @@
 # 25.12.7 package feeds for arm_xscale
 {
   sha256sums = {
-    hash = "sha256-itTVzpVT/XrYlTVMjCpYtIvbVbl/oCUq2sPhpyKG+sU=";
+    hash = "sha256-tEr7j8ykF3ftvWGuZLuur560sA9i0Y+RV6r1FktHZrs=";
     name = "arm_xscale-sha256sums";
     url = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/base/";
     sourceInfo = {
-      hash = "sha256-/G13BCbYMNSSLyBePkzAv6XtyrzkpAlw+tCJdF9BC6w=";
+      hash = "sha256-P7SwqLCyM7Gv+YQVfom9S0J03+mhMd2XzxajXVizRlQ=";
       name = "arm_xscale-base-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/luci/";
     sourceInfo = {
-      hash = "sha256-N2aEfXKXleVNiO2r8RAZVP0V3YM8oos/TaYfdQaXGeI=";
+      hash = "sha256-lN0e9HgovU584yiaeRG4RPKeRnGYajsM31D/9owRiDk=";
       name = "arm_xscale-luci-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/packages/";
     sourceInfo = {
-      hash = "sha256-WuJpF99/3KunB0RLUhX0rrxQwuMi1cmzqizT7Ncb56M=";
+      hash = "sha256-jqeVq8u3i9SEOLv901L4Gpn+3HyaV9qYSGiZuiacRio=";
       name = "arm_xscale-packages-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/routing/";
     sourceInfo = {
-      hash = "sha256-e5eaafd7zq0wLoqGUZgzdWbaWBiGJS+HgYTta6l6Wy8=";
+      hash = "sha256-zxX+SmduvKu++gKEf9JoSg4BmP0y/8m8BQTqliIHyc0=";
       name = "arm_xscale-routing-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/telephony/";
     sourceInfo = {
-      hash = "sha256-7yCjbor/41RbjwfqihhASrdUuXJCzIW3lgN2dMCmtvg=";
+      hash = "sha256-r8hHXjAjTC/nE/PBGRnDVLU5eiuGgsj9HsSRPf95hbc=";
       name = "arm_xscale-telephony-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.7/packages/arm_xscale/telephony/packages.adb";
     };

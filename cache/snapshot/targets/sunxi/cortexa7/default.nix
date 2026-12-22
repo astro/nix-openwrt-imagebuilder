@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa7/";
   sha256sums = {
-    hash = "sha256-1RFBleRIWuR/SeWMGXmHSPcVfM4JirGIFDwaoFIDOf4=";
+    hash = "sha256-QgqerDs8RSUNN16ScGUWtNnnLalkl5D2Y5TtHCHbzp4=";
     name = "sunxi_cortexa7-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa7/sha256sums";
   };
   imagebuilder = {
-    sha256 = "3aa2625d664d669b2fedb1bd14090fb8158ebad03bdc11822128edb5066bf582";
+    sha256 = "3ccd6b9814c34874690fb3f8cb9e997c0096598df48e4e20b7b742185eed43e9";
     filename = "openwrt-imagebuilder-sunxi-cortexa7.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-DhgW1M+DGxitthTR637KgXe6B6cVp8vLI7TUO0CM0TE=";
+    hash = "sha256-Be63yh8l2rLttIE8wFrjNCOzn6jOQwtz6oilZUQRrZw=";
     name = "sunxi_cortexa7-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa7/profiles.json";
   };
@@ -73,7 +73,7 @@
         device_packages = [
           "kmod-leds-gpio"
           "kmod-brcmfmac"
-          "cypress-firmware-43430-sdio"
+          "murata-firmware-43430-sdio"
           "wpad-basic-mbedtls"
         ];
       };
@@ -93,7 +93,7 @@
           "kmod-usb-net-rtl8152"
           "kmod-leds-gpio"
           "kmod-brcmfmac"
-          "cypress-firmware-43430-sdio"
+          "murata-firmware-43430-sdio"
           "wpad-basic-mbedtls"
         ];
       };
@@ -118,7 +118,7 @@
           "kmod-rtc-sunxi"
           "kmod-ata-sunxi"
           "kmod-brcmfmac"
-          "cypress-firmware-43362-sdio"
+          "brcmfmac-firmware-43362-sdio"
           "wpad-basic-mbedtls"
         ];
       };
@@ -149,7 +149,7 @@
       merrii_hummingbird = {
         device_packages = [
           "kmod-brcmfmac"
-          "cypress-firmware-43362-sdio"
+          "brcmfmac-firmware-43362-sdio"
           "wpad-basic-mbedtls"
         ];
       };
@@ -215,7 +215,7 @@
           "kmod-leds-gpio"
           "kmod-gpio-button-hotplug"
           "kmod-brcmfmac"
-          "cypress-firmware-43430-sdio"
+          "murata-firmware-43430-sdio"
           "wpad-basic-mbedtls"
         ];
       };
@@ -223,7 +223,7 @@
         device_packages = [
           "kmod-ata-sunxi"
           "kmod-brcmfmac"
-          "cypress-firmware-43430-sdio"
+          "murata-firmware-43430-sdio"
           "wpad-basic-mbedtls"
         ];
       };
@@ -249,7 +249,7 @@
           "kmod-leds-gpio"
           "kmod-rtc-ac100"
           "kmod-brcmfmac"
-          "cypress-firmware-43430-sdio"
+          "murata-firmware-43430-sdio"
           "wpad-basic-mbedtls"
         ];
       };
@@ -257,7 +257,7 @@
         device_packages = [
           "kmod-leds-gpio"
           "kmod-brcmfmac"
-          "cypress-firmware-43430-sdio"
+          "murata-firmware-43430-sdio"
           "wpad-basic-mbedtls"
         ];
       };
@@ -290,7 +290,7 @@
   kmods."6.18.68-1-c3aab44a551a243d922223b850e3e643" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa7/kmods/6.18.68-1-c3aab44a551a243d922223b850e3e643/";
     sourceInfo = {
-      hash = "sha256-oUv7wAKVahd16WF/abppkYWUkj9te4j/b0wnRDNFPV0=";
+      hash = "sha256-eZ9Du8YT3o8CLqaR5LDWLZet0LSo84866SftvZJAOoo=";
       name = "kmods-sunxi_cortexa7-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa7/kmods/6.18.68-1-c3aab44a551a243d922223b850e3e643/packages.adb";
     };
@@ -303,7 +303,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa7/packages/";
     sourceInfo = {
-      hash = "sha256-oUxorhW53ir11pFwehE73cVZ5fwFCfLqNYb0S0m+Ti0=";
+      hash = "sha256-mLI1fNURMT4KqHHaqR98Qw3zbbcI9DAhN5+rxnF9ffA=";
       name = "sunxi_cortexa7-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/sunxi/cortexa7/packages/packages.adb";
     };
