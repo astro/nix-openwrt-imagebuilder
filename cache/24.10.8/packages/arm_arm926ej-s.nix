@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for arm_arm926ej-s
 {
   sha256sums = {
-    hash = "sha256-xV7wQizNuooCID7knKbVeDEHAm/UGyI4x2Y+umE92Ek=";
+    hash = "sha256-kkC593kqqTNt+6Iftn/wMGjnrHhHQbX+KyjIsBgDHN8=";
     name = "arm_arm926ej-s-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm926ej-s/sha256sums";
   };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm926ej-s/luci/";
     sourceInfo = {
-      hash = "sha256-9QDPpeaX96kK6T7DtdDPXZq4V3Ln9x+vSafn/xRpSYI=";
+      hash = "sha256-i3pO5R92AoglDCwdusmaEj64MjMCj+/h4Ghx9ziUx5k=";
       name = "arm_arm926ej-s-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm926ej-s/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm926ej-s/packages/";
     sourceInfo = {
-      hash = "sha256-2fse3acil9fIoFE2DpZMV3cxEtvFBxCSkdh+TM0+Wq8=";
+      hash = "sha256-/ul7Fhp+M5e/y5QmykfwknNYxh1DdhTIvA/RLRF3Ekw=";
       name = "arm_arm926ej-s-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm926ej-s/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm926ej-s/routing/";
     sourceInfo = {
-      hash = "sha256-7cFd4WtCKHOLNAR1VxiwlcGvxvjbnYeFq2T53O0A7SY=";
+      hash = "sha256-q8mFeUu2dy+FTcP9sAK8UFZG7dIlBK4scdv/q4xXSxQ=";
       name = "arm_arm926ej-s-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm926ej-s/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm926ej-s/telephony/";
     sourceInfo = {
-      hash = "sha256-e0uFViTb4LRQsq/fQWimReleOnBaNycl6tQEtwOSwvw=";
+      hash = "sha256-ptEbWq6pXvHIwmJ39cD2ycsWQg1FHySRnES4rKCv4FY=";
       name = "arm_arm926ej-s-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm926ej-s/telephony/Packages";
     };

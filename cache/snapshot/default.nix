@@ -30,6 +30,7 @@
   targets.bmips.bcm6362 = import ./targets/bmips/bcm6362/default.nix;
   targets.bmips.bcm6368 = import ./targets/bmips/bcm6368/default.nix;
   targets.d1.generic = import ./targets/d1/generic/default.nix;
+  targets.exynos.cortexa9 = import ./targets/exynos/cortexa9/default.nix;
   targets.gemini.generic = import ./targets/gemini/generic/default.nix;
   targets.imx.cortexa53 = import ./targets/imx/cortexa53/default.nix;
   targets.imx.cortexa7 = import ./targets/imx/cortexa7/default.nix;

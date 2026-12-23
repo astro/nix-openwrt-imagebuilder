@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1020/";
   sha256sums = {
-    hash = "sha256-ek27tOigxqxI6YeGKf5rjiV/cKR0kuphL27J9Flc9e0=";
+    hash = "sha256-stSvqytj0Yvli03jEJlRbZvmUxl7P2shKE84U5wX9q0=";
     name = "mpc85xx_p1020-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1020/sha256sums";
   };
   imagebuilder = {
-    sha256 = "d71845d239352d7714ffb79213a1b2c2ccaa5813a2f6179374dae468369db3e3";
+    sha256 = "3924267be41210c2bb652e1834cb8723ea368789dcc248a0692376463acbafbc";
     filename = "openwrt-imagebuilder-mpc85xx-p1020.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-bpw/SCHhI05cpIQ+CQrwiHrpChqmQdKS/0eHTPsbnQY=";
+    hash = "sha256-L8pXEfm8a4Uhsl9ds1JhE7LdSbxiCV3qLcaiv02hFWU=";
     name = "mpc85xx_p1020-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1020/profiles.json";
   };
@@ -98,7 +98,7 @@
   kmods."6.18.68-1-5501989737f1d83a3f05d912dddfa936" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1020/kmods/6.18.68-1-5501989737f1d83a3f05d912dddfa936/";
     sourceInfo = {
-      hash = "sha256-kToEJc9HLgoUGm/jXNFqBHdQ/ZbCxlixKORrObFajQk=";
+      hash = "sha256-yXCDtrHZYy0/tb+Cxw9BkDAuy4lKJaSwScwK3bDHo40=";
       name = "kmods-mpc85xx_p1020-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1020/kmods/6.18.68-1-5501989737f1d83a3f05d912dddfa936/packages.adb";
     };
@@ -111,7 +111,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1020/packages/";
     sourceInfo = {
-      hash = "sha256-GKyFes6ymCvOtM9tZQpunY92jO0+/njYflfk+mj4ed4=";
+      hash = "sha256-LVvEFBddoUwyOPkzQcZf9tAmFt3jzuxfxT28r/le4hA=";
       name = "mpc85xx_p1020-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/mpc85xx/p1020/packages/packages.adb";
     };

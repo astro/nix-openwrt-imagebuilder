@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for x86_64
 {
   sha256sums = {
-    hash = "sha256-fZZHfkQiJB+Bi19bG49fbWS9k0JGZpm/IiqzWGBDQKg=";
+    hash = "sha256-vI0pMpFYSi8v6bIc91mCyGrJibMUSDEuCEoZF93rHCs=";
     name = "x86_64-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/sha256sums";
   };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/luci/";
     sourceInfo = {
-      hash = "sha256-oq2HmH9/T09VZXsF+80IsVUYJvle/x5K+A6y4cTITuQ=";
+      hash = "sha256-HmpGWsTUgNYRGpgNsxcPf7IkkdYoPn/1UNepjuGIpXI=";
       name = "x86_64-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/packages/";
     sourceInfo = {
-      hash = "sha256-BrZW40a9WYzcGq5qjuOMZheeGMViIHfVV/BITpobAlY=";
+      hash = "sha256-PPaI8zPo4gDIR6oAIs43ZXClOKNTa80IYEJHKj98iMc=";
       name = "x86_64-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/routing/";
     sourceInfo = {
-      hash = "sha256-/epDU0K6HUjBHcF1OhAAp+OzP78BBxIuYIoiY5/9ZyI=";
+      hash = "sha256-dibshpW+0o9ziL2uV+amoRWw9DzztCo2jDA6U7Ea4dM=";
       name = "x86_64-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/telephony/";
     sourceInfo = {
-      hash = "sha256-6ciC8816PgR10pbaiTOGB8N3RfxBYI9pG8mRTtWAi3I=";
+      hash = "sha256-WF6/26ZuLt28t2QqY/Uf8UIOaQN/dCLD4mv0vqdBnaE=";
       name = "x86_64-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/x86_64/telephony/Packages";
     };

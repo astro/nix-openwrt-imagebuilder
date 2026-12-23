@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for mips_mips32
 {
   sha256sums = {
-    hash = "sha256-EiLB7SOTatd7trdk64N+q0xhP21S/Mn96KXgCRDRju8=";
+    hash = "sha256-y2C1Uxt9NeLGJ4LEHWL9zgp6p+nA6ChbUrAEH0mdVMc=";
     name = "mips_mips32-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_mips32/sha256sums";
   };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_mips32/luci/";
     sourceInfo = {
-      hash = "sha256-rdB3HSlfbX+IL3rTY3hDUxa0D2IP+D1zuZ9a3zO9+sg=";
+      hash = "sha256-fXzMZFLMixhtPPtOlAfZN7dxnxpnPsjxritMq44QuMA=";
       name = "mips_mips32-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_mips32/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_mips32/packages/";
     sourceInfo = {
-      hash = "sha256-BddIiEROpF4ilhhqR1hAl89jmq/hWf7G4jBKlmi5ZkA=";
+      hash = "sha256-E1srW3lw+qV1cSMiK0HlippBUWW3FoUzATjyA4la4Ls=";
       name = "mips_mips32-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_mips32/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_mips32/routing/";
     sourceInfo = {
-      hash = "sha256-YXe477YW2KT1uIAKCT0bAW7PFTaLAH34WjS80s7kEIA=";
+      hash = "sha256-32BGcvzX2xqrMpbhPh0VequHphZIHQ+udm+bTyWWmkQ=";
       name = "mips_mips32-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_mips32/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_mips32/telephony/";
     sourceInfo = {
-      hash = "sha256-5E8Gzre7RLfDr/E4gaE/dqfg6DMaSXsxC3mPxEdHc+k=";
+      hash = "sha256-7VWz6H6JzKnAOxSkO+q5Vu6zWi2QObA5kYjQPI7PA3w=";
       name = "mips_mips32-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mips_mips32/telephony/Packages";
     };

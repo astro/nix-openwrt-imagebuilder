@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for arm_arm1176jzf-s_vfp
 {
   sha256sums = {
-    hash = "sha256-swS4O/TL8x3QZJNubzsUjfguPwlWLz+ygXzZsM59DIc=";
+    hash = "sha256-7YdSOPxQe9rY8GbVaLJGF7WieOrEfK89Lldst/UT2MM=";
     name = "arm_arm1176jzf-s_vfp-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/sha256sums";
   };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/luci/";
     sourceInfo = {
-      hash = "sha256-65yTw4EZbSP1+eAht0NNlI8pyh7kG4dEhgYni0HCI0U=";
+      hash = "sha256-nPUrOC3fpiMMVlgGAWxwdjK63fDIeCnrfM58ZLi+MJQ=";
       name = "arm_arm1176jzf-s_vfp-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/packages/";
     sourceInfo = {
-      hash = "sha256-DjTL9+ZJw+02lG/j1iNJnAUCjwxjcmdRJ539sNxSa7g=";
+      hash = "sha256-KK0WCQel7ALpiZqz/kOXH+AOR3kK4c6VVWBFIWeN1YY=";
       name = "arm_arm1176jzf-s_vfp-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/routing/";
     sourceInfo = {
-      hash = "sha256-Lpuu2ncmR5wmegrYsibfUkvShE9I1HgTekg1LiWB7tk=";
+      hash = "sha256-CCqyTc/9q2JnIAUahEVe2iO1p76qExy31od3Z9qR7gc=";
       name = "arm_arm1176jzf-s_vfp-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/telephony/";
     sourceInfo = {
-      hash = "sha256-XomTPBVZ+K9jJP1i0g5JU8D1PTJhCjGKMziPwEqc9AI=";
+      hash = "sha256-FiURmHVuHp6fEp7LfIRZlOjKQ2Ws8iye4olrXbptBSk=";
       name = "arm_arm1176jzf-s_vfp-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_arm1176jzf-s_vfp/telephony/Packages";
     };

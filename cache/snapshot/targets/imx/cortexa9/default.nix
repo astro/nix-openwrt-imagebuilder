@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/";
   sha256sums = {
-    hash = "sha256-eBg8kFQHK2pLVnG9DfT0m7ZqxCDnb2PCiU8WdUyqBlk=";
+    hash = "sha256-KTwn7exnB1sAMg9tb6w9jfURAvtW05Htar05MffbEUs=";
     name = "imx_cortexa9-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/sha256sums";
   };
   imagebuilder = {
-    sha256 = "58bffd3cdeaac821e0462362f039f216a46f1b5d77c5617a4021405789e8cade";
+    sha256 = "c23308beae521842d8bbc9be9089c5e73b5fbe7912068e4e43a8c46a2e0a1372";
     filename = "openwrt-imagebuilder-imx-cortexa9.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-llESee/avWxlCMD/fdV0iINJpp86iCFOpfLd4ZLnbMA=";
+    hash = "sha256-dlckfv9VDWtT/jPseWDIiudCmScwpgifyh2D+Aur0Sg=";
     name = "imx_cortexa9-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/profiles.json";
   };
@@ -116,7 +116,7 @@
   kmods."6.18.68-1-7e38a270659b535cd0f86fb45330930a" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/kmods/6.18.68-1-7e38a270659b535cd0f86fb45330930a/";
     sourceInfo = {
-      hash = "sha256-K3IiotmIUj47YcYB/C3odhFUWIQd6h3RdeaXvlInwm0=";
+      hash = "sha256-pG4IBpzc4DYYf94+a0j6p9D5UrU+IZBHQ5pQgU1Ez/Q=";
       name = "kmods-imx_cortexa9-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/kmods/6.18.68-1-7e38a270659b535cd0f86fb45330930a/packages.adb";
     };
@@ -129,7 +129,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/packages/";
     sourceInfo = {
-      hash = "sha256-0stA71gMGXHsM7vSrtXwqaRYEqfRG2NC4mLxpoNMG24=";
+      hash = "sha256-xPwBz80PSqOhva0P9VyfmXnGaLQUIEtHQ5bgKQEH9DM=";
       name = "imx_cortexa9-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/imx/cortexa9/packages/packages.adb";
     };

@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for armeb_xscale
 {
   sha256sums = {
-    hash = "sha256-WLOvb+n42zjYr3Ty2uahSIbNtmJ1/E9YspXpti4/bBY=";
+    hash = "sha256-pVBJFHKyjONqWgKXY6acJbFAKvCgSj+8laxF52cTnKU=";
     name = "armeb_xscale-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/sha256sums";
   };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/luci/";
     sourceInfo = {
-      hash = "sha256-q1Erynkb6T1DN1PneKdnCwg7Mt0WxhqsdF2rWbaP3t4=";
+      hash = "sha256-mPDcbsW0+z7NpG/X83vJkOxwoso6k0lDoEZWDzH6Zl4=";
       name = "armeb_xscale-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/packages/";
     sourceInfo = {
-      hash = "sha256-6ndyJuB1Vk/JJwU5oZD871xxl1jo0+4F6oMpA8n+0eQ=";
+      hash = "sha256-OmtJBgm0cFJb5rgDbYklbG7DRQppIGdWqy/HyIoKVwg=";
       name = "armeb_xscale-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/routing/";
     sourceInfo = {
-      hash = "sha256-V7D4XvhT1kjbauV9m6n/G2pA+/pvuVZJcCDFlPbEPq8=";
+      hash = "sha256-JNMKjwSJLAv9NfgSBJ0PTjtxfx5MnEqJS4kemCeRAFo=";
       name = "armeb_xscale-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/telephony/";
     sourceInfo = {
-      hash = "sha256-8JT9fXnWFjIRzf0f/eE0s5wUhG/IV9foOhnL8eje884=";
+      hash = "sha256-FtNS5cqbTvYQCLNaPsMcEHFLRpEsFFt0qMwjhLuRdt0=";
       name = "armeb_xscale-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/armeb_xscale/telephony/Packages";
     };
