@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for i386_pentium4
 {
   sha256sums = {
-    hash = "sha256-uDCbp2aGil+t7YqywXdPY92QBmh/q44ouFpkLd9ccUY=";
+    hash = "sha256-f0XkFIKt5jBt3nGAjuFLWYcJ3hb/rWtqRZosJxnkhww=";
     name = "i386_pentium4-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium4/sha256sums";
   };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium4/luci/";
     sourceInfo = {
-      hash = "sha256-9tgNJ6tGDPRCrFsEzqTsX3rDq7g+sE0SUlrRc7nWiWY=";
+      hash = "sha256-vtjJ6/DpDOMt1aE6sh28dVr2aKUp6WTm4EbRa0U7+p0=";
       name = "i386_pentium4-luci-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium4/luci/Packages";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium4/packages/";
     sourceInfo = {
-      hash = "sha256-Twq+sEXnPqkW8b/sxRG1IDZH9jEBr2CWE7Wysp3VJ5w=";
+      hash = "sha256-G62GqVRcKJ82Twrj6PSKvm4L/9TzqZYtsxtqx2YKLhE=";
       name = "i386_pentium4-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium4/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium4/routing/";
     sourceInfo = {
-      hash = "sha256-b23Xd50hTOiuRnIcB2Aui9JHnIs5xfYNYOiSJdUE/Ck=";
+      hash = "sha256-rHzQ9LC3qQAb5H9AByrS93C/jBMoVqA2oyTNv+yUzx0=";
       name = "i386_pentium4-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium4/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium4/telephony/";
     sourceInfo = {
-      hash = "sha256-SNmBYoV2ymzLs0XRH25AB8qAvSppo3KrqirdL4ZEglo=";
+      hash = "sha256-lc+7hY2SbOUzb/kZnmqYqksQbcyNOwTMUUDfSCqWuis=";
       name = "i386_pentium4-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/i386_pentium4/telephony/Packages";
     };

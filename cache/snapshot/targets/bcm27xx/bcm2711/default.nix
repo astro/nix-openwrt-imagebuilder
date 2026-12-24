@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2711/";
   sha256sums = {
-    hash = "sha256-9h57JTFIeC35PmwMX7lYxPL9bEKOKKn98lZYs5W3UUc=";
+    hash = "sha256-2WgR/3+yV0Y2oAWC1sh2zlpzyHTeFA2ys8rqtSz0hHw=";
     name = "bcm27xx_bcm2711-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2711/sha256sums";
   };
   imagebuilder = {
-    sha256 = "40ab83c9f762d6106d716c4760d89c858f906ee80f191c90ec197ed2058a85a0";
+    sha256 = "6b1d2e09e40a0b557ebe16ec5528e77939000150f5566edd2fe73e57f723dd54";
     filename = "openwrt-imagebuilder-bcm27xx-bcm2711.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-N0bLnh4t31cPV4EZAT1y1VXywlfO+A6geuu9uwNEt/A=";
+    hash = "sha256-Z/hS1v5xH5977WoD5XIoO3pIVQxKDAGfh860X3FV4wY=";
     name = "bcm27xx_bcm2711-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2711/profiles.json";
   };
@@ -75,7 +75,7 @@
   kmods."6.18.68-1-b6c19cf0240a1d4a5cfacc5e07c281b7" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2711/kmods/6.18.68-1-b6c19cf0240a1d4a5cfacc5e07c281b7/";
     sourceInfo = {
-      hash = "sha256-oPVCeSBzx3OIsoQLndvE+ByLAR5iVkc8nORC1Nnvmo4=";
+      hash = "sha256-FdwxbDbIFVJtITjH01N7MWUcnuE+YodbN16pVECJga4=";
       name = "kmods-bcm27xx_bcm2711-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2711/kmods/6.18.68-1-b6c19cf0240a1d4a5cfacc5e07c281b7/packages.adb";
     };
@@ -88,7 +88,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2711/packages/";
     sourceInfo = {
-      hash = "sha256-v0tBFRGlWPMycE7J4njJ32j64jw9pC5P+tw8ooD3URw=";
+      hash = "sha256-sB9wiHVHpTHdDUNXF2okxa5N7ycNxwOMgPBy9VlpbVA=";
       name = "bcm27xx_bcm2711-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/bcm27xx/bcm2711/packages/packages.adb";
     };

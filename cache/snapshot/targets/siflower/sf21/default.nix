@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/siflower/sf21/";
   sha256sums = {
-    hash = "sha256-ka75nGNUwSWyMAgWDeTjR5rCyFxHg7F16H8PdKL3t24=";
+    hash = "sha256-fnQ5fUx10xvEuhLq3JJ5PJ2ZqIX5F20tqjMX2eVuCpQ=";
     name = "siflower_sf21-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/siflower/sf21/sha256sums";
   };
   imagebuilder = {
-    sha256 = "82a8fd530f98e537ee29ebb9847b0d94277b57e10a7e38981365950aac842e3e";
+    sha256 = "5a61ebe41e2a52ba01ca3a38fd65f753e51149c3aae80139a64caefcf860f8aa";
     filename = "openwrt-imagebuilder-siflower-sf21.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-cGhimfCWxFKgb6CCOlPfVuzdczMKJyu/z+ZyE6JKUpc=";
+    hash = "sha256-0TxEajw9ireIzT5SlGjD96DNde9SDyN0NtMSNAHHJ+Q=";
     name = "siflower_sf21-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/siflower/sf21/profiles.json";
   };
@@ -77,7 +77,7 @@
   kmods."6.18.68-1-46fc3c1cf80da7ea8e10f5423b7499ad" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/siflower/sf21/kmods/6.18.68-1-46fc3c1cf80da7ea8e10f5423b7499ad/";
     sourceInfo = {
-      hash = "sha256-nU7/YHWN5+2dVInjdw2scYbdWpKCWAUDRm5cvFPaSUs=";
+      hash = "sha256-DInMCBawdlHEOH76PduKNZIXUcUv7FsJpjseF40xhfU=";
       name = "kmods-siflower_sf21-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/siflower/sf21/kmods/6.18.68-1-46fc3c1cf80da7ea8e10f5423b7499ad/packages.adb";
     };
@@ -90,7 +90,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/siflower/sf21/packages/";
     sourceInfo = {
-      hash = "sha256-SgoUNDN7/rSN27HUlOzizdpLFoaB3/bET3wgS+wYfPY=";
+      hash = "sha256-qrPXn2RZtCIV/h6B3xYZ1/t0GMa6ua6HvzJ6sVhVAvM=";
       name = "siflower_sf21-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/siflower/sf21/packages/packages.adb";
     };

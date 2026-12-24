@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/";
   sha256sums = {
-    hash = "sha256-zzGXpng6j+rBZhDVSccaF/MedlR2qnXlzmq6PTZYegE=";
+    hash = "sha256-P83DqW1UM+VdMT2TAto2R1i+6KtqMiaj3LbUA2NsTOk=";
     name = "lantiq_xrx200_legacy-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/sha256sums";
   };
   imagebuilder = {
-    sha256 = "4616c4843190b31a3ccfa727f5fc57a8d0d220e281fed91a67199f9214b6708d";
+    sha256 = "43cbb1a68bba2e57b71ab8cd961bff7cdf5fd48a4c2c14474b9718550725514c";
     filename = "openwrt-imagebuilder-lantiq-xrx200_legacy.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-iFsAYD8qtBhqM6IcTiS7P8x2KrTAKf4YzMSDy3aU+lw=";
+    hash = "sha256-EJd7gOSj/3fNVK32t94Yh/VCdpdgK+sh8P3LgPYz3P8=";
     name = "lantiq_xrx200_legacy-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/profiles.json";
   };
@@ -95,7 +95,7 @@
   kmods."6.18.68-1-1da14555b324f94331ba82768fa81406" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/kmods/6.18.68-1-1da14555b324f94331ba82768fa81406/";
     sourceInfo = {
-      hash = "sha256-ARYq1Cevw3kiMFIUvZ83F0xJFUrbsXO1P7lI2c8agXY=";
+      hash = "sha256-H/4WRDGh/skuj/LQKG5ys+Nqdv02wZKZSpECJr7kW3Y=";
       name = "kmods-lantiq_xrx200_legacy-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/kmods/6.18.68-1-1da14555b324f94331ba82768fa81406/packages.adb";
     };
@@ -108,7 +108,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/packages/";
     sourceInfo = {
-      hash = "sha256-Gc7L+I12sXKPLsVkKXo1MXXBViM/67TvRlVOlfALx3c=";
+      hash = "sha256-STMo7Uh6o5ew6h5kGJvvzeiYOPK7SdRDKsZkxBiVPPI=";
       name = "lantiq_xrx200_legacy-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/lantiq/xrx200_legacy/packages/packages.adb";
     };

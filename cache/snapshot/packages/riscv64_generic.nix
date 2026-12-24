@@ -1,14 +1,14 @@
 # snapshot package feeds for riscv64_generic
 {
   sha256sums = {
-    hash = "sha256-VystCydKp+BTiFGVorCqclTYhK8mDB9zQs+XDFZJU7o=";
+    hash = "sha256-X1uefhjq5rDf7CDGVWqktt1flM7HcoUZrGDeoA34TG8=";
     name = "riscv64_generic-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/base/";
     sourceInfo = {
-      hash = "sha256-0F/grIPF4LqXxCXcJkKRVgn/aoPjtsmZcMWX8Jp/pyk=";
+      hash = "sha256-nvpcjrNrnYoJKhBiMHWdOP99aHpkM77qgMBVUuYEf9U=";
       name = "riscv64_generic-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/luci/";
     sourceInfo = {
-      hash = "sha256-RcXl6wAFDMyCVgauWrD6D6R3MY2PKHgEVx5halpR1E0=";
+      hash = "sha256-1EKUSF4jJUKr0DwItirysWfKI5F1ZVMpqM6SUH/pi3M=";
       name = "riscv64_generic-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/packages/";
     sourceInfo = {
-      hash = "sha256-u7kJnObfuN22kiNIdeVSVhzSZ2LWhBxZoU1pojXWXdE=";
+      hash = "sha256-1wq6rMdl9Pn5q5kL+Z8RjFis2153xZYx9YcAUtdFrOM=";
       name = "riscv64_generic-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/routing/";
     sourceInfo = {
-      hash = "sha256-fl68x6deFD2BERgO/TyYcRafTmIC8Is1bSebWCRDafk=";
+      hash = "sha256-E5aClo5yzq7Ok7SkiCi0QLyXFWA4quABnE3qJDXNIjk=";
       name = "riscv64_generic-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/telephony/";
     sourceInfo = {
-      hash = "sha256-T1SsPpo4mADgDzYaxOllcsQysFRTKGWd7Gb1Y56KR+8=";
+      hash = "sha256-GxZ3yCmVaNO5brST5AiBfl4FvSb9wNvAA3vxkeo36qU=";
       name = "riscv64_generic-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/riscv64_generic/telephony/packages.adb";
     };

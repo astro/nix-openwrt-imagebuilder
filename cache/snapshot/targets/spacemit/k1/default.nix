@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/spacemit/k1/";
   sha256sums = {
-    hash = "sha256-KLzD0GqpLV//xjvMJ+KMEDhSSrUP+kV3KJ1iyBekej8=";
+    hash = "sha256-SQ1FtJRq8pnq9mVSj2/SikOk4ZFGvGAwTgBJ4fWQDAg=";
     name = "spacemit_k1-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/spacemit/k1/sha256sums";
   };
   imagebuilder = {
-    sha256 = "cc5aa7613041d7d4d4bd50539802c200b2f7424d48ab938066558ea273514159";
+    sha256 = "24f570a294d9c1702f2ebb83336d014cbe0a72e2959e1c43adf6e180db90e784";
     filename = "openwrt-imagebuilder-spacemit-k1.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-kn7yjW9Cg3UA4d4YHt9/VlYzE8KqO7TjS4mcabCuH7o=";
+    hash = "sha256-mIgNHlc6t16qO58iCS3opvIiSUKGPi4ADFKUzhruH4U=";
     name = "spacemit_k1-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/spacemit/k1/profiles.json";
   };
@@ -69,7 +69,7 @@
   kmods."6.18.68-1-06ca5733ef6fc0804bb08bff98aeb81a" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/spacemit/k1/kmods/6.18.68-1-06ca5733ef6fc0804bb08bff98aeb81a/";
     sourceInfo = {
-      hash = "sha256-lxirYPLxJnezh1X4SZLkoa14BiZ5l9MPL5wbPDfUXrI=";
+      hash = "sha256-t1Dt2GnSboXGrZpGXTGndRFuqpk3+bfrWD0vtx4pj30=";
       name = "kmods-spacemit_k1-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/spacemit/k1/kmods/6.18.68-1-06ca5733ef6fc0804bb08bff98aeb81a/packages.adb";
     };
@@ -82,7 +82,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/spacemit/k1/packages/";
     sourceInfo = {
-      hash = "sha256-1S59SZ3MVaQtbMnTL5+cxfp2PkXy59+RD/VSG2r3R/8=";
+      hash = "sha256-pmKrDrpmMPvzYBKS7RKAjCHpr4k2YyEwsngJHU+qJzA=";
       name = "spacemit_k1-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/spacemit/k1/packages/packages.adb";
     };
