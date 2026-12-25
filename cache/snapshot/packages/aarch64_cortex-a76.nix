@@ -1,14 +1,14 @@
 # snapshot package feeds for aarch64_cortex-a76
 {
   sha256sums = {
-    hash = "sha256-iUEirKujgdLcx76fjv0n/4dPexEituRWt3fPg9zp3r0=";
+    hash = "sha256-OPi5g7MZUDnWzIEivOP7U+YfEZGRrfdnrciBoGDKHWY=";
     name = "aarch64_cortex-a76-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/base/";
     sourceInfo = {
-      hash = "sha256-J4+Jx4DnJ+4EzR1Jk2YDLQ/YaDid7TG8e3BnBVNWYk8=";
+      hash = "sha256-w8jZOP7QuDcrBXS9JWaOsmgRoPJC016yeydDzd/2ovc=";
       name = "aarch64_cortex-a76-base-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/luci/";
     sourceInfo = {
-      hash = "sha256-6GgfG0ZcRQstezp4P7ueeuN0LoxBi855BZraLXW9Quo=";
+      hash = "sha256-9EtGLXZfI5VBOBDXoA7vF2dzfr/LpxhQhJ2q+Rd0ctU=";
       name = "aarch64_cortex-a76-luci-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/packages/";
     sourceInfo = {
-      hash = "sha256-mOthecp/F0E7VOAMjke8ZvTCEg3b0ARczl2Weh08kkQ=";
+      hash = "sha256-T8JGig+NyvgvbXmvOvmbLp/l9tTSbjmaA0SljzZVkoE=";
       name = "aarch64_cortex-a76-packages-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/routing/";
     sourceInfo = {
-      hash = "sha256-kHiP9Y0FwbsdABby5zMUa45xB+AvKAs2B3hGuCXeQGA=";
+      hash = "sha256-f8RbmVPE/RUiM1+qB/gRAoUZmOjXX+DCRvhFF9PILmk=";
       name = "aarch64_cortex-a76-routing-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/telephony/";
     sourceInfo = {
-      hash = "sha256-TvhwonyPXzEHM4QQayxyLdrfjJbELKK/MJ3jVyb2n7A=";
+      hash = "sha256-cysmFl6w+4pF3AFKsVgLOvit28wV5HucBk8e93clzuk=";
       name = "aarch64_cortex-a76-telephony-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/packages/aarch64_cortex-a76/telephony/packages.adb";
     };

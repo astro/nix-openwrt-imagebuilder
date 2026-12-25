@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for mipsel_mips32
 {
   sha256sums = {
-    hash = "sha256-dYfl60jn84MBi60pCexUfwlRIHMQwLRz0v36yquYVqs=";
+    hash = "sha256-puy/3xaRy+T4d50f4yHURhZh7dYi5WsZWDK+5dhd0oY=";
     name = "mipsel_mips32-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/packages/";
     sourceInfo = {
-      hash = "sha256-eXfDO+iTCZWA4oSxMsFCTErSrSZLxDxAZ8zWlMEtPHQ=";
+      hash = "sha256-T4canIWwy8mVODLQF8KeaFNgPVQJZC3c8VzMiDgFqeM=";
       name = "mipsel_mips32-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/routing/";
     sourceInfo = {
-      hash = "sha256-1E/Xneo67NA/6qnkIic3BLbjvdrjbWwKrEIB6bzSews=";
+      hash = "sha256-Bi68iYwOb0+yK9t5uCle0cfVtBy4n6I5zGgKmfrDrBY=";
       name = "mipsel_mips32-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/telephony/";
     sourceInfo = {
-      hash = "sha256-gN+a7NT4DvezCQ+4MF9msUdSb1LHKHMmQY8B8kPRRGg=";
+      hash = "sha256-f2Sr2RolWIjuoPam4q+PNy2E6d+AelEf1OECKuNLsZk=";
       name = "mipsel_mips32-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/mipsel_mips32/telephony/Packages";
     };

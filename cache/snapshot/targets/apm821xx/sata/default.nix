@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/apm821xx/sata/";
   sha256sums = {
-    hash = "sha256-QAWZCotyDu7nmJADkObHGJSGv8t2Q4wXeCmLgZZ7GRo=";
+    hash = "sha256-mZP4RRnrzjOHIQe3B7Ru6FK9B8yc8JTccIFp8s/SSlc=";
     name = "apm821xx_sata-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/sata/sha256sums";
   };
   imagebuilder = {
-    sha256 = "244997cd70aa0cb1f671f27e3b3ff381c581ae7ead4a5287c3de006b16ba080f";
+    sha256 = "5c7415fba9cc6a4f94d3954dc37eccb28050e2d739b5290d18ac0ff4c851ccd1";
     filename = "openwrt-imagebuilder-apm821xx-sata.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-d08Bomp2sHSB7UGU8Xyk+5IHXrBUUfpQtSwKf68ivyU=";
+    hash = "sha256-o1WhAoS8j/kzdOQkBcKoPB1OArzAIaDskSY2s10Wsmc=";
     name = "apm821xx_sata-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/sata/profiles.json";
   };
@@ -75,7 +75,7 @@
   kmods."6.18.68-1-8ce4cc8187763a63e0387488d10a6900" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/apm821xx/sata/kmods/6.18.68-1-8ce4cc8187763a63e0387488d10a6900/";
     sourceInfo = {
-      hash = "sha256-nXAaICXWGKhvRHMxAqE6+yuHTM7PtvZA+c3Cj9iyUfY=";
+      hash = "sha256-tRNf3m6E+zxbzz1aX8tgQvq793q4jiMVmZPqDD5lJAo=";
       name = "kmods-apm821xx_sata-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/sata/kmods/6.18.68-1-8ce4cc8187763a63e0387488d10a6900/packages.adb";
     };
@@ -88,7 +88,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/apm821xx/sata/packages/";
     sourceInfo = {
-      hash = "sha256-zB9a3MbdCZFtJxO/SdJKMnQWJKK3N75C1SYiUCQ1DV8=";
+      hash = "sha256-84DO2h/JqJ5HrD+QAAvHgEd+p0L8znxnN2jzJ5xn0Go=";
       name = "apm821xx_sata-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/apm821xx/sata/packages/packages.adb";
     };

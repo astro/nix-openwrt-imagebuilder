@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/";
   sha256sums = {
-    hash = "sha256-c4cu9xkBWEUo2rInFSeMBHIiFYZgDPjd6z6h5Qky2EE=";
+    hash = "sha256-i3p91EuKd4Dx8lVMZ9M5tS/MNRG3kIO1YOLGFDJvpAE=";
     name = "ramips_rt3883-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/sha256sums";
   };
   imagebuilder = {
-    sha256 = "1fdd36221dd10422771a053ecd28db3aec7dfdc9f0b5a49aa1683391bb68676f";
+    sha256 = "938e7eac59ad30d4d0b15ba5d87082e4b6c48a6e50ea5de9c0bab97e75a08be9";
     filename = "openwrt-imagebuilder-ramips-rt3883.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-7i1IklsyPsRXeEAKV2GutmW5v9k5t8aENEn8zhfRVF8=";
+    hash = "sha256-jYbDhV2QrrHYMnQDJEF7vvNpl5Zi8C6FkbmJm52AAVQ=";
     name = "ramips_rt3883-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/profiles.json";
   };
@@ -122,7 +122,7 @@
   kmods."6.18.68-1-1f0a1c80f14de7b44f802dbc35f17987" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/kmods/6.18.68-1-1f0a1c80f14de7b44f802dbc35f17987/";
     sourceInfo = {
-      hash = "sha256-oFuj8UCjwywSpdONFBKRbk+PiYmcVEaTBai+7Ssq+NQ=";
+      hash = "sha256-Vfo6XzG2FU2it0oY05MVe6p4xkvoq14GpXu2p3sOTxo=";
       name = "kmods-ramips_rt3883-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/kmods/6.18.68-1-1f0a1c80f14de7b44f802dbc35f17987/packages.adb";
     };
@@ -135,7 +135,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/packages/";
     sourceInfo = {
-      hash = "sha256-VY3gDyaHMI1kBgSEbKQQREuz8vk/NdTCrIXTUsMXFx4=";
+      hash = "sha256-uvvzaSFbTQWiH/nIaXxrIf7Vdo+/xXDbV9vjuexFzHs=";
       name = "ramips_rt3883-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/ramips/rt3883/packages/packages.adb";
     };
