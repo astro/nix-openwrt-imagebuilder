@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/exynos/cortexa9/";
   sha256sums = {
-    hash = "sha256-GqQkap6lqS1FJLwc038amYDsq38tYR6dJDp/AiEbDNk=";
+    hash = "sha256-7x9dE/A33GePBqo+yvpv3xXso69DkmhWQvUkbixmZOs=";
     name = "exynos_cortexa9-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/exynos/cortexa9/sha256sums";
   };
   imagebuilder = {
-    sha256 = "d426d284ee5233982dcfdf69c6686677ce04fdd3b3feeee0deafc807d4a4d6be";
+    sha256 = "50f868a3aae470fef07ab9f3361698bdfce3c838ab2840f0e6c0f458717b1963";
     filename = "openwrt-imagebuilder-exynos-cortexa9.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-ELa7ySc6lYr42uZMdZKunpZBfiGoI5ch9xpx/OhElxQ=";
+    hash = "sha256-1CqvNHTKglpd+IYLmhsOqZ6TyA8ECYhBI8zokWYdDuU=";
     name = "exynos_cortexa9-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/exynos/cortexa9/profiles.json";
   };
@@ -79,7 +79,7 @@
   kmods."6.18.68-1-b15b68dbf11849599ba4f79f8490cc2e" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/exynos/cortexa9/kmods/6.18.68-1-b15b68dbf11849599ba4f79f8490cc2e/";
     sourceInfo = {
-      hash = "sha256-V4j8fIAKZBZ/fwe3MxE8DewpXo76/k3p4nnCWwyQJ4A=";
+      hash = "sha256-ghOU1mEKXh278RGo0l/trBhRXF7R6vV1HUW3KW1Dtz0=";
       name = "kmods-exynos_cortexa9-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/exynos/cortexa9/kmods/6.18.68-1-b15b68dbf11849599ba4f79f8490cc2e/packages.adb";
     };
@@ -92,7 +92,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/exynos/cortexa9/packages/";
     sourceInfo = {
-      hash = "sha256-5+DdJtuIlYOG2CY0SRZ+65Dri8JMHqFd7OdBbUV+svU=";
+      hash = "sha256-/butCIrFyWx9852xxGoaJvSYd0CKFNfbbIGwLPVlFVY=";
       name = "exynos_cortexa9-packages.adb";
       url = "https://downloads.openwrt.org/snapshots/targets/exynos/cortexa9/packages/packages.adb";
     };

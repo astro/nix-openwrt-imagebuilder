@@ -1,14 +1,14 @@
 # 25.12.7 package feeds for powerpc_464fp
 {
   sha256sums = {
-    hash = "sha256-Y2ZTVyRowURxP43o+j0Ksw4XXupo3dmstadQ474EtiA=";
+    hash = "sha256-ull6+2B7rlKQq0OWvhPxTRqxwK7MOqvzJdpB9VtTxSY=";
     name = "powerpc_464fp-sha256sums";
     url = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/base/";
     sourceInfo = {
-      hash = "sha256-52W6g5S8iPM3tKbiWPY6BWDza98zhRONidbHVvRuNec=";
+      hash = "sha256-utsuDDQBUdVLzBQW0XCnT++s+axuCXIfFp3yo3w6ybY=";
       name = "powerpc_464fp-base-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/base/packages.adb";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/luci/";
     sourceInfo = {
-      hash = "sha256-z5jl7RBReB3+vWjfKX/lrjTePn8BBLqIS7i6deT/g48=";
+      hash = "sha256-1hj3zjX9k8z0IXCXM3rxWW37Q4cm+aO/asAkNE9oxxo=";
       name = "powerpc_464fp-luci-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/luci/packages.adb";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/packages/";
     sourceInfo = {
-      hash = "sha256-19GH8lH0I2Wu1W0wZXFVgZx5G7kvXgx8iK+8qeNQgko=";
+      hash = "sha256-hvX+mpnjtl0JU5kFGVkQfCrCMMjssMubzxRDAfG+jas=";
       name = "powerpc_464fp-packages-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/packages/packages.adb";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/routing/";
     sourceInfo = {
-      hash = "sha256-X4yIXqIdtP5O1HQftw4oPzFIPYp+OElKvxtg8lVu4yM=";
+      hash = "sha256-QNkbFQaopkqGbBGQc/8SqkdrTSJZXCP1P4V3QtTIAiA=";
       name = "powerpc_464fp-routing-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/routing/packages.adb";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/telephony/";
     sourceInfo = {
-      hash = "sha256-GWZP0IMrGi8EqWYDSRs2X/41M61J+YSTJtaiXbu+bSY=";
+      hash = "sha256-j2HOuMEmLg3W0ItXxjiqG6W0kwfjrOUHdAPZ/DcTImc=";
       name = "powerpc_464fp-telephony-packages.adb";
       url = "https://downloads.openwrt.org/releases/25.12.7/packages/powerpc_464fp/telephony/packages.adb";
     };

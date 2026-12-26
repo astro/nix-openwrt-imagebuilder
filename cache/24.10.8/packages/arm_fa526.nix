@@ -1,7 +1,7 @@
 # 24.10.8 package feeds for arm_fa526
 {
   sha256sums = {
-    hash = "sha256-4rB/kmHLk5hacmI221CaBSUSa0woNsuZyppocsLt60c=";
+    hash = "sha256-jyNYIX6FI5AQpNB/J91lO+fcbFZjWTlnmaZvDe+wO2Y=";
     name = "arm_fa526-sha256sums";
     url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/sha256sums";
   };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/packages/";
     sourceInfo = {
-      hash = "sha256-OeJ2CifMJuvj8tbSJkl7MQH0cuIq/5IwRLj7unyBasU=";
+      hash = "sha256-khoR0E5NPcxcc69MYGLnSQ5UbL+YZ4dqyom2xA/oc1Q=";
       name = "arm_fa526-packages-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/packages/Packages";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/routing/";
     sourceInfo = {
-      hash = "sha256-D69YofY6AgOf9BcfpFnMqausIE8NBxGFEtM0sRQ9cgg=";
+      hash = "sha256-IpxUpn4RoHO68Yqm0f32BNeank5l1unUOPTsngg4MMo=";
       name = "arm_fa526-routing-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/routing/Packages";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/telephony/";
     sourceInfo = {
-      hash = "sha256-iOcZZZ1PPwdKFptKm0eGc2O+5FSwcXjmAB3570mgYqI=";
+      hash = "sha256-0eUHPcI0wFvJEx9DL/eO5n1PpOGLHfkOjrDU73FW58w=";
       name = "arm_fa526-telephony-Packages";
       url = "https://downloads.openwrt.org/releases/24.10.8/packages/arm_fa526/telephony/Packages";
     };
